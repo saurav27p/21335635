@@ -3,15 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <title>Scientific Study - Chapter Based Questions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   @page {
     size: A4 portrait;
     margin: 10mm 11mm 13mm 11mm;
     @bottom-center {
       content: "Page " counter(page) " of " counter(pages);
-      font-family: Arial, sans-serif;
-      font-size: 8.5pt;
-      color: #333;
+      font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif;
+      font-size: 8.8pt;
+      color: #333333;
     }
   }
 
@@ -26,12 +29,12 @@
     padding: 0;
     background: #ffffff;
     color: #000000;
-    font-family: 'Noto Sans Devanagari', 'Mukta', 'Segoe UI', Arial, sans-serif;
-    font-size: 10.8pt;
-    line-height: 1.40;
+    /* Explicitly forced font stack — does not inherit system theme font */
+    font-family: 'Noto Sans Devanagari', 'Mukta', 'Segoe UI', Arial, sans-serif !important;
+    font-size: 11pt;
+    line-height: 1.43;
   }
 
-  /* Screen view: pure white, zero border, zero shadow */
   @media screen {
     body {
       background: #ffffff;
@@ -59,7 +62,8 @@
   }
 
   .doc-title {
-    font-size: 15pt;
+    font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif !important;
+    font-size: 15.2pt;
     font-weight: 800;
     text-align: center;
     text-transform: uppercase;
@@ -70,16 +74,18 @@
   }
 
   .subject-banner {
+    font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif !important;
     background: #111111;
     color: #ffffff;
-    font-size: 12pt;
+    font-size: 12.2pt;
     font-weight: 700;
     padding: 5px 9px;
     margin: 8px 0 3px 0;
   }
 
   .chapter-title {
-    font-size: 12pt;
+    font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif !important;
+    font-size: 12.2pt;
     font-weight: 700;
     padding: 2px 0 5px 0;
     border-bottom: 1.5px solid #000000;
@@ -87,7 +93,8 @@
   }
 
   .group-header {
-    font-size: 11.5pt;
+    font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif !important;
+    font-size: 11.7pt;
     font-weight: 800;
     background: #eeeeee;
     padding: 5px 8px;
@@ -98,7 +105,8 @@
   }
 
   .section-subheader {
-    font-size: 11pt;
+    font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif !important;
+    font-size: 11.2pt;
     font-weight: 700;
     margin: 11px 0 6px 0;
     padding-bottom: 2px;
@@ -127,7 +135,7 @@
 
   .ref-tag {
     font-weight: 700;
-    font-size: 9.5pt;
+    font-size: 9.7pt;
     background: #eeeeee;
     padding: 0 4px;
     border-radius: 2px;
@@ -183,7 +191,7 @@
     width: 100%;
     border-collapse: collapse;
     margin: 8px 0 10px 0;
-    font-size: 9.8pt;
+    font-size: 10pt;
     page-break-inside: avoid;
     break-inside: avoid;
   }
