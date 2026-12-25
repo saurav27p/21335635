@@ -1,1 +1,669 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<title>Scientific Study - Chapter Based Questions</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 10mm 11mm 13mm 11mm;
+    @bottom-center {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: Arial, sans-serif;
+      font-size: 8.5pt;
+      color: #333;
+    }
+  }
 
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #000000;
+    font-family: 'Noto Sans Devanagari', 'Mukta', 'Segoe UI', Arial, sans-serif;
+    font-size: 10.8pt;
+    line-height: 1.40;
+  }
+
+  /* Screen view: pure white, zero border, zero shadow */
+  @media screen {
+    body {
+      background: #ffffff;
+      padding: 14px 0;
+    }
+    .document {
+      width: 210mm;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 12mm 11mm;
+      background: #ffffff;
+      border: none;
+      box-shadow: none;
+    }
+  }
+
+  @media print {
+    .document {
+      width: 100%;
+      padding: 0;
+      border: none;
+      box-shadow: none;
+      margin: 0;
+    }
+  }
+
+  .doc-title {
+    font-size: 15pt;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 0 8px 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #000000;
+  }
+
+  .subject-banner {
+    background: #111111;
+    color: #ffffff;
+    font-size: 12pt;
+    font-weight: 700;
+    padding: 5px 9px;
+    margin: 8px 0 3px 0;
+  }
+
+  .chapter-title {
+    font-size: 12pt;
+    font-weight: 700;
+    padding: 2px 0 5px 0;
+    border-bottom: 1.5px solid #000000;
+    margin-bottom: 9px;
+  }
+
+  .group-header {
+    font-size: 11.5pt;
+    font-weight: 800;
+    background: #eeeeee;
+    padding: 5px 8px;
+    border-left: 4px solid #000000;
+    margin: 13px 0 8px 0;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  .section-subheader {
+    font-size: 11pt;
+    font-weight: 700;
+    margin: 11px 0 6px 0;
+    padding-bottom: 2px;
+    border-bottom: 1px dashed #444444;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  .q-item {
+    margin: 0 0 8px 0;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .q-stem {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+  }
+
+  .q-num {
+    font-weight: 700;
+    min-width: 23px;
+    flex-shrink: 0;
+  }
+
+  .ref-tag {
+    font-weight: 700;
+    font-size: 9.5pt;
+    background: #eeeeee;
+    padding: 0 4px;
+    border-radius: 2px;
+    margin-right: 3px;
+  }
+
+  .np, .en {
+    display: block;
+  }
+
+  ol.options {
+    list-style: none;
+    padding-left: 28px;
+    margin: 3px 0 1px 0;
+  }
+
+  ol.options li {
+    margin-bottom: 1.5px;
+    display: flex;
+    gap: 5px;
+  }
+
+  ul.subqs {
+    list-style: none;
+    padding-left: 28px;
+    margin: 3px 0 3px 0;
+  }
+
+  ul.subqs li {
+    margin-bottom: 3px;
+    display: flex;
+    gap: 5px;
+  }
+
+  .frac {
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    font-size: 0.88em;
+    line-height: 1.08;
+  }
+  .frac .top {
+    display: block;
+    border-bottom: 1px solid #000000;
+    padding: 0 2px;
+  }
+  .frac .bot {
+    display: block;
+    padding: 0 2px;
+  }
+
+  table.answers {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 10px 0;
+    font-size: 9.8pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  table.answers th, table.answers td {
+    border: 1px solid #333333;
+    text-align: center;
+    padding: 2.5px 2px;
+  }
+
+  table.answers th {
+    background: #eeeeee;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<div class="document">
+
+  <div class="doc-title">CHAPTER BASED QUESTIONS</div>
+  <div class="subject-banner">वैज्ञानिक अध्ययन (Scientific Study)</div>
+  <div class="chapter-title">1. वैज्ञानिक अध्ययन (Scientific Study)</div>
+
+  <div class="group-header">Group A — बहुवैकल्पिक प्रश्नहरू (Multiple Choice Questions) [1 Mark]</div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">1.</span><div>
+      <span class="ref-tag">[2082 Koshi Q.No. 1a]</span>
+      <span class="np">विद्यार्थीहरूले विभिन्न मात्रामा मल प्रयोग गर्दा टमाटरको उचाइमा कस्तो असर पर्छ भनेर परीक्षण गरियो भने यस परीक्षणमा स्वतन्त्र चर कुन हो ?</span>
+      <span class="en">If in experiment is done to find how various amounts of fertilizers affect the height of tomato plant, what is the independent variable in this experiment?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>टमाटरको उचाइ (Height of tomato plant)</span></li>
+      <li><span>ii.</span><span>मलको मात्रा (Amount of fertilizer)</span></li>
+      <li><span>iii.</span><span>पानीको मात्रा (Amount of water)</span></li>
+      <li><span>iv.</span><span>माटोको प्रकार (Type of soil)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">2.</span><div>
+      <span class="ref-tag">[2082 Madhesh Q.No. 1a]</span>
+      <span class="np">वैज्ञानिक अनुसन्धानमा अनुसन्धानकर्ताले अनुसन्धान अवधिभर स्थिर राख्ने चरलाई के भनिन्छ ?</span>
+      <span class="en">What is a variable that is kept constant during research period by researcher called?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>स्वतन्त्र चर (Independent variable)</span></li>
+      <li><span>ii.</span><span>आश्रित चर (Dependent variable)</span></li>
+      <li><span>iii.</span><span>नियन्त्रित चर (Controlled variable)</span></li>
+      <li><span>iv.</span><span>बाह्य चर (Extraneous variable)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">3.</span><div>
+      <span class="ref-tag">[2081 Bagmati Q.No. 1] [2080 Sudhurpascim Q.No. 1]</span>
+      <span class="np">तलका मध्ये कुन आधारभूत एकाइको समूहले शक्तिको तलजन्य एकाइ जुल (J) लाई जनाउँछ ?</span>
+      <span class="en">Which of the following group of fundamental units represent the derived unit of energy Joule (J)?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>kg ms⁻²</span></li>
+      <li><span>ii.</span><span>kg ms⁻¹</span></li>
+      <li><span>iii.</span><span>kg m²s⁻²</span></li>
+      <li><span>iv.</span><span>kg ms⁻³</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">4.</span><div>
+      <span class="ref-tag">[2081 Karnali Q.No. 1a] [2080 Gandaki Q.No. 1a]</span>
+      <span class="np">तलका मध्ये कुन चाहिँ तलजन्य एकाइ हो ?</span>
+      <span class="en">Which one of the following is a derived unit?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>क्याण्डेला (Candela)</span></li>
+      <li><span>ii.</span><span>एम्पियर (Ampere)</span></li>
+      <li><span>iii.</span><span>न्युटन (Newton)</span></li>
+      <li><span>iv.</span><span>मोल (Mole)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">5.</span><div>
+      <span class="ref-tag">[2080 Bagmati Q.No. 1]</span>
+      <span class="np">तल दिइएका आधारभूत एकाइ समूहको कुन अनुक्रमले न्युटन जनाउँछ ?</span>
+      <span class="en">Which fundamental units of the following represents the proper relation for Newton?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>kgm⁻²s⁻²</span></li>
+      <li><span>ii.</span><span>kgm²s⁻¹</span></li>
+      <li><span>iii.</span><span>kgm³s²</span></li>
+      <li><span>iv.</span><span>kgms⁻²</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">6.</span><div>
+      <span class="np">तलका उदाहरणहरूमध्ये वैज्ञानिक अनुसन्धानको चर कुन हो ?</span>
+      <span class="en">Which of the following is an example of a variable in scientific research?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>प्रयोगशालाको भित्ताको रङ (The colour of the laboratory walls.)</span></li>
+      <li><span>ii.</span><span>प्रयोगशालामा रहेको टेबलको साइज (The size of the experiment table.)</span></li>
+      <li><span>iii.</span><span>बिरुवाको वृद्धिको लागि लाग्ने समय (The time it takes for a plant to grow.)</span></li>
+      <li><span>iv.</span><span>कोठामा उपस्थित मानिसहरूको सङ्ख्या (The number of people present in the room.)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">7.</span><div>
+      <span class="np">वैज्ञानिक अध्ययनमा कोही चरहरूको नियन्त्रण गर्नु किन आवश्यक हुन्छ ?</span>
+      <span class="en">Why is it important to control some variables in a scientific study?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>प्रयोग बढी कठिन बनाउन (To make the experiment more complex.)</span></li>
+      <li><span>ii.</span><span>चाहेअनुसारको नतिजा प्राप्त गर्ने सम्भावना बढाउने (To increase the chances of obtaining desired results.)</span></li>
+      <li><span>iii.</span><span>एक चोटिंगमा एउटा मात्र तत्व परीक्षण निश्चित गर्न (To ensure that only one factor is being tested at a time.)</span></li>
+      <li><span>iv.</span><span>प्रयोगमा फरकपन ल्याउन तथा अनिश्चितता पैदा गर्न (To create variation and unpredictability in the experiment.)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">8.</span><div>
+      <span class="np">तलका मध्ये लम्बाइको आधारभूत एकाइ कुन हो ?</span>
+      <span class="en">Which of the following is a basic unit of length?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>ग्राम (Gram)</span></li>
+      <li><span>ii.</span><span>केल्भिन (Kelvin)</span></li>
+      <li><span>iii.</span><span>मिटर (Meter)</span></li>
+      <li><span>iv.</span><span>जुल (Joule)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">9.</span><div>
+      <span class="np">वैज्ञानिक अध्ययन / प्रयोगमा तलजन्य एकाइ कुन हो ?</span>
+      <span class="en">What is a derived unit in scientific measurement?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>मेट्रिक पद्धतिमा आधारित एकाइ (A unit that is based on the metric system.)</span></li>
+      <li><span>ii.</span><span>आधारभूत एकाइहरूको संयोजनबाट बनेका एकाइहरू (A unit that is derived from a combination of basic units.)</span></li>
+      <li><span>iii.</span><span>रसायनशास्त्रको प्रयोगमा प्रयोग हुने एकाइ (A unit that is used exclusively in chemistry experiments.)</span></li>
+      <li><span>iv.</span><span>अन्तरिक्ष विज्ञानको मापनमा मात्र प्रयोग गरिने एकाइ (A unit that is only used in astronomical measurements.)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">10.</span><div>
+      <span class="np">वैज्ञानिक अध्ययनमा अनुसन्धानकर्ताले कुन प्रकारको चरलाई परिवर्तन गर्न सक्छ ?</span>
+      <span class="en">In a scientific study, which type of variable is intentionally changed or manipulated by the researcher?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>स्वतन्त्र चर (Independent variable)</span></li>
+      <li><span>ii.</span><span>आश्रित चर (Dependent variable)</span></li>
+      <li><span>iii.</span><span>नियन्त्रित चर (Control variable)</span></li>
+      <li><span>iv.</span><span>बाह्य चर (Extraneous variable)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">11.</span><div>
+      <span class="np">समय मापनको लागि प्रयोग गरिने एसआइ (SI) एकाइ कुन हो ?</span>
+      <span class="en">What is the unit for measuring time in the International System of Units (SI)?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>लिटर (Liter)</span></li>
+      <li><span>ii.</span><span>सेकेन्ड (Second)</span></li>
+      <li><span>iii.</span><span>किलोग्राम (Kilogram)</span></li>
+      <li><span>iv.</span><span>पास्कल (Pascal)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">12.</span><div>
+      <span class="np">तलका मध्ये वैज्ञानिक अध्ययनको आधारभूत तत्व कुन होइन ?</span>
+      <span class="en">Which of the following is not a basic component of a scientific study?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>निष्कर्ष (Conclusion)</span></li>
+      <li><span>ii.</span><span>प्रयोग (Experiment)</span></li>
+      <li><span>iii.</span><span>अनुमान (Prediction)</span></li>
+      <li><span>iv.</span><span>पूर्वाग्रह (Bias)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">13.</span><div>
+      <span class="np">तलका मध्ये बलको मापनको लागि तलजन्य एकाइ कुन हो ?</span>
+      <span class="en">Which of the following is a derived unit of measurement for force?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>न्युटन (Newton)</span></li>
+      <li><span>ii.</span><span>जुल (Joule)</span></li>
+      <li><span>iii.</span><span>वाट (Watt)</span></li>
+      <li><span>iv.</span><span>किलोग्राम (Kilogram)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">14.</span><div>
+      <span class="np">अन्तर्राष्ट्रिय मापन प्रणालीमा तापमान नाप्नको लागि (SI) एकाइ के हो ?</span>
+      <span class="en">What is the unit for measuring temperature in the International System of Units (SI)?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>केल्भिन (Kelvin)</span></li>
+      <li><span>ii.</span><span>सेल्सियस (Celsius)</span></li>
+      <li><span>iii.</span><span>फरेनहाइट (Fahrenheit)</span></li>
+      <li><span>iv.</span><span>ग्राम (Gram)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">15.</span><div>
+      <span class="np">वैज्ञानिक अध्ययनमा परिकल्पना निर्माणको उद्देश्य के हो ?</span>
+      <span class="en">What is the purpose of formulating a hypothesis in a scientific study?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>अवलोकन गरिएका प्रक्रियाको सम्भावित व्याख्या गर्न (To provide a possible explanation for the observed phenomenon.)</span></li>
+      <li><span>ii.</span><span>तथ्याङ्क सङ्कलन गर्न र प्रयोग गर्न (To collect data and conduct experiments.)</span></li>
+      <li><span>iii.</span><span>प्राप्त नतिजाको विश्लेषण गर्न (To analyze and interpret the results.)</span></li>
+      <li><span>iv.</span><span>अनुसन्धानमा प्रयोग हुने प्रश्नलाई वैधता दिन (To validate the research question.)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">16.</span><div>
+      <span class="np">दिइएका मध्ये कुन भौतिक परिमाणको एकाइ ms⁻² हुन्छ ?</span>
+      <span class="en">Which of the given physical quantities has unit ms⁻²?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>घनत्व (Density)</span></li>
+      <li><span>ii.</span><span>बल (Force)</span></li>
+      <li><span>iii.</span><span>गति (Velocity)</span></li>
+      <li><span>iv.</span><span>प्रवेग (Acceleration)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">17.</span><div>
+      <span class="np">तलका मध्ये कुन आधारभूत एकाइ हो ?</span>
+      <span class="en">Which of the following is a fundamental unit?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>न्युटन (Newton)</span></li>
+      <li><span>ii.</span><span>पास्कल (Pascal)</span></li>
+      <li><span>iii.</span><span>किलोग्राम (Kilogram)</span></li>
+      <li><span>iv.</span><span>जुल (Joule)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">18.</span><div>
+      <span class="np">तलका मध्ये कुन तलजन्य एकाइ हो ?</span>
+      <span class="en">Which of the following is a derived unit?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>क्याण्डेला (Candela)</span></li>
+      <li><span>ii.</span><span>एम्पियर (Ampere)</span></li>
+      <li><span>iii.</span><span>जुल (Joule)</span></li>
+      <li><span>iv.</span><span>केल्भिन (Kelvin)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">19.</span><div>
+      <span class="np">तलका मध्ये कुन भौतिक परिमाणको एकाइ Newton (N) हो ?</span>
+      <span class="en">Which of the following physical quantity has unit N?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>प्रवेग (Acceleration)</span></li>
+      <li><span>ii.</span><span>वेग (Speed)</span></li>
+      <li><span>iii.</span><span>बल (Force)</span></li>
+      <li><span>iv.</span><span>घनत्व (Density)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">20.</span><div>
+      <span class="np">आधारभूत एकाइहरूको समूह पहिचान गर्नुहोस् ।</span>
+      <span class="en">Identify the group of basic units.</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>किलोग्राम, मिटर, सेकेन्ड (kilogram, meter, second)</span></li>
+      <li><span>ii.</span><span>वाट, सेकेन्ड, किलोग्राम (watt, second, kilogram)</span></li>
+      <li><span>iii.</span><span>न्युटन, पास्कल, जुल (Newton, Pascal, Joule)</span></li>
+      <li><span>iv.</span><span>मिटर, सेकेन्ड, न्युटन (meter, second, Newton)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">21.</span><div>
+      <span class="np">चिनीको घोल्य मात्रामा तापको असरसम्बन्धी अध्ययनमा स्वतन्त्र चर कुन हो ?</span>
+      <span class="en">What is the independent variable in a research about "effect of heat on the solubility of sugar"?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>पानीको तापक्रम (Temperature of water)</span></li>
+      <li><span>ii.</span><span>पानीमा घुलेको चिनीको मात्रा (Amount of sugar dissolved in water)</span></li>
+      <li><span>iii.</span><span>पानीको मात्रा (Amount of water)</span></li>
+      <li><span>iv.</span><span>i र ii दुबै (Both i and ii)</span></li>
+    </ol>
+  </div>
+
+  <table class="answers">
+    <tr>
+      <th>1.</th><th>2.</th><th>3.</th><th>4.</th><th>5.</th><th>6.</th><th>7.</th><th>8.</th><th>9.</th><th>10.</th><th>11.</th><th>12.</th><th>13.</th><th>14.</th><th>15.</th>
+    </tr>
+    <tr>
+      <td>i</td><td>iii</td><td>iii</td><td>iii</td><td>iv</td><td>iii</td><td>iii</td><td>iii</td><td>ii</td><td>i</td><td>ii</td><td>iv</td><td>i</td><td>i</td><td>i</td>
+    </tr>
+    <tr>
+      <th>16.</th><th>17.</th><th>18.</th><th>19.</th><th>20.</th><th>21.</th><th colspan="9"></th>
+    </tr>
+    <tr>
+      <td>iv</td><td>iii</td><td>iii</td><td>iii</td><td>i</td><td>i</td><td colspan="9"></td>
+    </tr>
+  </table>
+
+  <div class="group-header">Group B — अति छोटो प्रश्नहरू (Very Short Questions) [1 Mark]</div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 GIE Q.No. 2a]</span> <span class="np">वैज्ञानिक अध्ययनमा चरहरूको महत्त्व हुन्छ, किन ?</span><span class="en">Why are variables important in scientific study?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 2a]</span> <span class="np">घुलनशील पदार्थलाई घोलकमा घोलेर घोल बनाउँदा आश्रित चर कुन हुन्छ ?</span><span class="en">What is the dependent variable in a process of making a solution by dissolving solute in a solvent?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2082 Gandaki Q.No. 2a]</span> <span class="np">वैज्ञानिक प्रयोगमा निश्चित चरहरूलाई नियन्त्रण गर्नुपर्छ, किन ?</span><span class="en">Certain variables should be controlled in scientific experiment, why?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2082 Lumbini Q.No. 2a]</span> <span class="np">विभिन्न तापक्रममा चिनीको घुलनशीलता मापन गरिएको प्रयोगमा आश्रित चर कुन हो ?</span><span class="en">Which is the dependent variable in the experiment where solubility of sugar is measured at different temperatures?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2082 Sudurpaschim Q.No. 2a]</span> <span class="np">वैज्ञानिक परीक्षण गर्दा नियन्त्रित चरहरूलाई समान अवस्थामा राखिन्छ, किन ?</span><span class="en">Why is the controlled variable kept unchanged in scientific experiment?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div><span class="ref-tag">[2081 GIE Q.No. 2a]</span> <span class="np">वाटलाई तलजन्य एकाइ भनिनुको कारण के हो ?</span><span class="en">Why is watt called derived unit?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div><span class="ref-tag">[2081 Koshi Q.No. 2a]</span> <span class="np">विभिन्न तापक्रममा नुनको घोल्य मात्रा मापन गर्ने प्रयोगमा आश्रित चर कुन हो ?</span><span class="en">Which is the dependent variable in the experiment where solubility of salt is measured at different temperatures?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div><span class="ref-tag">[2081 Madhesh Q.No. 2a]</span> <span class="np">रबर तन्काएर ढुङ्गा फाल्ने क्रियामा आश्रित चर कुन हुन्छ ?</span><span class="en">What is a dependent variable in a process of throwing a stone with a stretched rubber band?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="ref-tag">[2081 Lumbini Q.No. 2a]</span> <span class="np">बलको एकाइमा सम्लग्न आधारभूत एकाइहरू लेख्नुहोस् ।</span><span class="en">Write the fundamental units included in the unit of force.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">10.</span><div><span class="ref-tag">[2081 Sudhurpaschim Q.No. 2a]</span> <span class="np">आधारभूत एकाइ र तलजन्य एकाइबिच कुनै एक भिन्नता लेख्नुहोस् ।</span><span class="en">Write a difference between fundamental unit and derived unit.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div><span class="ref-tag">[2080 Koshi Q.No. 2a]</span> <span class="np">नियन्त्रित चरलाई परिभाषित गर्नुहोस् ।</span><span class="en">Define controlled variable.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="np">एकाइ भनेको के हो ?</span><span class="en">What is a unit?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div><span class="np">वैज्ञानिक अध्ययन भनेको के हो ?</span><span class="en">What is scientific study?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="np">वैज्ञानिक अध्ययन किन महत्त्वपूर्ण छ ?</span><span class="en">Why is scientific study important?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="np">वैज्ञानिक अध्ययनमा संलग्न चरणहरू के के हुन् ?</span><span class="en">What are the steps involved in a scientific study?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div><span class="np">वैज्ञानिक अध्ययनको कुनै एक सिद्धान्त लेख्नुहोस् ।</span><span class="en">Write any one principle of scientific study.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div><span class="np">वैज्ञानिक अध्ययनका लागि वैज्ञानिकहरूले डाटा कसरी जुटाउँछन् ? एउटा वाक्यमा लेख्नुहोस् ।</span><span class="en">How do scientists gather data for scientific study? Write in one sentence.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div><span class="np">चरलाई परिभाषित गर्नुहोस् ।</span><span class="en">Define variable.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">19.</span><div><span class="np">वैज्ञानिक अध्ययनलाई विभिन्न क्षेत्रमा कसरी प्रयोग गरिन्छ ? एक वाक्यमा लेख्नुहोस् ।</span><span class="en">How is the scientific study used in different fields? Write in one sentence.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">20.</span><div><span class="np">वैज्ञानिक अध्ययनको एउटा चुनौती लेख्नुहोस् ।</span><span class="en">Write a common challenge of scientific study.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">21.</span><div><span class="np">वैज्ञानिक अध्ययनलाई जनसमक्ष कसरी सञ्चार गरिन्छ ?</span><span class="en">How is scientific study communicated to the public?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div><span class="np">स्वतन्त्र चर भनेको के हो ?</span><span class="en">What is independent variable?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div><span class="np">निर्भर चर (आश्रित चर) भनेको के हो ?</span><span class="en">What is dependent variable?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div><span class="np">वैज्ञानिक मापनमा प्रयोग हुने आधारभूत एकाइहरू के के हुन् ?</span><span class="en">What are the basic units in scientific measurement?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">25.</span><div><span class="np">आधारभूत एकाइलाई परिभाषित गर्नुहोस् ।</span><span class="en">Define fundamental unit.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div><span class="np">तलजन्य एकाइलाई परिभाषित गर्नुहोस् ।</span><span class="en">Define derived unit.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">27.</span><div><span class="np">स्वतन्त्र चरको फाइदा लेख्नुहोस् ।</span><span class="en">Write an advantage of independent variable.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">28.</span><div><span class="np">विभिन्न तापक्रममा पानीको घनत्व मापन गरिने प्रयोगमा आश्रित चर कुन हो ?</span><span class="en">In an experiment, density of water is measured at different temperature. Which one is dependent variable in this experiment?</span></div></div></div>
+
+  <div class="group-header">Group C — छोटो प्रश्नहरू (Short Questions) [2 Marks]</div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 GIE Q.No. 3]</span> <span class="np">एकाइगत विश्लेषण गरी समीकरण v² - u² = 2as को मान्यता परीक्षण गर्नुहोस् ।</span><span class="en">Test the validity of equation v² - u² = 2as by unit wise analysis.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2082 Koshi Q.No. 3]</span> <span class="np">v = u + at² समीकरणको एकाइगत विश्लेषण गरी मान्यता परीक्षण गर्नुहोस् ।</span><span class="en">Check the validity of the equation v = u + at² its unit wise analysis.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2082 Madhesh Q.No. 3]</span> <span class="np">एक अनुसन्धानता अल्कोहलको उच्च सेवनले रक्तचापमा पर्ने प्रभावबारे अध्ययन गर्न चाहन्छन् । उक्त अध्ययनमा कुनै एक नियन्त्रित चर र एक आश्रित चर पहिचान गर्नुहोस् ।</span><span class="en">A researcher wants to study the effect of excessive consumption of alcohol on blood pressure. Identify one controlled variable and a dependent variable in this research.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 3]</span> <span class="np">एकाइगत विश्लेषण गरी समीकरण v² = u² + 2as² ठिक छ वा ठीक भनी परीक्षण गर्नुहोस् ।</span><span class="en">Check the correctness of the equation v² = u² + 2as² by using unit wise analysis.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2082 Gandaki Q.No. 3]</span> <span class="np">वैज्ञानिक प्रयोगमा नियन्त्रित चरबाहेक अन्य दुई प्रकारका चरहरूको उदाहरणसहित लेख्नुहोस् ।</span><span class="en">Write the example of other two types of variable involved in a scientific experiment, except controlled variable.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div><span class="ref-tag">[2082 Lumbini Q.No. 3]</span> <span class="np">एकाइगत विश्लेषण गरी समीकरण s = ut + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> a²t को मान्यता परीक्षा गर्नुहोस् ।</span><span class="en">Test the validity of s = ut + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> a²t by unit wise analysis.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div><span class="ref-tag">[2082 Karnali Q.No. 3]</span> <span class="np">समीकरण s = ut + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> at, मा एकाइगत विश्लेषण गरी समीकरणको वैधता परीक्षण गर्नुहोस् ।</span><span class="en">Check the validity of equation s = ut + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> at, by unit wise analysis.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div><span class="ref-tag">[2082 Sudurpaschim Q.No. 3]</span> <span class="np">सामर्थ्य (P) = <span class="frac"><span class="top">W</span><span class="bot">t</span></span> को एकाइगत विश्लेषण गरी मान्यता परीक्षण गर्नुहोस् ।</span><span class="en">Test the validity of power (P) = <span class="frac"><span class="top">W</span><span class="bot">t</span></span> by unit wise analysis.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="ref-tag">[2081 GIE Q.No. 3]</span> <span class="np">कार्यको एकाइ जुल (J) = kgm²/s² हुन्छ भनी प्रमाणित गर्नुहोस् ।</span><span class="en">Prove that unit of the work is (J) = kgm²/s².</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">10.</span><div><span class="ref-tag">[2081 Koshi Q.No. 3]</span> <span class="np">एकाइगत विश्लेषण प्रयोग गरी s = t + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> at² समीकरण ठिक छ वा छैन परीक्षण गर्नुहोस् ।</span><span class="en">Check the correctness of the equation s = t + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> at² by using unit-wise analysis.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div><span class="ref-tag">[2081 Madhesh Q.No. 3]</span> <span class="np">सामर्थ्यको आधारभूत एकाइहरू kgm²/s³ हुन्छ भनी प्रमाणित गर्नुहोस् ।</span><span class="en">Prove that, fundamental units of power is kgm²/s³.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="ref-tag">[2081 Lumbini Q.No. 3]</span> <span class="np">एउटा रबर ब्यान्ड तन्काएर कागजको दुई फाल्दा संलग्न आश्रित चर र स्वतन्त्र चरहरू के के हुन्छन् ?</span><span class="en">What are the dependent variable and independent variable included when a piece of paper is thrown with stretched rubber.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div><span class="ref-tag">[2081 Gandaki Q.No. 3]</span> <span class="np">एकाइगत विश्लेषण गरी तल दिएको समीकरणको मान्यता परीक्षण गर्नुहोस् । (v² = u² + 2as.)</span><span class="en">Test the validity of the equation given below by unit wise analysis. (v² = u² + 2as.)</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="ref-tag">[2081 Karnali Q.No. 3]</span> <span class="np">आधारभूत एकाइको परिभाषा लेखी एउटा उदाहरण दिनुहोस् ।</span><span class="en">Define fundamental unit and give one example.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="ref-tag">[2081 Sudhurpascim Q.No. 3]</span> <span class="np">उज्यालो कोठा र अँध्यारो कोठा बोटको वृद्धिको अवलोकनमा स्वतन्त्र चर र आश्रित चर छुट्याउनुहोस् ।</span><span class="en">Name a dependent and an independent variable of an observation of the growth rate of plants in a lighted room and dark room.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div><span class="ref-tag">[2080 Koshi Q.No. 13]</span> <span class="np">गुरुत्वाकर्षण स्थिर अङ्क एकाइ, तलजन्य एकाइ हो भनी प्रमाणित गर्नुहोस् ।</span><span class="en">Prove that unit of gravitational constant is a derived unit.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div><span class="ref-tag">[2080 Bagmati Q.No. 5]</span> <span class="np">एउटा विद्यार्थीले बिरुवाको वृद्धि र प्रकाशको उपलब्धताको बिच अन्तरसम्बन्ध परीक्षण गर्नुपर्ने छ । यस परीक्षणमा स्वतन्त्र चर र नियन्त्रित चर कुनकुन हुन्छन् ?</span><span class="en">A student has to test the interrelationship between growth of plant and availability of sunlight. What will be the independent variable and a controlled variable of the test?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div><span class="ref-tag">[2080 Sudhurpaschim Q.No. 5]</span> <span class="np">एउटा विद्यार्थीले तान्ने बल र पुलीको सङ्ख्याको बिचको अन्तरसम्बन्ध परीक्षण गर्नुपर्ने छ । यस परीक्षणमा प्रभाव पार्ने चरहरू पुलीको सङ्ख्या, पुलीको प्रकार, तान्ने बल, वस्तुको भार, घर्षणमध्ये नियन्त्रित चर र आश्रित चर छुट्याउनुहोस् ।</span><span class="en">A student has to test the change in effort applied and the number of pulleys used. In this experiment, identify a controlled variable and a dependent variable from number of pulleys, load of object, effort applied, friction produced in the pulleys and type of pulley.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">19.</span><div><span class="np">अनुसन्धानको क्रममा चरसम्बन्धी ध्यान दिनुपर्ने पक्षहरू के के हुन् ? कुनै दुईओटा महत्त्वपूर्ण पक्षहरू उल्लेख गर्नुहोस् ।</span><span class="en">What aspects should be considered about variables during scientific research? Write any two points.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">20.</span><div><span class="np">समीकरणको एकाइगत विश्लेषण भन्नाले के बुझिन्छ ? यसको अवधारणा र महत्त्व प्रष्ट पार्नुहोस् ।</span><span class="en">What is the unitwise analysis of equation? Clarify its concept and importance.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">21.</span><div><span class="np">वैज्ञानिक अनुसन्धानात्मक कार्यको नतिजामा नियन्त्रित चरहरूले कसरी प्रभाव पार्दछ ?</span><span class="en">How do controlled variables in scientific research impact the validity of results?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div><span class="np">वैज्ञानिक अनुसन्धानमा निष्कर्षहरूको शुद्धतामा अतिरिक्त चरहरूले कसरी प्रभाव पार्दछ ?</span><span class="en">How do extraneous variables affect the accuracy of scientific research findings?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div><span class="np">वैज्ञानिक अनुसन्धानमा चरको कुनै दुई महत्त्व लेख्नुहोस् ।</span><span class="en">Write any two importances of variables in a scientific experiment.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div><span class="np">वैज्ञानिक मापनमा प्रयोग हुने आधारभूत एकाइहरू के-के हुन् ? र तलजन्य एकाइहरूसँग कसरी सम्बन्धित छन् ?</span><span class="en">What are the fundamental units used in scientific measurement and how are they related to derived units?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">25.</span><div><span class="np">वैज्ञानिक अनुसन्धान हुँदा त्यो सिलसिलामा स्वतन्त्र, आश्रित र नियन्त्रित चरहरूको एक एकओटा उदाहरण दिनुहोस् ।</span><span class="en">Give the examples of independent, dependent, and controlled variables in a scientific experiment.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div><span class="np">वैज्ञानिक अनुसन्धानमा बाह्य चरहरूको भूमिका के हुन्छ ? र तिनीहरूलाई कसरी नियन्त्रण गर्न सकिन्छ ?</span><span class="en">What is the role of extraneous variables in scientific research, and how can they be controlled?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">27.</span><div><span class="np">वैज्ञानिकहरूले आफूले गरेका अनुसन्धानको नतिजा र त्यसको विश्वसनीयता कसरी कायम गर्न सक्छन् ?</span><span class="en">How do scientists ensure that the measurements are correct and reliable?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">28.</span><div><span class="np">वैज्ञानिक अनुसन्धानमा नियन्त्रित र बाह्य चरहरूको सीमितता के छन् ?</span><span class="en">What are the limitations of scientific research when it comes to controlling variables and extraneous factors?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">29.</span><div><span class="np">वैज्ञानिक अध्ययन गर्दा अपनाउनुपर्ने चरणहरूलाई क्रमिक रूपमा देखाउनुहोस् ।</span><span class="en">Draw the flow chart showing the sequence of steps in a scientific study.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">30.</span><div><span class="np">विभिन्न तलजन्य एकाइहरू प्राप्त गर्न आधारभूत एकाइहरूलाई कसरी प्रयोग गरिन्छ ?</span><span class="en">How are basic units used to derive other units of measurement?</span></div></div></div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">31.</span><div><span class="np">एकाइगत आधारमा तल दिइएका समीकरणहरू ठिक वा बेठिक के छन् ? परीक्षण गर्नुहोस् ।</span><span class="en">Test the validity of the given equation by performing unit wise analysis.</span></div></div>
+    <ul class="subqs">
+      <li><span>a.</span><span>v² = u + at</span></li>
+      <li><span>b.</span><span>s = ut + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> at²</span></li>
+      <li><span>c.</span><span>F = ma</span></li>
+      <li><span>d.</span><span>p = mv²</span></li>
+      <li><span>e.</span><span>p = <span class="frac"><span class="top">F</span><span class="bot">A</span></span></span></li>
+    </ul>
+  </div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">32.</span><div><span class="np">एकाइगत विश्लेषण गरी P = IV हुन्छ भनी प्रमाणित गर्नुहोस् ।</span><span class="en">Use unitwise analysis to show that equation P = IV is homogeneous, where I is electric current, V is voltage and P is power.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">33.</span><div><span class="np">पोटेन्सियल फरकको एकाइ kgm²s⁻³A⁻¹ हुन्छ भनी प्रमाणित गर्नुहोस् ।</span><span class="en">Prove that the unit of potential difference (V) = kgm²s⁻³A⁻¹.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">34.</span><div><span class="np">अदितिले चाप (Pressure) 'p' को वैकल्पिक सूत्र p = <span class="frac"><span class="top">mv</span><span class="bot">A</span></span> हुन्छ भनी दाबी गरिन् । यो सूत्रको वैधता एकाइ विश्लेषण गरेर जाँच गर्नुहोस् ।</span><span class="en">Aditi claimed that an alternative formula of pressure (p) = <span class="frac"><span class="top">mv</span><span class="bot">A</span></span>. Check the validity of given formula by analysis of units.</span></div></div></div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">35.</span><div><span class="np">प्रमाणित गर्नुहोस् ।</span><span class="en">Prove that</span></div></div>
+    <ul class="subqs">
+      <li><span>a.</span><span>विद्युत अवरोधको एकाइ ओहम (Ω) = kg.m².s⁻³.A² (The unit of electric resistance is Ohm (Ω) = kg.m².s⁻³.A².)</span></li>
+      <li><span>b.</span><span>सामर्थ्यको एकाइ वाट (W) = kg.m².s⁻³ (The unit of power is Watt (W) = kg.m².s⁻³.)</span></li>
+      <li><span>c.</span><span>चापको एकाइ पास्कल (Pa) = kg.m⁻¹.s⁻² (The unit of pressure is Pascal (Pa) = kg.m⁻¹.s⁻².)</span></li>
+      <li><span>d.</span><span>बलको एकाइ न्युटन (N) = kg.m.s⁻² (The unit of force is Newton (N) = kg.m.s⁻².)</span></li>
+    </ul>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">36.</span><div><span class="np">तल दिएका विभिन्न अनुसन्धान/प्रयोगका प्रश्नहरूमा संलग्न रहेका चरहरू उल्लेख गर्नुहोस् ।</span><span class="en">Write down various types of variables involved in the following experiments/research questions.</span></div></div>
+    <ul class="subqs">
+      <li><span>a.</span><span>सूर्यको प्रकाशको मात्राले बिरुवाको वृद्धिमा कसरी प्रभाव पार्छ ? (How does the amount of sunlight affect the growth of a plant?)</span></li>
+      <li><span>b.</span><span>पदार्थको घोल्य मात्रालाई तापक्रमले कसरी असर गर्दछ ? (How does temperature affect the solubility of a substance?)</span></li>
+      <li><span>c.</span><span>तापले रासायनिक प्रतिक्रियाको दरलाई कसरी असर गर्छ ? (How does the amount of heat affect the rate of chemical reaction?)</span></li>
+      <li><span>d.</span><span>चुम्बकत्वले सोलेनोइडमा उत्पादित विद्युतीय धारा कसरी असर गर्छ ? (How does magnetism affect the current produced in a solenoid?)</span></li>
+      <li><span>e.</span><span>शारीरिक व्यायामले मुटुको धड्कनको दरलाई कसरी असर गर्छ ? (How does physical exercise affect the rate of heartbeat?)</span></li>
+      <li><span>f.</span><span>पानीको धाराको नलमा जोडिएको धाराको टुटीको घुमाइले पानीको बग्ने दरलाई कसरी असर गर्छ ? (How does the rotation of the knob of the water tap affect the rate of flow of water?)</span></li>
+    </ul>
+  </div>
+
+  <div class="section-subheader">फरक छुट्याउनुहोस् । (Difference between)</div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">37.</span><div><span class="ref-tag">[2081 Bagmati Q.No. 5]</span> <span class="np">स्वतन्त्र चर र आश्रित चरबिच दुईओटा फरक लेख्नुहोस् ।</span><span class="en">Write two differences between independent and dependent variables.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">38.</span><div><span class="np">गुणात्मक र मात्रात्मक (सङ्ख्यात्मक) अनुसन्धान</span><span class="en">Qualitative and quantitative research</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">39.</span><div><span class="np">मापन-समानता र शुद्धता</span><span class="en">Precision and accuracy</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">40.</span><div><span class="np">नियन्त्रित चर र बाह्य चर</span><span class="en">Controlled variables and extraneous variables</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">41.</span><div><span class="np">आधारभूत भौतिक परिमाण र तलजन्य भौतिक परिमाण</span><span class="en">Fundamental and derived quantities</span></div></div></div>
+
+  <div class="section-subheader">कारण दिनुहोस् । (Give reasons)</div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">42.</span><div><span class="np">तथ्यपरक सूचना तथा जानकारीको लागि वैज्ञानिक अध्ययन नै सबैभन्दा भरपर्दो र विश्वसनीय उपाय हो ।</span><span class="en">Scientific study is considered the most reliable form of inquiry.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">43.</span><div><span class="np">वैज्ञानिक ज्ञान निरन्तर परिवर्तनशील हुन्छ ।</span><span class="en">Scientific knowledge is constantly evolving.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">44.</span><div><span class="np">वैज्ञानिक खोज तथा परीक्षणहरू सञ्चालन गर्दा एस.आइ. युनिटहरू SI Units) नै प्रयोग गरिन्छ ।</span><span class="en">SI units are used in scientific research.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">45.</span><div><span class="np">'कार्य' को एकाइ 'जुल' एक तलजन्य एकाइ हो ।</span><span class="en">The unit of work (Joule) is a derived unit.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">46.</span><div><span class="np">लम्बाइको एकाइ आधारभूत एकाइ हो ।</span><span class="en">The unit of length is a fundamental unit.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">47.</span><div><span class="np">वैज्ञानिक परीक्षणमा स्वतन्त्र चरहरूलाई तलमाथि (परिवर्तन) गर्ने गरिन्छ ।</span><span class="en">The independent variable is manipulated in an experiment.</span></div></div></div>
+
+  <div class="group-header">Group D — लामो प्रश्नहरू (Long Questions) [4 Marks]</div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2081 Bagmati Q.No. 18]</span> <span class="np">तल दिएका घटनाहरूमा स्वतन्त्र चर र आश्रित चरहरू पत्ता लगाउनुहोस् ।</span><span class="en">Find independent and dependent variables in the following events.</span></div></div>
+    <ul class="subqs">
+      <li><span>a.</span><span>घाममा बिरुवाको बढी वृद्धि हुनु (More growth of plant in sunlight)</span></li>
+      <li><span>b.</span><span>गुलेलीको तन्काइ र त्यसले फालेको ढुङ्गाले पार गरेको दुरी नाप्नु (Measuring the stretch of a catapult and the distance covered by the stone thrown by it.)</span></li>
+    </ul>
+  </div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2080 GIE Q.No. 18]</span> <span class="np">प्रकाशको माध्यम र रिफ्र्याक्टिभ इन्डेक्सबिच सम्बन्ध देखाउन परीक्षण गरे जाने यसमा सहभागी हुने आश्रित तथा स्वतन्त्र चरहरू के के हुन् ? एकआपसमा ती चरहरू कसरी सम्बन्धित छन् ? व्याख्या गर्नुहोस् ।</span><span class="en">What are the dependent and independent variables involved while testing a relation between medium of light and refractive index? How are these variables related with each other? Explain.</span></div></div></div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2080 Lumbini Q.No. 18]</span> <span class="np">स्वतन्त्र र आश्रित चरबिचको भिन्नता लेख्नुहोस् । तल दिइएका अवस्थाहरूमा स्वतन्त्र र आश्रित चरहरू पहिचान गर्नुहोस् ।</span><span class="en">Differentiate between dependent variable and independent variable. Identify the dependent and independent variables in the following conditions.</span></div></div>
+    <ul class="subqs">
+      <li><span>a.</span><span>रबर ब्यान्ड तान्न प्रयोग गरिएको बल । (The force applied to stretch a rubber band.)</span></li>
+      <li><span>b.</span><span>फ्याँकिएको ढुङ्गाले तय गरेको दुरी । (Distance traveled by a stone thrown.)</span></li>
+    </ul>
+  </div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2080 Karnali Q.No. 18]</span> <span class="np">वाट (Watt) मा संलग्न आधारभूत एकाइहरूको बिचको अन्तरसम्बन्ध देखाउँदै यो तलजन्य एकाइ हो, भनी प्रमाणित गर्नुहोस् । S = ut² + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> at² को एकाइगत समानता परीक्षण गर्नुहोस् ।</span><span class="en">Prove that 'Watt' is derived unit showing the proper relation among the fundamental units involved in it. Check unit wise homogeneity in s = ut² + <span class="frac"><span class="top">1</span><span class="bot">2</span></span> at².</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="np">वैज्ञानिक अध्ययनमा चर (variables) को परिभाषा दिनुहोस् साथै उदाहरणसहित यिनीहरूको प्रकार उल्लेख गर्नुहोस् ।</span><span class="en">Define variables in scientific study. Explain its types with the help of examples.</span></div></div></div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">6.</span><div><span class="np">दिइएको चित्रको अवलोकन गरी सोधिएका प्रश्नको जवाफ दिनुहोस् ।</span><span class="en">Observe the given figure and answer the following questions.</span></div></div>
+    <ul class="subqs">
+      <li><span>a.</span><span>सँगैको चित्रले व्यक्त गरेको घटनामा प्रयोग भएका विभिन्न चरहरूलाई औँल्याउनुहोस् । (Point out the different variables involved in the event shown in the adjoining figure.)</span></li>
+      <li><span>b.</span><span>बल्नरले बल बलिङ गर्दा कुन कुन कुरालाई विभिन्न चरका रूपमा अध्ययन सकिन्छ ? स्पष्ट पार्नुहोस् । (If a bowler is bowling in a particular pitch as in figure, categorize the different variables involved.)</span></li>
+    </ul>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">7.</span><div><span class="np">रामकी आमाले कीरामा विष्कुट सुकाउनुभयो र गुलेली प्रयोग गरी चरा लखेट्न भनी रामलाई आउनुभयो । रामले एउटा गुलेली ल्याए अनि चरालाई हान्न भनी कागजको डल्लो बनाए । सुरुमा रामले गुलेलीमा कागजको गोली राखी गुलेलीलाई 5 से.मि. मात्र तन्काएर चरालाई हाने तर त्यो कागजको गोली चरासम्म पुगेन । रामले फेरि त्यही कागजको गोलीलाई गुलेलीमा राखी यसपटक 8 से.मि. तन्काएर हाने । यस पटक भने कागजको गोली चरासम्म पुग्यो र चरो उड्यो ।</span><span class="en">Ram's mother is drying wheat on the roof and asked Ram to shoot the bird with a slingshot of a rubber band. Ram made a paper ball, tangled between the two sections of the rubber band. He stretched 5 cm and threw the ball, but it did not reach the bird, then when he tried again by stretching it 8 cm, the paper ball reached the bird and the bird flew away.</span></div></div>
+    <ul class="subqs">
+      <li><span>a.</span><span>यस घटनामा प्रयोग भएका विभिन्न चरहरू के के हुन् ? औँल्याउनुहोस् । (Point out the different variables in above event.)</span></li>
+      <li><span>b.</span><span>यस घटनामा गुलेलीको रबरको तन्काइ र कागजको गोलीले पार गरेको दुरीको बिच के सम्बन्ध छ ? प्रष्ट पार्नुहोस् । (Write the relationship between the stretching of rubber band and the distance travelled by the paper in the above event.)</span></li>
+    </ul>
+  </div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div><span class="np">SI प्रणाली भनेको के हो ? SI एकाइ किन विकास गरिएको हो ? सङ्क्षेपमा वर्णन गर्नुहोस् ।</span><span class="en">What is an SI system? Why is the SI unit developed? Describe in brief.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="np">समीकरणको एकाइगत विश्लेषण गर्ने तरिका उदाहरणसहित उल्लेख गर्नुहोस् ।</span><span class="en">Explain an analysis of unit-wise equations with example.</span></div></div></div>
+
+</div>
+</body>
+</html>
