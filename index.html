@@ -2,7 +2,7 @@
 <html lang="ne">
 <head>
 <meta charset="UTF-8">
-<title>Heredity - Chapter Based Questions</title>
+<title>Information and Communication Technology - Chapter Based Questions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
@@ -17,612 +17,491 @@
       color: #333333;
     }
   }
-
-  * {
-    box-sizing: border-box;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
-
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html, body {
-    margin: 0;
-    padding: 0;
-    background: #ffffff;
-    color: #000000;
+    margin: 0; padding: 0; background: #ffffff; color: #000000;
     font-family: 'Noto Sans Devanagari', 'Mukta', 'Segoe UI', Arial, sans-serif !important;
-    font-size: 11pt;
-    line-height: 1.43;
+    font-size: 11pt; line-height: 1.43;
   }
-
   @media screen {
     body { background: #ffffff; padding: 14px 0; }
-    .document {
-      width: 210mm;
-      max-width: 100%;
-      margin: 0 auto;
-      padding: 12mm 11mm;
-      background: #ffffff;
-      border: none;
-      box-shadow: none;
-    }
+    .document { width: 210mm; max-width: 100%; margin: 0 auto; padding: 12mm 11mm; background: #ffffff; border: none; box-shadow: none; }
   }
-
   @media print {
-    .document {
-      width: 100%;
-      padding: 0;
-      border: none;
-      box-shadow: none;
-      margin: 0;
-    }
+    .document { width: 100%; padding: 0; border: none; box-shadow: none; margin: 0; }
   }
-
   .subject-banner {
     font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif !important;
-    background: #111111;
-    color: #ffffff;
-    font-size: 12.2pt;
-    font-weight: 700;
-    padding: 5px 9px;
-    margin: 0 0 3px 0;
+    background: #111111; color: #ffffff; font-size: 12.2pt; font-weight: 700; padding: 5px 9px; margin: 0 0 3px 0;
   }
-
   .group-header {
     font-family: 'Noto Sans Devanagari', 'Mukta', Arial, sans-serif !important;
-    font-size: 11.7pt;
-    font-weight: 800;
-    background: #eeeeee;
-    padding: 5px 8px;
-    border-left: 4px solid #000000;
-    margin: 13px 0 8px 0;
-    page-break-after: avoid;
-    break-after: avoid;
+    font-size: 11.7pt; font-weight: 800; background: #eeeeee; padding: 5px 8px; border-left: 4px solid #000000;
+    margin: 13px 0 8px 0; page-break-after: avoid; break-after: avoid;
   }
-
   .section-subheader {
-    font-size: 11.2pt;
-    font-weight: 700;
-    margin: 11px 0 6px 0;
-    padding-bottom: 2px;
-    border-bottom: 1px dashed #444444;
-    page-break-after: avoid;
-    break-after: avoid;
+    font-size: 11.2pt; font-weight: 700; margin: 11px 0 6px 0; padding-bottom: 2px; border-bottom: 1px dashed #444444;
+    page-break-after: avoid; break-after: avoid;
   }
-
-  .q-item {
-    margin: 0 0 8px 0;
-    page-break-inside: avoid;
-    break-inside: avoid;
+  .q-item { margin: 0 0 8px 0; page-break-inside: avoid; break-inside: avoid; }
+  .q-stem { display: flex; align-items: baseline; gap: 5px; }
+  .q-num { font-weight: 700; min-width: 24px; flex-shrink: 0; }
+  .ref-tag { font-weight: 700; font-size: 9.7pt; background: #eeeeee; padding: 0 4px; border-radius: 2px; margin-right: 3px; }
+  .np, .en { display: block; }
+  ol.options { list-style: none; padding-left: 29px; margin: 3px 0 1px 0; }
+  ol.options li { margin-bottom: 1.5px; display: flex; gap: 5px; }
+  ul.subqs { list-style: none; padding-left: 29px; margin: 3px 0 3px 0; }
+  ul.subqs li { margin-bottom: 3px; display: flex; gap: 5px; }
+  .diagram-wrap {
+    margin: 6px 0 8px 29px; padding: 6px 8px; border: 1px solid #bbbbbb; border-radius: 3px; background: #ffffff;
+    page-break-inside: avoid; break-inside: avoid; text-align: center;
   }
-
-  .q-stem {
-    display: flex;
-    align-items: baseline;
-    gap: 5px;
-  }
-
-  .q-num {
-    font-weight: 700;
-    min-width: 23px;
-    flex-shrink: 0;
-  }
-
-  .ref-tag {
-    font-weight: 700;
-    font-size: 9.7pt;
-    background: #eeeeee;
-    padding: 0 4px;
-    border-radius: 2px;
-    margin-right: 3px;
-  }
-
-  .np, .en {
-    display: block;
-  }
-
-  ol.options {
-    list-style: none;
-    padding-left: 28px;
-    margin: 3px 0 1px 0;
-  }
-
-  ol.options li {
-    margin-bottom: 1.5px;
-    display: flex;
-    gap: 5px;
-  }
-
-  ul.subqs {
-    list-style: none;
-    padding-left: 28px;
-    margin: 3px 0 3px 0;
-  }
-
-  ul.subqs li {
-    margin-bottom: 3px;
-    display: flex;
-    gap: 5px;
-  }
-
+  .diagram-caption { font-size: 9.2pt; font-weight: 600; margin-top: 3px; color: #222222; }
   .fig-box {
-    margin: 6px 0 8px 28px;
-    padding: 7px 10px;
-    background: #f7f7f7;
-    border: 1px dashed #666666;
-    border-radius: 3px;
-    font-size: 9.8pt;
-    font-weight: 600;
-    color: #222222;
-    page-break-inside: avoid;
-    break-inside: avoid;
+    margin: 6px 0 8px 29px; padding: 10px 12px; border: 1.5px dashed #555555; border-radius: 3px;
+    background: #f7f7f7; text-align: center; font-size: 10pt; font-weight: 600;
+    page-break-inside: avoid; break-inside: avoid;
   }
-
-  .fig-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 6px 0 8px 28px;
-  }
-
-  .fig-grid .fig-box {
-    margin: 0;
-    flex: 1 1 160px;
-    text-align: center;
-  }
-
-  .flowchart {
-    margin: 7px 0 9px 28px;
-    padding: 8px 10px;
-    border: 1px solid #444444;
-    border-radius: 3px;
-    background: #fafafa;
-    font-size: 9.8pt;
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-
-  .fc-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 4px 0;
-  }
-
-  .fc-node {
-    border: 1px solid #222222;
-    background: #ffffff;
-    padding: 4px 8px;
-    border-radius: 2px;
-    text-align: center;
-    font-weight: 600;
-    min-width: 90px;
-  }
-
-  .fc-arrow {
-    font-weight: 700;
-    font-size: 10.5pt;
-    color: #111111;
-  }
-
-  table.data-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 7px 0 8px 0;
-    font-size: 10pt;
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-
-  table.data-table th, table.data-table td {
-    border: 1px solid #333333;
-    padding: 4px 6px;
-    vertical-align: middle;
-  }
-
-  table.data-table th {
-    background: #eeeeee;
-    font-weight: 700;
-    text-align: center;
-  }
-
-  table.answers {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 8px 0 10px 0;
-    font-size: 9.6pt;
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-
-  table.answers th, table.answers td {
-    border: 1px solid #333333;
-    text-align: center;
-    padding: 2.5px 2px;
-  }
-
-  table.answers th {
-    background: #eeeeee;
-    font-weight: 700;
-  }
+  table.data-table { width: 100%; border-collapse: collapse; margin: 7px 0 8px 0; font-size: 10pt; page-break-inside: avoid; break-inside: avoid; }
+  table.data-table th, table.data-table td { border: 1px solid #333333; padding: 4px 6px; vertical-align: middle; }
+  table.data-table th { background: #eeeeee; font-weight: 700; text-align: center; }
+  table.answers { width: 100%; border-collapse: collapse; margin: 8px 0 10px 0; font-size: 9.6pt; page-break-inside: avoid; break-inside: avoid; }
+  table.answers th, table.answers td { border: 1px solid #333333; text-align: center; padding: 2.5px 2px; }
+  table.answers th { background: #eeeeee; font-weight: 700; }
+  .flowchart { margin: 8px 0; padding: 6px; border: 1px solid #ccc; background: #fafafa; display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
+  .fc-node { border: 1px solid #222; background: #fff; padding: 4px 8px; font-size: 9.5pt; font-weight: 600; border-radius: 2px; }
+  .fc-arrow { font-weight: 700; font-size: 12pt; }
 </style>
 </head>
 <body>
 <div class="document">
 
-  <div class="subject-banner">4. वंशाणुक्रम (Heredity)</div>
+  <div class="subject-banner">13. सूचना तथा सञ्चार प्रविधि (Information and Communication Technology)</div>
 
   <!-- ================= GROUP A ================= -->
   <div class="group-header">Group A — बहुवैकल्पिक प्रश्नहरू (Multiple Choice Questions) [1 Mark]</div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">1.</span><div>
-      <span class="ref-tag">[2082 Karnali Q.No. 1b]</span>
-      <span class="np">भ्रूणको लिङ्ग निर्धारणका बारेमा विभिन्न मध्ये सही विकल्प कुन हो ?</span>
-      <span class="en">Which of the following is correct about sex determination of embryo?</span>
+      <span class="ref-tag">[2082 Koshi Q.No. 1b]</span>
+      <span class="np">बेसब्यान्ड प्रसारण सम्बन्धित भनाइ तलका मध्ये कुन सही छ ?</span>
+      <span class="en">Which of the following statements is true about baseband transmission?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>X क्रोमोजोमको कारणले भ्रूण पुरुष बन्छ । (Embryo will develop into a male because of X chromosome.)</span></li>
-      <li><span>ii.</span><span>Y क्रोमोजोमको कारणले भ्रूण पुरुष बन्छ । (Embryo will develop into a male because of Y chromosome.)</span></li>
-      <li><span>iii.</span><span>X क्रोमोजोमको आधारमा लिङ्ग निर्धारण गर्न मिल्दैन । (Gender cannot be determined on the basis of X chromosome.)</span></li>
-      <li><span>iv.</span><span>Y क्रोमोजोमको कारणले गर्दा भ्रूण महिला बन्छ । (Embryo will develop into a female because of Y chromosome.)</span></li>
+      <li><span>i.</span><span>डिजिटल सिग्नललाई एनालग सिग्नलमा परिवर्तन गरेर च्यानलमा पठाइन्छ । (Digital signals are converted to analog signals and sent to the channel.)</span></li>
+      <li><span>ii.</span><span>सिग्नल पठाउन र प्राप्त गर्न फरक फरक च्यानल प्रयोग गरिन्छ । (Separate channels are used for sending and receiving signals.)</span></li>
+      <li><span>iii.</span><span>यसमा सिग्नल पठाउने र प्राप्त गर्ने क्रिया एउटै च्यानलमा सँगसँगै हुन्छ । (Sending and receiving signals are done in the same channel simultaneously.)</span></li>
+      <li><span>iv.</span><span>सामान्यतया यो लामो दुरीको सञ्चारका लागि प्रयोग गरिन्छ । (Generally, it is used for long distance communication.)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">2.</span><div>
-      <span class="ref-tag">[2081 Koshi Q.No. 1b]</span>
-      <span class="np">मोनोहाइब्रिड क्रसको दोस्रो वंशमा देखिने सन्तानहरूको लुत गुण र प्रवल गुणको आधारमा फिनोटाइपिक अनुपात कुन हुन सक्छ ?</span>
-      <span class="en">Which of the following is the phenotypic ratio of monohybrid cross in F2 generation on the basis of recessive and dominant character?</span>
+      <span class="ref-tag">[2082 Lumbini Q.No. 1a]</span>
+      <span class="np">तलको कुन क्रियाकलापमा डिजिटल सिग्नल प्रयोग हुन्छ ?</span>
+      <span class="en">Which of the following activities involves digitals signal?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>1 : 3</span></li>
-      <li><span>ii.</span><span>3 : 1</span></li>
-      <li><span>iii.</span><span>1 : 2 : 1</span></li>
-      <li><span>iv.</span><span>1 : 1 : 2</span></li>
+      <li><span>i.</span><span>आपसमा कुराकानी गर्दा (talking with each other)</span></li>
+      <li><span>ii.</span><span>इन्टरनेटमा कुराकानी गर्दा (chatting on the internet)</span></li>
+      <li><span>iii.</span><span>एन्टेनाजडित टिभी हेर्दा (watching antenna connected TV)</span></li>
+      <li><span>iv.</span><span>लाउडस्पिकरबाट बोल्दा (speaking through a loudspeaker)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">3.</span><div>
-      <span class="ref-tag">[2081 Bagmati Q.No. 1g] [2080 Karnali Q.No. 1b]</span>
-      <span class="np">मानिसको छालाको कोषमा क्रोमोजोमको सङ्ख्या कति हुन्छ ?</span>
-      <span class="en">What is the number of chromosome in human skin cell?</span>
+      <span class="ref-tag">[2082 Karnali Q.No. 1a]</span>
+      <span class="np">दिइएका मध्ये कुन सिग्नललाई कोडिङ गर्न सकिन्छ ?</span>
+      <span class="en">Which of the following signals can be coded?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>40</span></li>
-      <li><span>ii.</span><span>42</span></li>
-      <li><span>iii.</span><span>44</span></li>
-      <li><span>iv.</span><span>46</span></li>
+      <li><span>i.</span><span>एनालग (Analogue)</span></li>
+      <li><span>ii.</span><span>बेसब्यान्ड (Baseband)</span></li>
+      <li><span>iii.</span><span>डिजिटल (Digital)</span></li>
+      <li><span>iv.</span><span>ब्रोडब्यान्ड (Broadband)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">4.</span><div>
-      <span class="ref-tag">[2081 Lumbini Q.No. 1b]</span>
-      <span class="np">चित्रमा दिएको न्युक्लिक एसिडमा मात्र पाइने नाइट्रोजन बेस कुन हो ?</span>
-      <span class="en">Which Nitrogen base is found only in the given figure?</span>
+      <span class="ref-tag">[2082 Sudurpashim Q.No. 1a]</span>
+      <span class="np">तलका मध्ये कुन सिग्नलले एनालग सिग्नलको प्रयोग गर्छ ?</span>
+      <span class="en">Which of the following uses an analogue signal?</span>
     </div></div>
-    <div class="fig-box">[Figure: DNA double helix strand]</div>
     <ol class="options">
-      <li><span>i.</span><span>एडिनिन (Adenine)</span></li>
-      <li><span>ii.</span><span>ग्वानिन (Guanine)</span></li>
-      <li><span>iii.</span><span>साइटोसिन (Cytosine)</span></li>
-      <li><span>iv.</span><span>थाइमिन (Thymine)</span></li>
+      <li><span>i.</span><span>इन्फ्रारेड थर्मोमिटर (Infra-red thermometer)</span></li>
+      <li><span>ii.</span><span>कम्प्युटर (Computer)</span></li>
+      <li><span>iii.</span><span>स्मार्ट घडी (Smart watch)</span></li>
+      <li><span>iv.</span><span>सर्ट वेभ रेडियो रिसिभर (Short wave radio receiver)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">5.</span><div>
-      <span class="ref-tag">[2081 Gandaki Q.No. 1c]</span>
-      <span class="np">तलका मध्ये कुन वंशाणुगत सङ्केतले पुरुष मानवको शरीरलाई जनाउँछ ?</span>
-      <span class="en">Which one of the given genetic code represents the body of male human?</span>
+      <span class="ref-tag">[2081 GIE Q.No. 1a]</span>
+      <span class="np">तलकामध्ये कम्प्युटर मेमोरीको सबैभन्दा सानो एकाइ कुन हो ?</span>
+      <span class="en">Which of the following is the smallest unit of computer memory?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>22 + y</span></li>
-      <li><span>ii.</span><span>44 + xy</span></li>
-      <li><span>iii.</span><span>44 + xx</span></li>
-      <li><span>iv.</span><span>22 + x</span></li>
+      <li><span>i.</span><span>किलोबाइट (Kilobyte)</span></li>
+      <li><span>ii.</span><span>बिट (Bit)</span></li>
+      <li><span>iii.</span><span>मेगाबाइट (Megabyte)</span></li>
+      <li><span>iv.</span><span>गिगाबाइट (Gigabyte)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">6.</span><div>
-      <span class="ref-tag">[2080 GIE Q.No. 1b]</span>
-      <span class="np">मोनोहाइब्रिड क्रसको दोस्रो वंशमा देखिने सन्तानहरूको जिनोटाइपिक अनुपात कुन हुन सक्छ ?</span>
-      <span class="en">Which of the following is the genotypic ratio of monohybrid cross in F2 generation?</span>
+      <span class="ref-tag">[2081 Koshi Q.No. 1a]</span>
+      <span class="np">निम्नमध्ये कम्प्युटर मेमोरीको क्षमता नाप्ने एकाइ कुन हो ?</span>
+      <span class="en">Which of the following unit is used for measuring the capacity of computer memory?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>अग्लो (tall) : होचो (dwarf) = 3 : 1</span></li>
-      <li><span>ii.</span><span>अग्लो (tall) : होचो (dwarf) = 1 : 3</span></li>
-      <li><span>iii.</span><span>शुद्ध अग्लो (pure tall) : टिमाहा अग्लो (hybrid tall) : शुद्ध होचो (pure dwarf) = 1 : 2 : 1</span></li>
-      <li><span>iv.</span><span>शुद्ध होचो (pure dwarf) : शुद्ध अग्लो (pure tall) : टिमाहा अग्लो (hybrid tall) = 1 : 2 : 1</span></li>
+      <li><span>i.</span><span>हर्ज (Hz)</span></li>
+      <li><span>ii.</span><span>किलो हर्ज (KHz)</span></li>
+      <li><span>iii.</span><span>मेगा हर्ज (MHz)</span></li>
+      <li><span>iv.</span><span>गिगा बाइट्स (GB)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">7.</span><div>
-      <span class="ref-tag">[2080 Koshi Q.No. 1i]</span>
-      <span class="np">तल आनुवंशिकतासँग सम्बन्धित एउटा तथ्य र दुईओटा कथनहरू दिइएका छन् :<br>तथ्य (Fact): 1. इनभिट्रो फर्टिलाइजेसन भनेको गर्भाधानको एउटा यस्तो प्रक्रिया हो जसमा एउटा कोषको भ्रूणमा डिम्बकोष र शुक्राणुको मिलन हुन्छ । त्यसपछि मात्र यसलाई आमाको पाठेघरमा पठाइन्छ । (In vitro fertilization is a process of fertilization where an egg is combined with sperm in a glass vessel and then it is transferred in mother's uterus.)<br>कथन (Statements):<br>1. यस प्रक्रियामा शुक्राणुको आवश्यकता हुँदैन । (Sperm is not needed for this process.)<br>2. सरोगेट आमाले आफ्नो पाठेघरमा भ्रूणको विकास गर्न सक्छिन् । (Surrogate mother can grow the embryo in her uterus.)</span>
-      <span class="en">A fact and two statements related with genetics are given below. (Fact: 1. In vitro fertilization is a process of fertilization where an egg is combined with sperm in a glass vessel and then it is transferred in mother's uterus. Statements: 1. Sperm is not needed for this process. 2. Surrogate mother can grow the embryo in her uterus.)</span>
+      <span class="ref-tag">[2081 Madhesh Q.No. 1a]</span>
+      <span class="np">तलको कुन क्रियाकलापमा डिजिटल सिग्नल प्रसारण हुन्छ ?</span>
+      <span class="en">In which of the following activity uses digital signal?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>तथ्य र दुबै कथनहरू सही छन् । (The fact and the statement both are correct.)</span></li>
-      <li><span>ii.</span><span>तथ्य गलत छ र दुबै कथनहरू सही छन् । (Fact is incorrect but both the statements are correct.)</span></li>
-      <li><span>iii.</span><span>तथ्य र कथन 2 सही छन् तर कथन 1 गलत छ । (Fact and statement 2 are correct but statement 1 is incorrect.)</span></li>
-      <li><span>iv.</span><span>तथ्य र कथन 1 सही छन् तर तथ्य 2 गलत छ । (Fact and statement 1 are correct but statement 2 is incorrect.)</span></li>
+      <li><span>i.</span><span>लाउडस्पिकरबाट बोल्दा (Speaking through a loudspeaker)</span></li>
+      <li><span>ii.</span><span>आपसमा प्रत्यक्ष कुराकानी गर्दा (Face to face chatting together)</span></li>
+      <li><span>iii.</span><span>इन्टरनेटमा कुराकानी गर्दा (Chatting in internet)</span></li>
+      <li><span>iv.</span><span>एन्टेनाजडित टिभी हेर्दा (Watching antenna TV)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">8.</span><div>
-      <span class="ref-tag">[2080 Madhesh Q.No. 1c]</span>
-      <span class="np">रातो फूल भएको RR केराउको बोट र सेतो फूल भएको rr फुल्ने केराउको बोटसँग परपरागसेचन गराउँदा पहिलो वंशमा सबै रातो फूल भएको केराउको बोट निस्के, यहाँ रातो कस्तो गुण हो ?</span>
-      <span class="en">When a red-flowered pea plant (RR) crossed with the white-flowered pea plant (rr) in F1 generation, all plants are found red flowered. What type of character is red?</span>
+      <span class="ref-tag">[2081 Lumbini Q.No. 1a]</span>
+      <span class="np">तलका मध्ये अडियो फाइल फर्मेट कुन हो ?</span>
+      <span class="en">Which of the following is an audio file format?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>प्रवल गुण (Dominant character)</span></li>
-      <li><span>ii.</span><span>लुत गुण (Recessive character)</span></li>
-      <li><span>iii.</span><span>फिनोटाइपिक गुण (Phenotypic character)</span></li>
-      <li><span>iv.</span><span>जिनोटाइपिक गुण (Genotypic character)</span></li>
+      <li><span>i.</span><span>SVI</span></li>
+      <li><span>ii.</span><span>WAV</span></li>
+      <li><span>iii.</span><span>MOV</span></li>
+      <li><span>iv.</span><span>3GP</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">9.</span><div>
-      <span class="ref-tag">[2080 Bagmati Q.No. 1h]</span>
-      <span class="np">मेन्डलले आफ्नो प्रयोगका लागि केराउका कतिओटा गुणहरू छानेका थिए ?</span>
-      <span class="en">How many characteristics of pea plant had Mendel selected for his experiment?</span>
+      <span class="ref-tag">[2081 Gandaki Q.No. 1a]</span>
+      <span class="np">निब्बल (Nibble) र बाइट (Byte) बिचको सही सम्बन्ध तलका मध्ये कुन हो ?</span>
+      <span class="en">Which one of the following is the correct relation between nibble and byte?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>11</span></li>
-      <li><span>ii.</span><span>9</span></li>
-      <li><span>iii.</span><span>7</span></li>
-      <li><span>iv.</span><span>5</span></li>
+      <li><span>i.</span><span>1 nibble = 4 byte</span></li>
+      <li><span>ii.</span><span>2 nibble = 1 byte</span></li>
+      <li><span>iii.</span><span>4 nibble = 1 byte</span></li>
+      <li><span>iv.</span><span>8 nibble = 1 byte</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">10.</span><div>
-      <span class="ref-tag">[2080 Gandaki Q.No. 1g]</span>
-      <span class="np">छेउमा दिइएको चार्टअनुसार तलका मध्ये कुन चाहिँ जिनोटाइपिक अनुपात सही छ ?</span>
-      <span class="en">According to the chart given aside, which of the following genotypic ratio is correct?</span>
+      <span class="ref-tag">[2081 Sudhurpashchim Q.No. 1a]</span>
+      <span class="np">एक बाइटमा कति बिट हुन्छ ?</span>
+      <span class="en">How many bits are there in 1 byte?</span>
     </div></div>
-    <table class="data-table">
-      <tr><td></td><td align="center">t</td><td align="center">t</td></tr>
-      <tr><td align="center">T</td><td></td><td></td></tr>
-      <tr><td align="center">t</td><td></td><td></td></tr>
-    </table>
     <ol class="options">
-      <li><span>i.</span><span>2:2 शुद्ध अग्लो र शुद्ध होचो। (Pure tall and pure dwarf)</span></li>
-      <li><span>ii.</span><span>2:2 टिमाहा अग्लो र शुद्ध होचो (Hybrid tall and pure dwarf)</span></li>
-      <li><span>iii.</span><span>2:2 टिमाहा अग्लो र टिमाहा होचो। (Hybrid tall and hybrid dwarf)</span></li>
-      <li><span>iv.</span><span>2:2 शुद्ध अग्लो र टिमाहा होचो। (Pure tall and hybrid dwarf)</span></li>
+      <li><span>i.</span><span>2</span></li>
+      <li><span>ii.</span><span>4</span></li>
+      <li><span>iii.</span><span>6</span></li>
+      <li><span>iv.</span><span>8</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">11.</span><div>
-      <span class="ref-tag">[2080 Lumbini Q.No. 1a]</span>
-      <span class="np">मानिसको प्रजनन कोषमा क्रोमोजोमको सङ्ख्या कति हुन्छ ?</span>
-      <span class="en">What is the number of chromosomes in reproductive cell of human?</span>
+      <span class="ref-tag">[2080 GIE Q.No. 1a]</span>
+      <span class="np">तल दिएका मध्ये नेपालमा भएको सरकारी इन्टरनेट सेवा प्रदायक संस्था कुन हो ?</span>
+      <span class="en">Which of the following is governmental institution of internet service provider in Nepal?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>21</span></li>
-      <li><span>ii.</span><span>23</span></li>
-      <li><span>iii.</span><span>25</span></li>
-      <li><span>iv.</span><span>27</span></li>
+      <li><span>i.</span><span>भायानेट (Vianet)</span></li>
+      <li><span>ii.</span><span>वेब सर्फर (Web surfer)</span></li>
+      <li><span>iii.</span><span>वल्र्ड लिङ्क (World link)</span></li>
+      <li><span>iv.</span><span>नेपाल टेलिकम (Nepal Telecom)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">12.</span><div>
-      <span class="ref-tag">[2080 Karnali Q.No. 1b]</span>
-      <span class="np">तलका मध्ये मानव जातिमा हुने डिप्लोइड क्रोमोजोम सङ्ख्या कुन चाहिँ हो ?</span>
-      <span class="en">Which of the following is the diploid chromosome number of human being?</span>
+      <span class="ref-tag">[2080 Koshi Q.No. 1d]</span>
+      <span class="np">तलका मध्ये कुन बार्थि नेटिजन हो ?</span>
+      <span class="en">Which of the following is netizen?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>46</span></li>
-      <li><span>ii.</span><span>32</span></li>
-      <li><span>iii.</span><span>23</span></li>
-      <li><span>iv.</span><span>12</span></li>
+      <li><span>i.</span><span>इन्टरनेट वितरण गर्ने (Who supplies internet)</span></li>
+      <li><span>ii.</span><span>इन्टरनेट प्रयोग गर्ने (Who uses internet)</span></li>
+      <li><span>iii.</span><span>इन्टरनेट मन पराउने (Who loves internet)</span></li>
+      <li><span>iv.</span><span>इन्टरनेट मर्मत गर्ने (Who repairs internet)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">13.</span><div>
-      <span class="ref-tag">[2080 Sudhurpashchim Q.No. 1b]</span>
-      <span class="np">मानवको सोमाटिक कोषमा कति जोडा क्रोमोजोमहरू हुन्छन् ?</span>
-      <span class="en">How many pairs of chromosomes are there in human somatic cell?</span>
+      <span class="ref-tag">[2080 MP/GP/Karnali Q.No. 1]</span>
+      <span class="np">दिइएको चित्रमा A को लागि कुन सही छ ?</span>
+      <span class="en">Which one is correct for A in the given diagram?</span>
     </div></div>
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 260 90" width="240" height="85" xmlns="http://www.w3.org/2000/svg">
+        <rect x="100" y="15" width="65" height="22" fill="none" stroke="#111" stroke-width="1.3"/>
+        <text x="108" y="30" font-size="9">Modulator</text>
+        <line x1="40" y1="26" x2="100" y2="26" stroke="#111" stroke-width="1.2"/>
+        <polygon points="0,0 -7,-3.5 -7,3.5" fill="#111" transform="translate(90,26)"/>
+        <line x1="165" y1="26" x2="225" y2="26" stroke="#111" stroke-width="1.2"/>
+        <polygon points="0,0 -7,-3.5 -7,3.5" fill="#111" transform="translate(215,26)"/>
+        <ellipse cx="130" cy="65" rx="35" ry="10" fill="none" stroke="#111" stroke-width="1.3"/>
+        <line x1="108" y1="62" x2="150" y2="62" stroke="#111" stroke-width="0.9"/>
+        <line x1="105" y1="68" x2="152" y2="68" stroke="#111" stroke-width="0.9"/>
+        <line x1="132" y1="40" x2="132" y2="55" stroke="#111" stroke-width="1.1"/>
+        <polygon points="0,0 -7,-3.5 -7,3.5" fill="#111" transform="translate(132,43) rotate(-90)"/>
+        <text x="140" y="52" font-size="10" font-weight="bold">A</text>
+      </svg>
+    </div>
     <ol class="options">
-      <li><span>i.</span><span>21 जोडा (21 pairs)</span></li>
-      <li><span>ii.</span><span>22 जोडा (22 pairs)</span></li>
-      <li><span>iii.</span><span>23 जोडा (23 pairs)</span></li>
-      <li><span>iv.</span><span>24 जोडा (24 pairs)</span></li>
+      <li><span>i.</span><span>मोडुलेटेड सिग्नल (Modulated signal)</span></li>
+      <li><span>ii.</span><span>मोडुलेटिङ सिग्नल (Modulating signal)</span></li>
+      <li><span>iii.</span><span>क्यारियर सिग्नल (Carrier signal)</span></li>
+      <li><span>iv.</span><span>इलेक्ट्रिकल सिग्नल (Electrical signal)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">14.</span><div>
-      <span class="np">बहुकोषीय जीवहरूमा शरीरको तन्तुहरूको वृद्धि र निर्माणको लागि हुने प्रक्रिया जिम्मेवार छ ?</span>
-      <span class="en">Which process is responsible for the growth and repair of body tissues in multicellular organisms?</span>
+      <span class="ref-tag">[2080 Lumbini Q.No. 1i]</span>
+      <span class="np">दिइएको चित्रमा P को लागि कुन सही छ ?</span>
+      <span class="en">Which one is correct for P in the given diagram?</span>
     </div></div>
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 260 90" width="240" height="85" xmlns="http://www.w3.org/2000/svg">
+        <rect x="100" y="15" width="65" height="22" fill="none" stroke="#111" stroke-width="1.3"/>
+        <text x="108" y="30" font-size="9">Modulator</text>
+        <line x1="40" y1="26" x2="100" y2="26" stroke="#111" stroke-width="1.2"/>
+        <polygon points="0,0 -7,-3.5 -7,3.5" fill="#111" transform="translate(90,26)"/>
+        <text x="22" y="30" font-size="10" font-weight="bold">P</text>
+        <line x1="165" y1="26" x2="225" y2="26" stroke="#111" stroke-width="1.2"/>
+        <polygon points="0,0 -7,-3.5 -7,3.5" fill="#111" transform="translate(215,26)"/>
+        <ellipse cx="130" cy="65" rx="35" ry="10" fill="none" stroke="#111" stroke-width="1.3"/>
+        <line x1="108" y1="62" x2="150" y2="62" stroke="#111" stroke-width="0.9"/>
+        <line x1="105" y1="68" x2="152" y2="68" stroke="#111" stroke-width="0.9"/>
+        <line x1="132" y1="40" x2="132" y2="55" stroke="#111" stroke-width="1.1"/>
+        <polygon points="0,0 -7,-3.5 -7,3.5" fill="#111" transform="translate(132,43) rotate(-90)"/>
+      </svg>
+    </div>
     <ol class="options">
-      <li><span>i.</span><span>कोष विभाजन (Cell division)</span></li>
-      <li><span>ii.</span><span>DNA रेप्लिकेसन (DNA replication)</span></li>
-      <li><span>iii.</span><span>प्रोटिन संश्लेषण (Protein synthesis)</span></li>
-      <li><span>iv.</span><span>मियोसिस (Meiosis)</span></li>
+      <li><span>i.</span><span>मोडुलेटिङ सिग्नल (Modulating signal)</span></li>
+      <li><span>ii.</span><span>मोडुलेटेड सिग्नल (Modulated signal)</span></li>
+      <li><span>iii.</span><span>इलेक्ट्रिकल सिग्नल (Electrical signal)</span></li>
+      <li><span>iv.</span><span>क्यारियर सिग्नल (Carrier signal)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">15.</span><div>
-      <span class="np">कोष चक्रको कुन चरणमा DNA रेप्लिकेसन हुन्छ ?</span>
-      <span class="en">During which stage of the cell cycle does DNA replication occur?</span>
+      <span class="ref-tag">[2080 Karnali Q.No. 1a]</span>
+      <span class="np">नेटवर्क अथवा इन्टरनेटको सक्रिय प्रयोग गर्ने व्यक्तिलाई के भनिन्छ ?</span>
+      <span class="en">What do the people call who use networks or internets actively?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>इन्टरफेज (Interphase)</span></li>
-      <li><span>ii.</span><span>प्रोफेज (Prophase)</span></li>
-      <li><span>iii.</span><span>मेटाफेज (Metaphase)</span></li>
-      <li><span>iv.</span><span>टेलोफेज (Telophase)</span></li>
+      <li><span>i.</span><span>नागरिक (Citizens)</span></li>
+      <li><span>ii.</span><span>अनलाइन व्यवस्थापक (Online managers)</span></li>
+      <li><span>iii.</span><span>अडियो भिडियो सम्पादक (Audio-video editors)</span></li>
+      <li><span>iv.</span><span>नेटिजन (Netizens)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">16.</span><div>
-      <span class="np">कुन प्रकारको कोष विभाजनले दुई समान सन्तति कोषहरू बनाउँछ ?</span>
-      <span class="en">Which type of cell division results in the formation of two identical daughter cells?</span>
+      <span class="np">तलका मध्ये कुनले निरन्तर उतार-चढावको चित्रण गर्छ र अनन्त सङ्ख्यामा मानहरू हुन सक्छ ?</span>
+      <span class="en">Which of the following is characterized by continuous fluctuations and can have an infinite number of values?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>माइटोसिस (Mitosis)</span></li>
-      <li><span>ii.</span><span>मियोसिस (Meiosis)</span></li>
-      <li><span>iii.</span><span>साइटोकाइनेसिस (Cytokinesis)</span></li>
-      <li><span>iv.</span><span>क्यारियोकाइनेसिस (Karyokinesis)</span></li>
+      <li><span>i.</span><span>एनालग सिग्नल (Analog signal)</span></li>
+      <li><span>ii.</span><span>डिजिटल सिग्नल (Digital signal)</span></li>
+      <li><span>iii.</span><span>दुबै एनालग र डिजिटल सिग्नलहरू (Both analog and digital signals)</span></li>
+      <li><span>iv.</span><span>माथिका कुनै पनि होइन (None of the above)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">17.</span><div>
-      <span class="np">तलका मध्ये कुन न्युक्लिक एसिड होइन ?</span>
-      <span class="en">Which of the following is not a nucleic acid?</span>
+      <span class="np">कुन प्रकारका सिग्नललाई अल्गा मान वा बाइनरी अङ्कद्वारा प्रतिनिधित्व गरिन्छ ?</span>
+      <span class="en">Which type of signal is represented by discrete values or binary digits?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>DNA</span></li>
-      <li><span>ii.</span><span>RNA</span></li>
-      <li><span>iii.</span><span>प्रोटिन (Protein)</span></li>
-      <li><span>iv.</span><span>ATP</span></li>
+      <li><span>i.</span><span>एनालग सिग्नल (Analog signal)</span></li>
+      <li><span>ii.</span><span>डिजिटल सिग्नल (Digital signal)</span></li>
+      <li><span>iii.</span><span>दुबै एनालग र डिजिटल सिग्नलहरू (Both analog and digital signals)</span></li>
+      <li><span>iv.</span><span>माथिका कुनै पनि होइन (None of the above)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">18.</span><div>
-      <span class="np">धेरै जीवहरूमा व्यक्तिको लिङ्ग निर्धारण गर्न कुन प्रक्रिया जिम्मेवार हुन्छ ?</span>
-      <span class="en">Which process is responsible for determining the sex of an individual in many organisms?</span>
+      <span class="np">एक बाइटमा कतिओटा बिटहरू हुन्छन् ?</span>
+      <span class="en">How many bits are there in a byte?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>DNA रेप्लिकेसन (DNA replication)</span></li>
-      <li><span>ii.</span><span>माइटोसिस (Mitosis)</span></li>
-      <li><span>iii.</span><span>मियोसिस (Meiosis)</span></li>
-      <li><span>iv.</span><span>लिङ्ग निर्धारण (Sex determination)</span></li>
+      <li><span>i.</span><span>4</span></li>
+      <li><span>ii.</span><span>8</span></li>
+      <li><span>iii.</span><span>16</span></li>
+      <li><span>iv.</span><span>32</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">19.</span><div>
-      <span class="np">कुन शब्दले जीवहरूमा वंशाणुगत र फरकपनाको अध्ययनलाई बुझाउँछ ?</span>
-      <span class="en">Which term refers to the study of heredity and variation in organisms?</span>
+      <span class="np">स्याटेलाइट टिभी टेक्नोलोजीमा कसरी डिजिटल सिग्नलहरू स्याटेलाइट डिसबाट टिभी रिसिभरसम्म प्रसारित हुन्छन् ?</span>
+      <span class="en">In satellite TV technology, how do digital signals transmit from the satellite dish to the TV receiver?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>पारिस्थितिकी (Ecology)</span></li>
-      <li><span>ii.</span><span>आनुवंशिक (Genetics)</span></li>
-      <li><span>iii.</span><span>क्रमविकास (Evolution)</span></li>
-      <li><span>iv.</span><span>फिजियोलोजी (Physiology)</span></li>
+      <li><span>i.</span><span>रेडियो तरङ्गहरूमार्फत (Through radio waves)</span></li>
+      <li><span>ii.</span><span>फाइबर अप्टिकल केबलहरूमार्फत (Through fibre-optic cables)</span></li>
+      <li><span>iii.</span><span>स्याटेलाइट सिग्नलमार्फत (Through satellite signals)</span></li>
+      <li><span>iv.</span><span>टेलिफोन लाइनहरूमार्फत (Through telephone lines)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">20.</span><div>
-      <span class="np">जीवको भौतिक विशेषताहरू वर्णन गर्न प्रयोग गरिने शब्द के हो ?</span>
-      <span class="en">What is the term used to describe the physical characteristics of an organism?</span>
+      <span class="np">स्याटेलाइट टिभी प्रविधिमार्फत सयौँ टिभी च्यानलहरू कसरी हाम्रो घरमा पुग्छन् ?</span>
+      <span class="en">How do hundreds of TV channels reach our homes via satellite TV technology?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>जिनोटाइप (Genotype)</span></li>
-      <li><span>ii.</span><span>फेनोटाइप (Phenotype)</span></li>
-      <li><span>iii.</span><span>एलिल (Allele)</span></li>
-      <li><span>iv.</span><span>होमोजाइगस (Homozygous)</span></li>
+      <li><span>i.</span><span>तिनीहरू एनालग सिग्नलहरूमार्फत मात्र प्रसारित हुन्छन् । (They are transmitted through analog signals only)</span></li>
+      <li><span>ii.</span><span>तिनीहरू डिजिटल सिग्नलहरूमार्फत मात्र प्रसारित हुन्छन् । (They are transmitted through digital signals only)</span></li>
+      <li><span>iii.</span><span>तिनीहरू एनालग र डिजिटल सिग्नलको संयोजनबाट प्रसारित हुन्छन् । (They are transmitted through a combination of analog and digital signals)</span></li>
+      <li><span>iv.</span><span>तिनीहरू इन्टरनेट केबलहरूमार्फत प्रसारित हुन्छन् । (They are transmitted through internet cables)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">21.</span><div>
-      <span class="np">आधुनिक आनुवंशिका पिता भनेर कसलाई चिनिन्छ ?</span>
-      <span class="en">Who is known as the father of genetics?</span>
+      <span class="np">डिजिटल सिटिजन हुनुको अर्थ के हो ?</span>
+      <span class="en">What does being a digital citizen mean?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>चार्ल्स डार्विन (Charles Darwin)</span></li>
-      <li><span>ii.</span><span>जर्ज मेन्डल (Gregor Mendel)</span></li>
-      <li><span>iii.</span><span>जेम्स वाटसन (James Watson)</span></li>
-      <li><span>iv.</span><span>फ्रान्सिस क्रिक (Francis Crick)</span></li>
+      <li><span>i.</span><span>डिजिटल उपकरणको स्वामित्व (Owning a digital device)</span></li>
+      <li><span>ii.</span><span>अनलाइन उपस्थिति हुनु (Having an online presence)</span></li>
+      <li><span>iii.</span><span>डिजिटल प्रविधिलाई जिम्मेवार र नैतिक रूपमा प्रयोग गर्नु । (Using digital technology responsibly and ethically)</span></li>
+      <li><span>iv.</span><span>सामाजिक सञ्जाल बारम्बार प्रयोग गर्नु । (Using social media frequently)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">22.</span><div>
-      <span class="np">केराउको बिरुवामा मेन्डलको प्रयोगले के देखाएको छ ?</span>
-      <span class="en">What did Mendel's experiments with pea plants demonstrate?</span>
+      <span class="np">निम्न मध्ये कुन एउटा डिजिटल नागरिकको जिम्मेवारी हो ?</span>
+      <span class="en">Which of the following is the responsibility of a digital citizen?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>वंशाणुको उपस्थिति (The presence of genes)</span></li>
-      <li><span>ii.</span><span>प्राकृतिक वयनको अवधारणा (The concept of natural selection)</span></li>
-      <li><span>iii.</span><span>क्रमविकासमा उत्परिवर्तनको भूमिका (The role of mutations in evolution)</span></li>
-      <li><span>iv.</span><span>इनहेरिटेन्सका नियमहरू (The laws of inheritance)</span></li>
+      <li><span>i.</span><span>प्रतिबन्धबिना व्यक्तिगत जानकारी अनलाइन साझेदारी गर्नु । (Sharing personal information online without restrictions)</span></li>
+      <li><span>ii.</span><span>अरूलाई साइबर धम्की दिनु (Cyberbullying others)</span></li>
+      <li><span>iii.</span><span>अरूको अनलाइन गोपनीयता र बौद्धिक सम्पत्तिको सम्मान गर्नु । (Respecting others' online privacy and intellectual property)</span></li>
+      <li><span>iv.</span><span>अनलाइन सुरक्षा उपायहरू बेवास्ता गर्नु । (Ignoring online safety measures)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">23.</span><div>
-      <span class="np">कुन शब्दले व्यावहारिक उद्देश्यका लागि जीवको जिनको हेरफेरलाई बुझाउँछ ?</span>
-      <span class="en">What term refers to the deliberate manipulation of an organism's genes for practical purposes?</span>
+      <span class="np">अनलाइन रेपुटेसनले केलाई जनाउँछ ?</span>
+      <span class="en">What does online reputation refer to?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>जेनेटिक इन्जिनियरिङ (Genetic engineering)</span></li>
-      <li><span>ii.</span><span>प्राकृतिक वयन (Natural selection)</span></li>
-      <li><span>iii.</span><span>उत्परिवर्तन (Mutation)</span></li>
-      <li><span>iv.</span><span>हाइब्रिडाइजेसन (Hybridization)</span></li>
+      <li><span>i.</span><span>सामाजिक सञ्जालमा अनुयायीहरूको सङ्ख्या (The number of followers on social media)</span></li>
+      <li><span>ii.</span><span>उनीहरूको अनलाइन गतिविधिहरूमा आधारित व्यक्तिको धारणा (The perception of an individual based on their online activities)</span></li>
+      <li><span>iii.</span><span>इन्टरनेट जडानको गुणस्तर (The quality of the internet connection)</span></li>
+      <li><span>iv.</span><span>अनलाइन खाताहरूको सुरक्षा (The security of online accounts)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">24.</span><div>
-      <span class="np">तलका मध्ये कुन मियोसिसको उत्पादन होइन ?</span>
-      <span class="en">Which of the following is not a product of meiosis?</span>
+      <span class="np">डिजिटल आरोग्यताले केलाई जोड दिन्छ ?</span>
+      <span class="en">What does digital well-being emphasize?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>ग्यामेट (Gametes)</span></li>
-      <li><span>ii.</span><span>सोमाटिक कोष (Somatic cells)</span></li>
-      <li><span>iii.</span><span>ह्याप्लोइड कोष (Haploid cells)</span></li>
-      <li><span>iv.</span><span>आनुवंशिक फरकपना (Genetic variation)</span></li>
+      <li><span>i.</span><span>स्क्रिन समय सीमित गर्ने र प्रविधिको प्रयोगसँग स्वस्थ सन्तुलन कायम गर्नु । (Limiting screen time and maintaining a healthy balance with technology usage)</span></li>
+      <li><span>ii.</span><span>नवीनतम डिजिटल उपकरणहरू प्रयोग गर्नु । (Using the latest digital devices)</span></li>
+      <li><span>iii.</span><span>अनलाइन अन्तरक्रियालाई पूर्ण रूपमा बेवास्ता गर्नु । (Avoiding online interactions altogether)</span></li>
+      <li><span>iv.</span><span>अनलाइन जडान रहनु । (Staying connected online all the time)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">25.</span><div>
-      <span class="np">निम्न मध्ये कुन महिलाको शरीरमा रहेका कोषको क्रोमोजोमको सङ्केत गर्दछ ?</span>
-      <span class="en">Which of the following indicates the chromosomes of the cells in the female body?</span>
+      <span class="np">तपाईंलाई Microsoft PowerPoint को कुन विशेषताले तपाईंको प्रस्तुतीकरणको दृश्य अपिल बढाउन अनुमति दिन्छ ?</span>
+      <span class="en">Which feature of Microsoft PowerPoint allows you to enhance the visual appeal of your presentation?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>44 + XY</span></li>
-      <li><span>ii.</span><span>44 + XX</span></li>
-      <li><span>iii.</span><span>22 + XY</span></li>
-      <li><span>iv.</span><span>22 + XX</span></li>
+      <li><span>i.</span><span>फर्म्याटिङ टेक्स्ट (Formatting text)</span></li>
+      <li><span>ii.</span><span>लेआउट (Layout)</span></li>
+      <li><span>iii.</span><span>डिजाइन थिम (Design theme)</span></li>
+      <li><span>iv.</span><span>स्लाइड ट्रान्जिसन (Slide transition)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">26.</span><div>
-      <span class="np">आँपमा जम्मा क्रोमोजोमको सङ्ख्या ..... हुन्छ ।</span>
-      <span class="en">The total pairs of chromosome in a cell of mango is....</span>
+      <span class="np">तपाईंलाई Microsoft PowerPoint को कुन सुविधाले स्लाइडहरू कसरी एउटाबाट अर्कोमा परिवर्तन गर्न निर्दिष्ट अनुमति दिन्छ ?</span>
+      <span class="en">Which feature of Microsoft PowerPoint allows you to specify how slides change from one to the next?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>20</span></li>
-      <li><span>ii.</span><span>10</span></li>
-      <li><span>iii.</span><span>25</span></li>
-      <li><span>iv.</span><span>23</span></li>
+      <li><span>i.</span><span>फर्म्याटिङ टेक्स्ट (Formatting text)</span></li>
+      <li><span>ii.</span><span>लेआउट (Layout)</span></li>
+      <li><span>iii.</span><span>डिजाइन थिम (Design theme)</span></li>
+      <li><span>iv.</span><span>स्लाइड ट्रान्जिसन (Slide transition)</span></li>
     </ol>
   </div>
 
   <div class="q-item">
     <div class="q-stem"><span class="q-num">27.</span><div>
-      <span class="np">रेडियोथेरापी प्रयोगशालामा कार्यरत प्राविधिकको विवाहको लामो समयपछि पनि सन्तान नभएको अवस्थामा परीक्षण गरिएको थियो । लामो समयको परीक्षण पछि पत्ता लगाइयो की उसको सन्तान उत्पादन क्षमता कम भएको छ किनभने</span>
-      <span class="en">A technician working in a radio therapy laboratory was tested after a longtime of marriage when there was no childbirth. After the test, it was found that his child production capacity was reduced because</span>
+      <span class="np">समाजमा डिजिटल प्रविधिको प्रभाव के हो ?</span>
+      <span class="en">What is the impact of digital technology on society?</span>
     </div></div>
     <ol class="options">
-      <li><span>i.</span><span>उसले लामो समयसम्म उच्च तीव्रता विकिरणमा काम गर्‍यो (He worked in high intensity radiation for a long time)</span></li>
-      <li><span>ii.</span><span>उसले प्रयोगशालामा रासायनिक काम गर्‍यो (He worked properly at laboratory)</span></li>
-      <li><span>iii.</span><span>उसले घरमा काम गर्‍यो (He worked at home)</span></li>
-      <li><span>iv.</span><span>तिनीहरूमध्ये कुनै पनि होइन (None of them)</span></li>
+      <li><span>i.</span><span>बढ्दो सामाजिक अलगाव र विच्छेदन (Increased social isolation and disconnection)</span></li>
+      <li><span>ii.</span><span>शैक्षिक अवसरहरूमा सीमित पहुँच (Limited access to educational opportunities)</span></li>
+      <li><span>iii.</span><span>विश्वव्यापीकरण र अन्तरसम्बन्धहरू सहजता (Facilitated globalization and interconnectedness)</span></li>
+      <li><span>iv.</span><span>अनलाइन सेवाहरू र प्लेटफर्महरूमा कम निर्भरता (Decreased reliance on online services and platforms)</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">28.</span><div>
+      <span class="np">तलका मध्ये अडियो फाइल फर्मेट कुन हो ?</span>
+      <span class="en">Which one of the following is audio file format?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>.3GP</span></li>
+      <li><span>ii.</span><span>.MP4</span></li>
+      <li><span>iii.</span><span>.SVI</span></li>
+      <li><span>iv.</span><span>.MP3</span></li>
+    </ol>
+  </div>
+
+  <div class="q-item">
+    <div class="q-stem"><span class="q-num">29.</span><div>
+      <span class="np">सामाजिक सञ्जालहरूमा समय समयमा नयाँ वैज्ञानिक आविष्कारहरूबारे जानकारी पोस्ट गर्ने व्यवहारले के सङ्केत गर्छ ?</span>
+      <span class="en">What does the behaviors of posting information about new scientific discoveries from time to time on social networks indicate?</span>
+    </div></div>
+    <ol class="options">
+      <li><span>i.</span><span>सामाजिक सञ्जालको अवैज्ञानिक प्रयोग (Unscientific use of social networks)</span></li>
+      <li><span>ii.</span><span>डिजिटल वेल बिइङ सिप (Digital well-being skill)</span></li>
+      <li><span>iii.</span><span>डिजिटल प्रतिष्ठा व्यवस्थापन (Digital reputation management)</span></li>
+      <li><span>iv.</span><span>माथिका सबै (All of them)</span></li>
     </ol>
   </div>
 
@@ -631,788 +510,252 @@
       <th>1.</th><th>2.</th><th>3.</th><th>4.</th><th>5.</th><th>6.</th><th>7.</th><th>8.</th><th>9.</th><th>10.</th><th>11.</th><th>12.</th><th>13.</th><th>14.</th><th>15.</th>
     </tr>
     <tr>
-      <td>ii</td><td>ii</td><td>iv</td><td>iv</td><td>ii</td><td>iii</td><td>iii</td><td>i</td><td>iii</td><td>ii</td><td>ii</td><td>i</td><td>iii</td><td>i</td><td>i</td>
+      <td>iii</td><td>ii</td><td>iii</td><td>iv</td><td>ii</td><td>iv</td><td>iii</td><td>ii</td><td>ii</td><td>iv</td><td>iv</td><td>ii</td><td>ii</td><td>i</td><td>iv</td>
     </tr>
     <tr>
-      <th>16.</th><th>17.</th><th>18.</th><th>19.</th><th>20.</th><th>21.</th><th>22.</th><th>23.</th><th>24.</th><th>25.</th><th>26.</th><th>27.</th><th colspan="3"></th>
+      <th>16.</th><th>17.</th><th>18.</th><th>19.</th><th>20.</th><th>21.</th><th>22.</th><th>23.</th><th>24.</th><th>25.</th><th>26.</th><th>27.</th><th>28.</th><th>29.</th><th></th>
     </tr>
     <tr>
-      <td>i</td><td>iii</td><td>iv</td><td>ii</td><td>ii</td><td>ii</td><td>iv</td><td>i</td><td>ii</td><td>ii</td><td>i</td><td>i</td><td colspan="3"></td>
+      <td>i</td><td>ii</td><td>ii</td><td>i</td><td>iii</td><td>iii</td><td>iii</td><td>ii</td><td>i</td><td>iii</td><td>iv</td><td>iii</td><td>iv</td><td>iii</td><td></td>
     </tr>
   </table>
 
   <!-- ================= GROUP B ================= -->
   <div class="group-header">Group B — अति छोटो प्रश्नहरू (Very Short Questions) [1 Mark]</div>
 
-  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 Karnali Q.No. 2h]</span> <span class="np">बच्चा नहुने दम्पतीहरूका लागि IVF एक वरदान हो, किन ?</span><span class="en">IVF is a boon for childless couple, why?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2081 Bagmati Q.No. 2g]</span> <span class="np">कालो (Bb) र खैरो (bb) कुकुरबिच क्रस गराउँदा दोस्रो वंशमा निस्केले कालो र खैरो सन्तानको अनुपात लेख्नुहोस् ।</span><span class="en">When black (Bb) and brown (bb) dogs are crossed, what is the genotypic ratio at second filial generation?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2081 Lumbini Q.No. 2c]</span> <span class="np">जेब्रा र घोडाबिच क्रस प्रजनन गराएर उत्पादन हुने टिमाहा जनावर कुन हो ?</span><span class="en">Which hybrid animal is produced by the cross between zebra and horse?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2080 Koshi Q.No. 2h]</span> <span class="np">RNA को पूरा रूप लेख्नुहोस् ।</span><span class="en">Write the full form of RNA.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2080 Madhesh Q.No. 2a]</span> <span class="np">DNA को पूरा रूप लेख्नुहोस् ।</span><span class="en">Write the full form of DNA.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div><span class="ref-tag">[2080 Lumbini Q.No. 2g]</span> <span class="np">टिमाहा कालो (Bb) खरायो र शुद्ध खैरो खरायोबिच परपरागण गराउँदा पहिलो वंशमा कस्तो सन्ततिहरू जन्मिन्छन् ? चार्टद्वारा देखाउनुहोस् ।</span><span class="en">What type of offspring will be formed in first filial generation when black (Bb) and brown (bb) rabbits are crossed?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div><span class="np">वंशाणुक्रम भनेको के हो ?</span><span class="en">What is heredity?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div><span class="np">एक जोडी शुद्ध तर फरक गुण भएका माउ जीवहरूबिच परपरागसेचन गरिएपछि भने त्यस्तो परपरागसेचनलाई के भनिन्छ ?</span><span class="en">What is the cross between two parents having a single pair of contrasting character called?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="np">मानिसको शरीरको कोषमा कति जोडी क्रोमोजोम रहेका हुन्छन् ?</span><span class="en">How many pairs of chromosomes are present in a human body cell?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">10.</span><div><span class="np">मेन्डलको प्रयोगअनुसार केराको दोस्रो वंशमा प्रबल र लुत गुणहरूको अनुपात कति हुन्छ ?</span><span class="en">What is the ratio of dominant and recessive characters in F2 generation of pea plant of Mendel's experiment?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div><span class="np">क्रोमोजोम भनेको के हो ?</span><span class="en">Define chromosome.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="np">मेन्डलको लैङ्गिक शुद्धताको नियम उल्लेख गर्नुहोस् ।</span><span class="en">State Mendel's law of purity of gametes.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div><span class="np">डाइहाइब्रिड क्रस भन्नाले के बुझिन्छ ?</span><span class="en">What is dihybrid cross?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="np">क्रोमोजोम के को मिश्रण बनेको हुन्छ ?</span><span class="en">What is a chromosome made up of?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="np">केराउको वैज्ञानिक नाम के हो ?</span><span class="en">Write the scientific name of pea.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div><span class="np">मोनोहाइब्रिड क्रस भनेको के हो ?</span><span class="en">Define monohybrid cross.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div><span class="np">फिनोटाइप भनेको के हो ?</span><span class="en">What is phenotype?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div><span class="np">सेक्स क्रोमोजोम भनेको के हो ?</span><span class="en">What is a sex chromosome?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">19.</span><div><span class="np">जीव कोष दुईपटक नयाँ कोषहरू बन्ने प्रक्रियालाई के भनिन्छ ?</span><span class="en">What is the process by which cells divide and replicate?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">20.</span><div><span class="np">दुई किसिमका न्युक्लिक एसिडहरूको नाम लेख्नुहोस् ।</span><span class="en">What are the two types of nucleic acids involved in heredity?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">21.</span><div><span class="np">कुन कुन क्रोमोजोमहरूले लिङ्ग निर्धारण गर्छन् ?</span><span class="en">Which chromosomes determine the sex of an organism?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div><span class="np">वंशाणु भनेको के हो ? (What is a gene?)</span><span class="en">What is a gene?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div><span class="np">सोमाटिक क्रोमोजोम भनेको के हो ?</span><span class="en">What is meant by somatic chromosome?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div><span class="np">कृत्रिम गर्भाधान (AI) भनेको के हो ?</span><span class="en">What is artificial insemination?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">25.</span><div><span class="np">इन भिट्रो फर्टिलाइजेसन भनेको के हो ?</span><span class="en">What is in vitro fertilization?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div><span class="np">आनुवंशिक प्रविधि भनेको के हो ?</span><span class="en">What is genetic technology?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">27.</span><div><span class="np">कृषिमा आनुवंशिक प्रविधिको प्रयोग किन गरिन्छ ?</span><span class="en">What is the purpose of genetic technology in the field of agriculture?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">28.</span><div><span class="np">मानिसमा कुन कुन क्रोमोजोमहरूले लिङ्ग निर्धारण गर्छन् ?</span><span class="en">Which chromosome determines the sex of the human?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">29.</span><div><span class="np">टिमाहा भन्नाले के बुझिन्छ ?</span><span class="en">What is a hybrid?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 GIE Q.No. 2b]</span> <span class="np">एनालग सिग्नल र डिजिटल सिग्नलबिच एउटा फरक लेख्नुहोस् ।</span><span class="en">Write one difference between analogue signal and digital signal.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2082 Madhesh Q.No. 2a]</span> <span class="np">एनालग सिग्नल र डिजिटल सिग्नलबिच कुनै एउटा फरक लेख्नुहोस् ।</span><span class="en">Write a difference between analogue signal and digital signal.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 2b]</span> <span class="np">डिजिटल सङ्केतलाई जनाउने नामाङ्कित ग्राफ खिच्नुहोस् ।</span><span class="en">Draw a labelled graph to show digital signal?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2082 Gandaki Q.No. 2b]</span> <span class="np">क्यु आर कोडको कुनै एक उपयोगिता लेख्नुहोस् ।</span><span class="en">Write an application of QR code.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2081 Bagmati Q.No. 2d] [2081 Gandaki Q.No. 2a]</span> <span class="np">असल नेटिजनले अपनाउनुपर्ने एउटा सजगता लेख्नुहोस् ।</span><span class="en">Write a precaution to be taken by a good netizen.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div><span class="ref-tag">[2081 Karnali Q.No. 2a]</span> <span class="np">अनलाइन रेपुटेसन भनेको के हो ?</span><span class="en">What is online reputation?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div><span class="ref-tag">[2080 GIE Q.No. 2a]</span> <span class="np">डिजिटल सञ्चार र एनालग सञ्चारबिच कुनै एक फरक लेख्नुहोस् ।</span><span class="en">Write a difference between digital communication and analogue communication.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div><span class="ref-tag">[2080 Bagmati Q.No. 2a]</span> <span class="np">कम्प्युटर मेमोरीको सबैभन्दा सानो एकाइ कुन हो ?</span><span class="en">What is the smallest unit of computer memory?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="ref-tag">[2080 Gandaki Q.No. 2a]</span> <span class="np">कम्प्युटर प्रणालीमा DAC को प्रयोग गर्नुको उद्देश्य के हो ?</span><span class="en">What is the purpose of using DAC in computer systems?</span></div></div></div>
 
   <div class="q-item">
-    <div class="q-stem"><span class="q-num">30.</span><div><span class="np">दिइएका बुँदाहरूलाई परिभाषित गर्नुहोस् ।</span><span class="en">Define the following terms.</span></div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>आनुवंशिकता परिमार्जित जीवहरू (Genetically modified organisms)</span></li>
-      <li><span>b.</span><span>छनौट प्रजनन (Selective breeding)</span></li>
-      <li><span>c.</span><span>लाइन प्रजनन (Line breeding)</span></li>
-    </ul>
+    <div class="q-stem"><span class="q-num">10.</span><div>
+      <span class="ref-tag">[2080 Gandaki Q.No. 2c]</span>
+      <span class="np">दिइएको ग्राफमा कुन बिन्दुमा डिजिटल सिग्नलको स्विच अफ गरिएको छ ?</span>
+      <span class="en">At which point of the graph of digital signal switch is off?</span>
+    </div></div>
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 240 110" width="210" height="105" xmlns="http://www.w3.org/2000/svg">
+        <line x1="35" y1="85" x2="220" y2="85" stroke="#111" stroke-width="1.3"/>
+        <line x1="35" y1="85" x2="35" y2="15" stroke="#111" stroke-width="1.3"/>
+        <polyline points="35,85 70,85 70,30 125,30 125,85 175,85 175,30 210,30 210,85" fill="none" stroke="#111" stroke-width="1.5"/>
+        <text x="5" y="25" font-size="9">5V</text>
+        <text x="5" y="88" font-size="9">0V</text>
+        <text x="90" y="24" font-size="10" font-weight="bold">B</text>
+        <text x="185" y="24" font-size="10" font-weight="bold">C</text>
+        <text x="88" y="80" font-size="10" font-weight="bold">A</text>
+      </svg>
+    </div>
   </div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">31.</span><div><span class="np">तल दिइएका जीवहरूको छोटो परिचय दिनुहोस् ।</span><span class="en">Introduce the following organisms briefly.</span></div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>लाइगर (Liger)</span></li>
-      <li><span>b.</span><span>टाइगन (Tigon)</span></li>
-      <li><span>c.</span><span>बिफालो (Beefalo)</span></li>
-      <li><span>d.</span><span>जेब्राइड (Zebroid)</span></li>
-      <li><span>e.</span><span>खच्चर (Mule)</span></li>
-      <li><span>f.</span><span>पोमाटो (Pomato)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">32.</span><div><span class="np">न्युक्लियोसाइड भनेको के हो ?</span><span class="en">What is a nucleoside?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">33.</span><div><span class="np">न्युक्लियोटाइड भनेको के हो ?</span><span class="en">What is a nucleotide?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">34.</span><div><span class="np">डीएनए परीक्षण भनेको के हो ?</span><span class="en">What is a DNA test?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">35.</span><div><span class="np">एम्नियोसेन्टेसिस भनेको के हो ?</span><span class="en">What is amniocentesis?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div><span class="ref-tag">[2080 Lumbini Q.No. 2d]</span> <span class="np">डिजिटल सिग्नललाई कुन प्रयोजनका लागि एनालग सिग्नलमा परिवर्तन गरिन्छ ?</span><span class="en">For what purpose is digital signal changed into analogue signal?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="ref-tag">[2080 Sudhurpashchim Q.No. 2a]</span> <span class="np">नेटिजनसिपको परिभाषा दिनुहोस् ।</span><span class="en">Define netizenship.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div><span class="np">ICT मा प्रयोग हुने दुई मुख्य प्रकारका सिग्नलहरू के के हुन् ?</span><span class="en">What are the two main types of signals used in ICT?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="np">डिजिटल सूचनाको आधारभूत एकाइ के हो ?</span><span class="en">What is the basic unit of digital information?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="np">स्याटेलाइट टिभीमा डिजिटल सिग्नलहरू कसरी प्रसारण गरिन्छ ?</span><span class="en">How are digital signals transmitted in satellite TVs?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div><span class="np">स्याटेलाइट टिभी प्रविधिमार्फत सयौँ टिभी च्यानलहरू कसरी प्रसारित हुन्छन् ?</span><span class="en">How do hundreds of TV channels reach our homes via satellite TV technology?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div><span class="np">एउटा डिजिटल सिग्नललाई अर्कोमा रूपान्तरण गर्ने प्रक्रियालाई के भनिन्छ ?</span><span class="en">What is the process of converting one digital signal to another called?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div><span class="np">समाजमा डिजिटल प्रविधिको प्रभाव के छ ?</span><span class="en">What is the impact of digital technology on society?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">19.</span><div><span class="np">डिजिटल नागरिक भनेको के हो ?</span><span class="en">What is a digital citizen?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">20.</span><div><span class="np">डिजिटल नागरिकको जिम्मेवारी के हो ?</span><span class="en">What is the responsibility of a digital citizen?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">21.</span><div><span class="np">माइक्रोसफ्ट पावरप्वाइन्टको एक विशेषता लेख्नुहोस् ।</span><span class="en">Write one feature of Microsoft PowerPoint.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div><span class="np">अप्टिकल फाइबरको एउटा उपयोगिता लेख्नुहोस् ।</span><span class="en">Write one utility of optical fiber.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div><span class="np">हाम्रो दैनिक जीवनमा डिजिटल भिडियोका कुनै दुई सकारात्मक प्रभावहरू उल्लेख गर्नुहोस् ।</span><span class="en">Mention any two positive impacts of digital media in our daily life.</span></div></div></div>
 
   <!-- ================= GROUP C ================= -->
   <div class="group-header">Group C — छोटो प्रश्नहरू (Short Questions) [2 Marks]</div>
 
-  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 GIE Q.No. 8]</span> <span class="np">सरोगेट आमाले आफ्नो पाठेघरमा भ्रूणको विकास गर्ने गर्भाधान कुन हो ? यो गर्भाधान प्रक्रिया निःसन्तान दम्पतिका लागि कसरी वरदान साबित भएको छ ?</span><span class="en">Which fertilization process is responsible for surrogate mother to grow the embryo in her womb? How is this process a boon for infertile couples?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2082 Koshi Q.No. 8]</span> <span class="np">मानिसमा हुने लिङ्ग निर्धारणको नामाङ्कित चार्ट कोर्नुहोस् ।</span><span class="en">Draw a labelled chart showing the sex determination process in human beings.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2082 Madhesh Q.No. 7]</span> <span class="np">कुन कोष विभाजनलाई समीकरणीय कोष विभाजन भनिन्छ र किन ?</span><span class="en">Which cell division is called equational cell division and why?</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">4.</span><div>
-      <span class="ref-tag">[2082 Madhesh Q.No. 8]</span>
-      <span class="np">चित्रमा देखाइएको प्रक्रियाको कुनै दुईओटा फाइदा लेख्नुहोस् ।</span>
-      <span class="en">Write any two advantages of the given process shown in the figure.</span>
-    </div></div>
-    <div class="fig-box">[Figure: IVF / Test-tube baby process diagram — Ovary, egg retrieval, fertilization in glass dish, embryo transfer to uterus]</div>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 9]</span> <span class="np">(44 + XX) क्रोमोजोम भएकी आमा र (44 + XY) क्रोमोजोम भएका बुबाबाट हुने सन्तानको लिङ्ग निर्धारण तालिका बनाउनुहोस् ।</span><span class="en">Draw a sex determination chart of the offspring produced by a mother with chromosomes (44 + XX) and father with chromosomes (44 + XY).</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 10] [2081 Koshi Q.No. 6]</span> <span class="np">कार्य र संरचनाको आधारमा DNA र RNA बिच फरक लेख्नुहोस् ।</span><span class="en">Write the differences between DNA and RNA on the basis of function and structure.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div><span class="ref-tag">[2082 Gandaki Q.No. 18]</span> <span class="np">कालो आँखा भएको बाबु र खैरो आँखा भएको आमाबाट जन्मने बच्चाका आँखा पहिलो वंशमा कालो नै देखिन्छ, किन ? उक्त प्रक्रियाको दोस्रो वंशसम्मको फिलियल चार्ट देखाउनुहोस् र दोस्रो वंशमा हुने जिनोटाइप अनुपात उल्लेख गर्नुहोस् ।</span><span class="en">Black-eyed offsprings were born from black-eyed father and brown-eyed mother. Why did the offspring had black-eyes but not brown in the first generation? Show the filial chart of this process up to the second generation. Write the genotypic ratio of the second generation.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">8.</span><div>
-      <span class="ref-tag">[2082 Gandaki Q.No. 6]</span>
-      <span class="np">दिइएको चार्टले कुन प्रक्रियालाई जनाउँछ ? यस प्रक्रियाको आधारमा (44, xx) र (44, xy) भएका प्राणीबिच हुने गुण भिन्नता के हो ?</span>
-      <span class="en">Which process is represented by given chart? According to this process, what is the main difference between the organism with (44, xx) and (44, xy)?</span>
-    </div></div>
-    <table class="data-table">
-      <tr>
-        <th>Male/Female</th>
-        <th>(22, x)</th>
-        <th>(22, x)</th>
-      </tr>
-      <tr>
-        <td>(22, x)</td>
-        <td>(44, xx)</td>
-        <td>(44, xx)</td>
-      </tr>
-      <tr>
-        <td>(22, y)</td>
-        <td>(44, xy)</td>
-        <td>(44, xy)</td>
-      </tr>
-    </table>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="ref-tag">[2082 Lumbini Q.No. 5]</span> <span class="np">पुरुषमा X र Y दुबै क्रोमोजोम भए तापनि कसैको छोरा मात्र वा छोरी मात्र हुन्छन् । किन ? कारणसहित लेख्नुहोस् ।</span><span class="en">Though males have both X and Y sex chromosomes, some of them have sons only and some have daughters only. Explain why?</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">10.</span><div>
-      <span class="ref-tag">[2082 Lumbini Q.No. 6]</span>
-      <span class="np">a. ग्यामेट बन्ने प्रक्रियामा कुन प्रकारको कोष विभाजन हुन्छ ?<br>b. जाइगोट बनेपछि कुन प्रकारको कोष विभाजन हुन्छ ?</span>
-      <span class="en">a. What type of cell division takes place during the formation of gametes?<br>b. What type of cell division takes place after the formation of zygote?</span>
-    </div></div>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div><span class="ref-tag">[2082 Karnali Q.No. 7]</span> <span class="np">एकै पटकमा धेरै गाईमा प्रजनन गराउनका लागि पशु विकास केन्द्रले शिविर चलायो । यसमा उक्त संस्थाले कुन विधि प्रयोग गर्नु उपयुक्त होला ? उक्त विधिको कुनै एउटा फाइदा लेख्नुहोस् ।</span><span class="en">The animal development center conducts a camp to fertilize many cows at a time. Which technique would be more appropriate for the organization to adopt? Write any one advantage of that technique.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="ref-tag">[2082 Sudurpashchim Q.No. 6]</span> <span class="np">कृत्रिम गर्भाधान भनेको के हो ? आजभोलि किसानहरू प्राकृतिक रूपमा भन्दा कृत्रिम गर्भाधान गराउन किन मन पराउँछन् ? कुनै एक मुख्य कारण लेख्नुहोस् ।</span><span class="en">What is artificial insemination? Why are farmers attracted towards artificial insemination rather than natural fertilization nowadays? Write any one reason.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div><span class="ref-tag">[2082 Sudurpashchim Q.No. 7]</span> <span class="np">एक जना महिलाले लगातार चार छोरी जन्माइन् । उक्त महिला र उनका पति दुबै यस परिस्थितिबाट तनावमा छन् । उनले आफ्नो परिवारलाई यो केवल क्रोमोजोमसँग सम्बन्धित कुरा हो भनेर बुझाउन चाहन्छिन् । यसको लागि उपयुक्त लिङ्ग निर्धारण चार्ट बनाई देखाउनुहोस् ।</span><span class="en">A woman has given birth to four daughters consecutively. She and her husband both are in stress. She wants to explain to her family that this is simply a matter related to chromosome. Show this with suitable sex determination chart.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="ref-tag">[2081 GIE Q.No. 5]</span> <span class="np">शुद्ध कालो बिरालो (BB) र शुद्ध सेतो बिरालो (bb) बिच समागम भई आउने परिणामको F2 जेनेरेसनसम्मको चार्ट बनाउनुहोस् ।</span><span class="en">Draw a chart of the result obtained by crossing pure black cat (BB) and pure white cat (bb) up to F2 generation.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="ref-tag">[2081 GIE Q.No. 6]</span> <span class="np">मानिसमा हुने लिङ्ग निर्धारण प्रक्रियाको चार्ट बनाउनुहोस् ।</span><span class="en">Draw a chart to show the sex determination process in human.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div><span class="ref-tag">[2081 KP Q.No. 7]</span> <span class="np">मानिसमा लिङ्ग निर्धारण कसरी हुन्छ ? चार्टद्वारा देखाउनुहोस् ।</span><span class="en">How is sex determined in human? Show by chart.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div><span class="ref-tag">[2081 Madhesh Q.No. 7]</span> <span class="np">शुद्ध लामो (LL) पखेटा भएको ड्रोसोफिला र शुद्ध छोटो (ll) पखेटा भएको ड्रोसोफिलाबिच गर्भाधान गराउँदा दोस्रो वंशसम्मको नतिजा चार्टमा देखाउनुहोस् ।</span><span class="en">Show in a chart the result of cross between pure long (LL) winged drosophila and pure short (ll) winged drosophila up to second filial generation.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div><span class="ref-tag">[2081 Bagmati Q.No. 7] [2081 Lumbini Q.No. 7]</span> <span class="np">मेन्डलले आफ्नो प्रयोगका लागि केराउको सट्टा स्याउको बोट लिएको भए के अद्भुत हुन्थ्यो होला ? कुनै दुई बुँदामा लेख्नुहोस् ।</span><span class="en">What difficulties would have Mendel faced if he had used apple plant instead of pea for his experiment? Write in two points.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">19.</span><div>
-      <span class="ref-tag">[2081 Lumbini Q.No. 6]</span>
-      <span class="np">टिमाहा अग्लो (Tt) र शुद्ध अग्लो (TT) बिरुवाको बिचमा क्रस गरी पहिलो वंशमा कस्ता सन्तान जन्मन्छन् ? चार्टद्वारा देखाउनुहोस् ।</span>
-      <span class="en">What type of offspring are born by the cross of hybrid tall (Tt) and pure tall (TT) parents? Show in the chart.</span>
-    </div></div>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">20.</span><div>
-      <span class="ref-tag">[2081 KP Q.No. 7]</span>
-      <span class="np">तल दुई प्रकारका कोष विभाजन प्रक्रिया देखाइएको छ ।</span>
-      <span class="en">Two types of cell division are shown below.</span>
-    </div></div>
-    <table class="data-table">
-      <tr>
-        <td>प्रक्रिया (Process) P</td>
-        <td>A<br>कोष विभाजन (Cell division) → प्रजनन कोष (Reproductive cell) → ग्यामेट निर्माण (Gamete formation)</td>
-      </tr>
-      <tr>
-        <td>प्रक्रिया (Process) Q</td>
-        <td>2n → सोमाटिक कोष (Somatic cell) → वृद्धि (Growth)</td>
-      </tr>
-    </table>
-    <ul class="subqs">
-      <li><span>i.</span><span>A ले कुन प्रकारको कोष विभाजन जनाउँछ ? (What type of cell division does A represent?)</span></li>
-      <li><span>ii.</span><span>यी दुई प्रकारका कोष विभाजनको कुनै एक फरक लेख्नुहोस् । (Write any one difference between these two types of cell divisions.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">21.</span><div><span class="ref-tag">[2081 Sudhurpashchim Q.No. 6]</span> <span class="np">मियोसिस कोष विभाजनलाई न्यूनीकरण विभाजन भनिन्छ, किन ? डिप्लोइड कोष भनेको के हो ?</span><span class="en">Why is meiosis cell division called reductional division? What is a diploid cell?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div><span class="ref-tag">[2081 Sudhurpashchim Q.No. 7]</span> <span class="np">इनभिट्रो फर्टिलाइजेसन (IVF) भनेको के हो ? यसको बारेमा छोटकरीमा व्याख्या गर्नुहोस् ।</span><span class="en">What is In-Vitro Fertilization (IVF)? Explain briefly about it.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div><span class="ref-tag">[2080 GIE Q.No. 7]</span> <span class="np">Bb र Bb गुण भएको खरायोबिच क्रस गराउँदा यसले गुणहरूको नियम कसरी पुष्टि गर्छ ? चार्टसहित स्पष्ट पार्नुहोस् ।</span><span class="en">When cross between rabbits having traits Bb and Bb occurs, how does it justify law of purity of gametes? Explain with a chart.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div><span class="ref-tag">[2080 Koshi Q.No. 3]</span> <span class="np">मोनोहाइब्रिड क्रस र फिनोटाइपको परिभाषा दिनुहोस् ।</span><span class="en">Define monohybrid cross and phenotype.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">25.</span><div><span class="ref-tag">[2080 Koshi Q.No. 3]</span> <span class="np">केही वर्ष अघि भारतले नेपाललाई मुर्रा राँगो दिएको थियो । स्थानीय राँगोको सट्टा मुर्रा राँगोबाट प्रजनन गराउँदा कृषकहरूलाई पुग्नेका फाइदाहरू के के हुन् ?</span><span class="en">Few years ago, India has donated few Murrah buffalo to Nepal. What benefits do you think the farmers have been getting on breeding their buffaloes with Murrah buffalo?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div><span class="np">आनुवंशिक प्रविधिका दुईओटा फाइदा लेख्नुहोस् ।</span><span class="en">Write any two advantages of genetic technology.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">27.</span><div><span class="np">मेन्डलले केराको सट्टा सुगाको प्रयोग गरी अध्ययन गरेको भए के हुन्थ्यो होला ? कुनै दुईओटा बुँदाहरू लेख्नुहोस् ।</span><span class="en">What would have happened if Mendel selected rat instead of pea plant for his experiment? Write in two points.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">28.</span><div>
-      <span class="np">एउटा गोरिल्ला प्रजनन केन्द्रमा भाले गोरिल्ला उत्पादन नगरेको भन्ने पोथी गोरिल्लालाई केन्द्रबाट विस्थापन गरिएको रहेछ ।</span>
-      <span class="en">Female gorillas are being removed from a gorilla production centre as there is no production of male gorillas.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>गोरिल्लाको लिङ्ग निर्धारण प्रक्रिया चार्टद्वारा प्रष्ट गर्नुहोस् । (Clarify the sex determining process in gorilla with chart.)</span></li>
-      <li><span>b.</span><span>लिङ्ग निर्धारणमा भाले र पोथीमध्ये कसको भूमिका प्रमुख रहेछ ? वर्णन गर्नुहोस् र सो केन्द्रलाई उपयुक्त सुझाव दिनुहोस् । (Which gender is mainly responsible in sex determination? Explain and give appropriate suggestion to the centre.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">29.</span><div>
-      <span class="np">पोथीको बिउ भएको केराउ र चाउरीएको केराउको बिचमा क्रस प्रजनन गराई प्राप्त हुने नतिजालाई र त्यसपछि स्वप्रजनन प्राप्त हुने निम्न तालिकामा देखाइएको छ । त्यसको अध्ययन गरी सोधिएका प्रश्नहरूको उत्तर दिनुहोस् ।</span>
-      <span class="en">Cross-pollination of round seeded pea and wrinkled seeded pea is given in the table. Study the table and answer the given questions:</span>
-    </div></div>
-    <table class="data-table">
-      <tr><td></td><td align="center">R</td><td align="center">r</td></tr>
-      <tr><td align="center">R</td><td align="center">RR</td><td align="center">Rr</td></tr>
-      <tr><td align="center">r</td><td align="center">Rr</td><td align="center">rr</td></tr>
-    </table>
-    <ul class="subqs">
-      <li><span>a.</span><span>माथिको नतिजाले कुन पुस्ता (वंश)लाई जनाउँछ ? (In which generation does this result appear?)</span></li>
-      <li><span>b.</span><span>यिनीहरूको फिनोटाइपिक र जिनोटाइपिक अनुपात लेख्नुहोस् । (Write the phenotypic and genotypic ratio of this generation)</span></li>
-      <li><span>c.</span><span>RR र Rr जिनोटाइप भएको केराउको बिरुवाबिचमा के फरक छ ? (What is the difference between the pea plant having genes RR and Rr?)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">30.</span><div>
-      <span class="np">चित्रमा A र B दुईओटा क्रोमोजोम देखाइएका छन् ।</span>
-      <span class="en">Two chromosomes A and B are shown in the diagram:</span>
-    </div></div>
-    <div class="fig-grid">
-      <div class="fig-box">A: Chromosome with median centromere (Metacentric)</div>
-      <div class="fig-box">B: Chromosome with sub-median centromere (Sub-metacentric)</div>
-    </div>
-    <ul class="subqs">
-      <li><span>a.</span><span>सेन्ट्रोमियरको आधारमा दिइएका क्रोमोजोमहरूको नाम लेख्नुहोस् । (Name the chromosomes based on the position of centromere.)</span></li>
-      <li><span>b.</span><span>लिङ्ग निर्धारण गर्ने क्रोमोजोमहरूलाई के ले सङ्केत गरिन्छ ? (What indicates sex linked chromosomes?)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">31.</span><div><span class="np">लिङ्ग निर्धारणमा बाबु वा आमामध्ये कुन कोषमा भएको क्रोमोजोम जिम्मेवार हुन्छ ? व्याख्या गर्नुहोस् ।</span><span class="en">In sex determination, which chromosome is responsible between the chromosome of father and mother? Explain.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">32.</span><div>
-      <span class="np">शुद्ध कालो र शुद्ध सेतो मुसाको बिच क्रस प्रजनन गर्दा बनेका सबै मुसाहरू काला देखिए ।</span>
-      <span class="en">All the offspring were obtained hybrid black, when pure black and pure white rats were crossed.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>यो नतिजा कुन वंशको हो ? (Which generation shows this result?)</span></li>
-      <li><span>b.</span><span>यसले मेन्डलको कुन नियमलाई प्रतिनिधित्व गर्छ ? (Which law of Mendel is proven by this experiment?)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">33.</span><div><span class="np">शुद्ध रातो फूल फुल्ने र शुद्ध सेतो फूल फुल्ने केराउहरूबिच परप्रजनन गर्दा पहिलो वंशमा कस्तो प्रकारका केराउका बिरुवाहरू प्राप्त हुन्छन् ? कारणसहित लेख्नुहोस् ।</span><span class="en">When a pure pea plant with red flower is crossed with pure pea plant with white flower, what will be the characteristics of offspring in first filial generation? Explain with reason.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">34.</span><div><span class="np">जाइगोटमा डिप्लोइड क्रोमोजोम कसरी बन्छ ? चार्टद्वारा देखाउनुहोस् ।</span><span class="en">How does zygote has diploid chromosome? Show with a chart.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">35.</span><div><span class="np">आरएनए जीव कोषको कुन स्थानमा पाइन्छ ? तीन किसिमका आरएनएको नाम लेख्नुहोस् र आरएनएको कार्य उल्लेख गर्नुहोस् ।</span><span class="en">Where is RNA found in a cell? Name three types of RNA and write a function of RNA.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">36.</span><div><span class="np">एक दम्पतीका तीन जना छोरी मात्र जन्मिए । यसका लागि के पुरुषको अण्डकोषबाट X क्रोमोजोम भएका शुक्रकीट मात्र उत्पादन भएको होलान् ? स्पष्ट पार्नुहोस् ।</span><span class="en">A couple produced 3 daughters but not son. Does it mean that the husband produced sperms having X chromosomes only? Clarify.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">37.</span><div><span class="np">मानिसमा देखिने केही आनुवंशिक गुणहरू उल्लेख गर्नुहोस् ।</span><span class="en">Write any four genetic characters found in human beings.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">38.</span><div><span class="np">जाइगोटमा क्रोमोजोम सङ्ख्या डिप्लोइड (2n) हुनुको कारण लेख्नुहोस् ।</span><span class="en">Explain why the number of chromosome in a zygote is diploid (2n).</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">39.</span><div><span class="np">परागसेचन मैथुनिक वा अमैथुनिक कस्तो प्रक्रिया हो ? स्पष्ट पार्नुहोस् ।</span><span class="en">State and explain whether pollination in plants is sexual reproduction or asexual reproduction.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">40.</span><div>
-      <span class="np">दिइएको जानकारीको आधारमा क्रोमोजोमको किसिमलाई पहिचान गर्नुहोस् ।</span>
-      <span class="en">Identify the type of chromosome on the basis of following points.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>सेन्ट्रोमियर क्रोमोजोमको केन्द्रमा हुन्छ । (Centromere at the centre of chromosome.)</span></li>
-      <li><span>b.</span><span>सेन्ट्रोमियर क्रोमोजोमको केन्द्रभन्दा अलि टाढा हुन्छ । (Centromere, little bit off of the centre.)</span></li>
-      <li><span>c.</span><span>सेन्ट्रोमियर क्रोमोजोमको टुप्पोभन्दा अलिभित्र हुन्छ । (Centromere at the terminal end of the chromosome.)</span></li>
-      <li><span>d.</span><span>सेन्ट्रोमियर क्रोमोजोमको टुप्पोमा हुन्छ । (Centromere at the terminal position of the chromosome.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">41.</span><div><span class="np">कृत्रिम प्रजननले फलफूलको उत्पादनमा कसरी वृद्धि गर्छ ?</span><span class="en">How does artificial reproduction help in the excess production of fruits?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">42.</span><div><span class="np">जेनेटिकली मोडिफाइड जीव (GMO) अर्थात् आनुवंशिका परिमार्जित जीव र क्लोनिङसहित कृषिमा आनुवंशिक प्रविधिको सम्भावित फाइदाहरू के के हुन् ?</span><span class="en">What are the potential benefits of genetic technology in agriculture, including (genetically modified organisms (GMO) and cloning?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">43.</span><div><span class="np">माइटोसिस कोष विभाजनलाई समीकरणीय कोष विभाजन किन भनिन्छ ?</span><span class="en">Why is mitosis cell division called equational cell division?</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">44.</span><div><span class="np">इनभिट्रो फर्टिलाइजेसन (IVF) कुन कुन अवस्थामा महिलाको प्रजननमा सहयोगी हुन सक्छ ? कुनै दुईओटा अवस्थाहरू लेख्नुहोस् ।</span><span class="en">In which two conditions In-vitro fertilization helps for reproduction in women? Write any two conditions.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">45.</span><div><span class="np">माइटोसिस कोष विभाजनका दुईओटा फाइदाहरू लेख्नुहोस् ।</span><span class="en">Write any two significances of mitotic cell division.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">46.</span><div><span class="np">मियोसिस कोष विभाजनका दुईओटा फाइदाहरू लेख्नुहोस् ।</span><span class="en">Write any two significances of meiotic cell division.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">47.</span><div><span class="np">डिएनए परीक्षणको उपयोगिता लेख्नुहोस् ।</span><span class="en">Write any two uses of DNA test:</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">48.</span><div><span class="np">डिएनए परीक्षणको क्षेत्रहरू उल्लेख गर्नुहोस् ।</span><span class="en">Write any two fields in which DNA test is used.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">49.</span><div><span class="np">छनौट प्रजननका दुईओटा बेफाइदाहरू उल्लेख गर्नुहोस् ।</span><span class="en">Write any two disadvantages of selective breeding.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">50.</span><div><span class="np">क्रस प्रजननका दुईओटा फाइदाहरू लेख्नुहोस् ।</span><span class="en">Write any two advantages of cross breeding.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">51.</span><div><span class="np">क्रस प्रजननका दुईओटा बेफाइदाहरू लेख्नुहोस् ।</span><span class="en">Write any two disadvantages of cross breeding.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">52.</span><div><span class="np">कृत्रिम गर्भाधानका दुईओटा फाइदाहरू लेख्नुहोस् ।</span><span class="en">Mention any two advantages of artificial insemination.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">53.</span><div><span class="np">कृत्रिम प्रजननका दुईओटा बेफाइदाहरू लेख्नुहोस् ।</span><span class="en">Mention any two disadvantages of artificial insemination.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">54.</span><div><span class="np">IVF का दुईओटा फाइदाहरू लेख्नुहोस् ।</span><span class="en">Mention any two advantages of IVF.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">55.</span><div><span class="np">IVF का दुईओटा बेफाइदाहरू लेख्नुहोस् ।</span><span class="en">Mention any two disadvantages of IVF.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 4]</span> <span class="np">विद्यार्थीहरूले डिजिटल प्रविधिबाट अध्ययनमा लिन सक्ने कुनै दुई फाइदा लेख्नुहोस् ।</span><span class="en">Write any two advantages that can be taken by the students for their studies from digital technology.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 5]</span> <span class="np">लामो भिडियो काटेर छोटो बनाउनका लागि अपनाउने चरणहरू बुँदागत रूपमा लेख्नुहोस् ।</span><span class="en">Write the steps to make a video shorter by cutting longer video.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2082 Gandaki Q.No. 17]</span> <span class="np">हाम्रो दैनिक जीवनमा मोबाइल, ल्यापटप जस्ता डिजिटल सामान र प्रविधिको प्रयोग दिनानुदिन बढ्दै गइरहेको छ । यस्तो परिवेशमा डिजिटल प्रविधिका दुईओटा सकारात्मक र दुईओटा नकारात्मक असर लेख्नुहोस् ।</span><span class="en">The use of digital devices and technologies such as mobile phones and laptops is increasing in our daily lives. In this scenario, write two positive and two negative impacts of digital technology.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2080 GIE Q.No. 5]</span> <span class="np">सामाजिक सञ्जाल विद्यार्थीहरूका लागि कसरी उपयोगी हुन सक्छ ? कुनै दुई बुँदाहरू लेख्नुहोस् ।</span><span class="en">How is social media useful for students? Write any two points.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2080 Gandaki Q.No. 9]</span> <span class="np">एउटा उत्तर बाल्यवस्थाको विद्यार्थी करिब चार वर्षदेखि सेल फोनको अत्यधिक प्रयोगले गर्दा उसमा डिजिटल आरोग्यसम्बन्धी कस्तो किसिमको प्रभाव देखिन्छ ? कुनै दुईओटा प्रभावहरू लेख्नुहोस् ।</span><span class="en">A late childhood stage student has been using cell phone excessively since 4 years. Which type of effect of digital wellbeing does the child have? Write any two.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div><span class="ref-tag">[2080 Lumbini Q.No. 5]</span> <span class="np">डिजिटल आरोग्यता किन आवश्यक छ ? कुनै दुईओटा बुँदाहरू लेख्नुहोस् ।</span><span class="en">Why is digital wellbeing necessary? Mention any two points.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div><span class="ref-tag">[2080 Karnali Q.No. 5]</span> <span class="np">नेटिजनसिपले तपाईंको अध्ययन कार्यलाई कसरी सहयोग गर्छ ? कुनै दुईओटा बुँदाहरू लेख्नुहोस् ।</span><span class="en">In what aspect does netizenship help your study? Mention any two points.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div><span class="np">एनालग सिग्नलका विशेषताहरू के के हुन् ? यो डिजिटल सिग्नलबाट कसरी फरक छ ?</span><span class="en">What are the characteristics of an analog signal, and how does it differ from a digital signal?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="np">बाइटको परिभाषा दिनुहोस् र यसको बिटहरूसँगको सम्बन्ध व्याख्या गर्नुहोस् ।</span><span class="en">Define a byte and explain its relationship to bits.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">10.</span><div><span class="np">एक किलोबाइट, मेगाबाइट र गिगाबाइटमा कति बिटहरू हुन्छन् ?</span><span class="en">How many bytes are there in a kilobyte, megabyte, and gigabyte?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div><span class="np">डिजिटल टु डिजिटल रूपान्तरणको प्रक्रिया भनेको के हो ? उदाहरण दिनुहोस् ।</span><span class="en">Describe the process of digital-to-digital conversion and provide an example.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="np">दैनिक जीवनमा डिजिटल प्रविधि कसरी प्रयोग गरिन्छ ? एउटा उदाहरण दिनुहोस् ।</span><span class="en">How is digital technology used in everyday life? Give an example.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div><span class="np">समाजमा डिजिटल प्रविधिको दुई प्रभाव लेख्नुहोस् ।</span><span class="en">Write two impacts of digital technology on society.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="np">डिजिटल प्रविधि प्रयोग गर्दा दुई फाइदा र दुई बेफाइदा लेख्नुहोस् ।</span><span class="en">Name two advantages and two disadvantages of using digital technology.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="np">व्यक्तिहरूले आफ्नो अनलाइन अन्तरक्रियामा कसरी जिम्मेवारी डिजिटल सिटिजनसिपको अभ्यास गर्न सक्छ ?</span><span class="en">How can individuals practice responsible digital citizenship in their online interactions?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div><span class="np">जिम्मेवार नेटिजनसिप र अनलाइन उत्पीडन तथा साइबर धम्कीसँग लड्न कस्ता रणनीतिहरू लागू गर्न सकिन्छ ?</span><span class="en">What strategies can be implemented to promote responsible netizenship and combat online harassment and cyberbullying?</span></div></div></div>
 
   <div class="section-subheader">फरक छुट्याउनुहोस् । (Differentiate between)</div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div><span class="np">बिट र बाइट</span><span class="en">Bit and Byte</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div><span class="np">एनालग-टु-डिजिटल रूपान्तरण र डिजिटल-टु-डिजिटल रूपान्तरण</span><span class="en">Analog-to-digital conversion and digital-to-digital conversion</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">19.</span><div><span class="np">एनालग सञ्चार र डिजिटल सञ्चार</span><span class="en">Analog signal transmission and Digital signal transmission</span></div></div></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">56.</span><div>
-      <span class="ref-tag">[2082 GIE Q.No. 5]</span>
-      <span class="np">कार्य र नाइट्रोजन बेसको आधारमा दिइएका संरचनाबिच भिन्नता लेख्नुहोस् ।</span>
-      <span class="en">Write difference between given structures on the basis of function and nitrogen bases.</span>
-    </div></div>
-    <div class="fig-grid">
-      <div class="fig-box">चित्र (Figure) A: Single-stranded RNA</div>
-      <div class="fig-box">चित्र (Figure) B: Double-stranded DNA</div>
-    </div>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">57.</span><div><span class="ref-tag">[2082 Koshi Q.No. 7] [2081 Madhesh Q.No. 6]</span> <span class="np">माइटोसिस र मियोसिस कोष विभाजनबिच दुईओटा भिन्नता लेख्नुहोस् ।</span><span class="en">Write any two differences between mitosis and meiosis cell division.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">58.</span><div>
-      <span class="ref-tag">[2082 Gandaki Q.No. 5] [2081 Gandaki Q.No. 7]</span>
-      <span class="np">दिइएको चित्रहरू अध्ययन गरी यिनीहरूबिच कुनै दुईओटा फरक लेख्नुहोस् ।</span>
-      <span class="en">Study the given figures and write any two differences between them.</span>
-    </div></div>
-    <div class="fig-grid">
-      <div class="fig-box">चित्र (Figure) A: Single-stranded RNA</div>
-      <div class="fig-box">चित्र (Figure) B: Double-stranded DNA</div>
-    </div>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">59.</span><div><span class="ref-tag">[2080 Bagmati Q.No. 6]</span> <span class="np">प्रवल गुण र लुत गुणबिच पाइने दुईओटा भिन्नता लेख्नुहोस् ।</span><span class="en">Write any two differences between dominant and recessive characters.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">60.</span><div><span class="ref-tag">[2080 Karnali Q.No. 7]</span> <span class="np">अटोजोम र सेक्स क्रोमोजोमबिच पाइने भिन्नता लेख्नुहोस् ।</span><span class="en">Write any two differences between autosome and sex chromosome.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">61.</span><div><span class="np">जिनोटाइप र फिनोटाइप</span><span class="en">Genotype and phenotype</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">62.</span><div><span class="np">डिप्लोइड र ह्याप्लोइड कोष</span><span class="en">Diploid and haploid</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">63.</span><div><span class="np">कृत्रिम गर्भाधान र इनभिट्रो फर्टिलाइजेसन</span><span class="en">Artificial insemination and In vitro fertilization</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">64.</span><div><span class="np">टाइगन र लाइगर</span><span class="en">Tigon and liger</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">65.</span><div><span class="np">इनबिडिङ र क्रस ब्रिडिङ</span><span class="en">Inbreeding and cross breeding</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">66.</span><div><span class="np">X क्रोमोजोम र Y क्रोमोजोम</span><span class="en">X chromosome and Y chromosome</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">67.</span><div><span class="np">परिवर्तन र उत्परिवर्तन</span><span class="en">Variation and Mutation</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">68.</span><div><span class="np">छनौट प्रजनन र आनुवंशिक इन्जिनियरिङ</span><span class="en">Selective breeding and genetic engineering</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">69.</span><div><span class="np">शुद्ध र टिमाहा माउबिचको फरक लेख्नुहोस् ।</span><span class="en">Write any two differences between pure and hybrid characters.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">70.</span><div><span class="np">स्वपरागसेचन र परपरागसेचन</span><span class="en">Self-pollination and cross-pollination</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">71.</span><div><span class="np">ग्यामेट र जाइगोट</span><span class="en">Gamete and zygote</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">72.</span><div><span class="np">भाले ग्यामेट र पोथी ग्यामेट</span><span class="en">Male gamete and female gamete</span></div></div></div>
-
-  <div class="section-subheader">कारण दिनुहोस् । (Give Reasons)</div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">73.</span><div><span class="ref-tag">[2081 KP Q.No. 6]</span> <span class="np">मेन्डलले आफ्नो प्रयोगका लागि केराउको बिरुवालाई किन रोजे ? कुनै दुईओटा कारणहरू दिनुहोस् ।</span><span class="en">Why did Mendel choose pea plant for his experiment? Give any two reasons.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">74.</span><div><span class="ref-tag">[2080 Madhesh Q.No. 13]</span> <span class="np">जेनेटिक प्रविधि मानवको लागि वरदान हो, दुई बुँदामा यस भनाइको पुष्टि गर्नुहोस् ।</span><span class="en">Genetic technology is boon for human beings, justify this statement in two points.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">75.</span><div><span class="ref-tag">[2080 Gandaki Q.No. 14]</span> <span class="np">"कृत्रिम गर्भाधान कृषि क्षेत्रको लागि वरदान हो ।" यस भनाइलाई पुष्टि हुने कुनै दुईओटा तर्क प्रस्तुत गर्नुहोस् ।</span><span class="en">"Artificial insemination is boon for agriculture sector." Write any two points to justify this statement.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">76.</span><div><span class="ref-tag">[2080 Sudhurpashchim Q.No. 6]</span> <span class="np">मेन्डलले आफ्नो प्रयोगका लागि तोरीको बिरुवालाई किन रोजेनन् ? कुनै दुईओटा कारणहरू उल्लेख गर्नुहोस् ।</span><span class="en">Why did Mendel not select mustard plant for his experiment? Mention any two reasons.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">77.</span><div><span class="np">माइटोसिस कोष विभाजन शरीरको वृद्धि विकास र पुनः निर्माणका लागि अत्यावश्यक हुन्छ ।</span><span class="en">Mitosis is important for the growth and repair of body tissues.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">78.</span><div><span class="np">मैथुनिक प्रजनन र आनुवंशिक विविधताको लागि मियोसिस आवश्यक छ ।</span><span class="en">Meiosis is necessary for sexual reproduction and genetic diversity.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">79.</span><div><span class="np">डिएनए र आरएनए आनुवंशिकता प्रसारण एवम् अभिव्यक्त गर्नमा आवश्यक हुन्छन् ।</span><span class="en">Nucleic acids (DNA and RNA) are essential for the transmission and expression of genetic information.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">80.</span><div><span class="np">लिङ्ग निर्धारण आमाबुबाबाट वंशाणुगत सेक्स क्रोमोजोमहरूको संयोजनमा निर्भर हुन्छ ।</span><span class="en">Sex determination is dependent on the combination of sex chromosomes inherited from the parents.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">81.</span><div><span class="np">एउटै आमाबुबाबाट जन्मेका सन्ततिहरूमा केही समानता देखिन्छ तर उस्तै हुँदैनन् । किन ?</span><span class="en">Offspring obtained from same parents show some similarities but they are not exactly similar to each other. Why? Write with reason.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">82.</span><div><span class="np">मेन्डलले केराउको सट्टा भ्यागुतामा प्रयोग गर्नुको दुईओटा सम्भाव्य कारणहरू उल्लेख गर्नुहोस् ।</span><span class="en">Write two probable causes by Mendel did not perform his experiment in frog instead of pea.</span></div></div></div>
+  <div class="section-subheader">कारण दिनुहोस् । (Give reasons)</div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">20.</span><div><span class="np">ICT मा विभिन्न उद्देश्यका लागि विभिन्न प्रकारका सिग्नलहरू प्रयोग गरिन्छ ।</span><span class="en">Different types of signals are used for different purposes in ICT.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">21.</span><div><span class="np">डिजिटल प्रसारण एनालग प्रसारणभन्दा बढी भरपर्दो छ ।</span><span class="en">Digital transmission is more reliable than analog transmission.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div><span class="np">समाजमा डिजिटल प्रविधिको प्रभाव सकारात्मक र नकारात्मक दुबै मानिन्छ ।</span><span class="en">The impact of digital technology on society is considered both positive and negative.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div><span class="np">डिजिटल प्रविधि प्रयोग गर्दा गोपनीयता र सुरक्षा प्रमुख चिन्ताहरू हुन् ।</span><span class="en">Privacy and security are major concerns when using digital technology.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div><span class="np">जिम्मेवार नेटिजनसिप र डिजिटल सिटिजनसिप प्रवर्धन गर्न महत्त्वपूर्ण छ ।</span><span class="en">It is important to promote responsible netizenship and digital citizenship.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">25.</span><div><span class="np">मल्टिमिडिया प्रस्तुतीकरणहरूले प्रायः श्रव्यदृश्य सामग्रीहरू प्रयोग गरी सन्देशलाई बढावा दिन्छ ।</span><span class="en">Multimedia presentations often utilize audio-visual materials to enhance the message being conveyed.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div><span class="np">डिजिटल आरोग्यताको अवधारणा लेख्नुहोस् र व्यक्तिहरूले यसलाई कसरी कायम राख्न सक्छन् ।</span><span class="en">Write the concept of digital well-being and how individuals can maintain it.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">27.</span><div><span class="np">मोबाइल बैंकिङका एक फाइदा र एक बेफाइदा लेख्नुहोस् ।</span><span class="en">Write one advantage and disadvantages of mobile banking.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">28.</span><div><span class="np">अनलाइन प्रतिष्ठा कायम गर्न कुनै दुईओटा उपायहरू लेख्नुहोस् ।</span><span class="en">Write any two ways of maintaining online reputation.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">29.</span><div><span class="np">आधुनिक सञ्चार प्रणालीहरूमा एनालग सिग्नलको तुलनामा डिजिटल सिग्नललाई किन प्राथमिकता दिइन्छ ?</span><span class="en">The digital signal is preferred over the analogue signal in modern communication systems, why?</span></div></div></div>
 
   <!-- ================= GROUP D ================= -->
   <div class="group-header">Group D — लामो प्रश्नहरू (Long Questions) [4 Marks]</div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 GIE Q.No. 18]</span> <span class="np">a. लिङ्ग निर्धारण प्रक्रियाको नामाङ्कित चार्ट बनाउनुहोस् ।</span><span class="en">a. Draw a labelled chart of sex determination.</span></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div><span class="ref-tag">[2082 GIE Q.No. 17]</span> <span class="np">डिजिटल आरोग्यता भनेको के हो ? इन्टरनेट र अवास्तविक संसारले नेटिजन्सको शारीरिक, सामाजिक र भावनात्मक स्वास्थ्यलाई कसरी असर गर्छ ? एक एकओटा बुँदा लेख्नुहोस् ।</span><span class="en">What is digital wellbeing? How do the internet and virtual world affect the physical, social and emotional health of netizens. Write one points of each.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2082 Koshi Q.No. 17]</span> <span class="np">हाम्रो समाजमा डिजिटल प्रविधिले पारेको दुई नकारात्मक प्रभावहरू उल्लेख गर्नुहोस् । तपाईं एउटा असल डिजिटल नागरिक हुनका लागि सूचना तथा सञ्चार प्रविधि कसरी प्रयोग गर्नुहुन्छ ? कुनै दुई बुँदा लेख्नुहोस् ।</span><span class="en">Write any two negative impacts of digital technology in our society. How do you use ICT to be a good digital citizen? Mention any two points.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2082 Madhesh Q.No. 17]</span> <span class="np">बेसब्यान्ड प्रसारण र ब्रोडब्यान्ड प्रसारणबिच सिग्नलको प्रकार र आवृतिका आधारमा दुई फरक लेख्नुहोस् । तपाईंको ब्लगर साथीलाई अनलाइन प्रतिष्ठाका लागि दुई सुझाव दिनुहोस् ।</span><span class="en">Write any two differences between base band transmission and broad band transmission on the basis of signal type and frequency. Give any two suggestions to your blogger friend for online reputation.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2082 Lumbini Q.No. 17]</span> <span class="np">अचेल सामाजिक सञ्जालमार्फत साथीहरूसँग कुराकानी गर्न फेसबुक मेसेन्जर प्रयोग गरिन्छ ।</span><span class="en">Nowadays, Facebook messenger is used for talking with friends through social media.</span>
     <ul class="subqs">
-      <li><span>b.</span><span>कालो (BB) र सेतो (bb) खरायोबिच क्रसिङ गराउँदा हुने दोस्रो वंशसम्मको फिलियल चार्ट खिच्नुहोस् र जिनोटाइपिक अनुपात लेख्नुहोस् । (Draw a filial chart crossing between black (BB) and white (bb) rabbit up to second filial generation and mention genotypic ratio.)</span></li>
-    </ul>
-  </div>
+      <li><span>a.</span><span>मेसेन्जर जस्तै प्रयोग गरिने अन्य दुई एप्लिकेसनको नाम लेख्नुहोस् । (Name two other applications that do what messenger does.)</span></li>
+      <li><span>b.</span><span>विद्यार्थीहरूले अध्ययन सहयोगीका रूपमा यी एप्लिकेसनहरू कसरी प्रयोग गर्न सक्छन् ? दुई बुँदाहरू लेख्नुहोस् । (How can students use these applications as support materials for their studies? Give any two points.)</span></li>
+    </ul></div></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">2.</span><div><span class="ref-tag">[2082 Koshi Q.No. 18] [2081 Karnali Q.No. 18]</span> <span class="np">a. मेन्डलको प्रभावको नियम लेख्नुहोस् ।</span><span class="en">a. State Mendel's law of dominance.</span></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2082 Karnali Q.No. 17]</span> <span class="np">तल प्रहरी प्रधान कार्यालय, साइबर ब्युरोबाट प्रकाशित एउटा सूचना दिइएको छ ।</span><span class="en">Below is a notice published by Police Headquarters, Cyber Bureau.</span>
+    <span class="np">"साइबर क्राइमबाट प्रहरी बोल्नेको', 'साइबर सेक्युरिटिबाट कल गर्दैछौँ' भने जस्ता धम्कीयुक्त वाक्यांश प्रहरीको हुनावाले दिँदै अश्लील फोटो भिडियो पठाउन लगाई ब्ल्याकमेलिङ गर्ने, सामाजिक सञ्जालमा पोस्ट गरी चरित्र हत्या गर्ने जस्ता क्रियाकलापहरू भइरहेका छन् ।"</span>
+    <span class="en">Activities such as unknown person blackmailing people to send obscene photos and videos by saying "I'm calling from cyber security" or "I'm speaking from cyber police program", and posting them on social media for character assassination.</span>
     <ul class="subqs">
-      <li><span>b.</span><span>मेन्डलको प्रयोगअनुसार एउटा कालो (BB) र अर्को सेतो (bb) कुकुरहरूबाट जन्मेका सन्तानहरू पहिलो र दोस्रो वंशमा देखा पर्ने नतिजा (फिनोटाइप र जिनोटाइप) चार्टमा देखाउनुहोस् र दोस्रो वंशको फिनोटाइप र जिनोटाइपको अनुपात लेख्नुहोस् । (Draw a chart to show both phenotype and genotype of offspring produced from dogs of black (BB) and white (bb) colour in the first and second filial generation according to Mendel's experiment. Also write the ratio of phenotype and genotype of second filial generation.)</span></li>
-    </ul>
-  </div>
+      <li><span>a.</span><span>साइबर क्राइमसम्बन्धी हालका बिन्दुहरूमा घट्ने घटनाहरूमध्ये कुनै एउटा साइबर अपराध लेख्नुहोस् । (Write any one another such cybercrime incident occurring in recent days.)</span></li>
+      <li><span>b.</span><span>यस्ता घटनाहरूबाट तपाईं कसरी सचेत रहन सक्नुहुन्छ ? कुनै दुई उपाय लेख्नुहोस् । (How do you stay aware of such incidents? Mention any two measures.)</span></li>
+      <li><span>c.</span><span>यस्ता घटनाले व्यक्तिको डिजिटल वेलबिइङमा कसरी प्रभाव पार्छ ? (How does such type of incident affect digital well being of a person?)</span></li>
+    </ul></div></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">3.</span><div><span class="ref-tag">[2082 Madhesh Q.No. 18]</span> <span class="np">एकजना वैज्ञानिकले खरायोको रङको बारेमा अध्ययन गर्दा सेतो रङ (bb) को तुलनामा कालो रङ (BB) प्रवल गुण रहेको पाए । केही काला र सेता रङका खरायोहरूबिचमा क्रसिङ गराउँदा काला र सेता खरायोहरू बराबर सङ्ख्यामा पाए ।</span><span class="en">A scientist is studying colour in rabbits, and he found that black colour (BB) is dominant over white colour (bb). When some black and white rabbits are crossed, the offspring show equal number of black and white rabbits.</span></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div><span class="ref-tag">[2082 Sudurpashchim Q.No. 17]</span> <span class="np">विद्यार्थीहरू अध्ययन, सामाजिक सञ्चार र मनोरञ्जनका लागि स्मार्टफोन, कम्प्युटर र इन्टरनेटको पर्याप्त समय प्रयोग गर्छन् । यी प्रविधिहरूले उनीहरूको दैनिक जीवनमा पार्ने दुई सकारात्मक र दुई नकारात्मक प्रभाव पहिचान गर्नुहोस् ।</span><span class="en">Students spend a significant amount of time using smartphones, computers and the internet for studying, using social media and entertainment. Identify two positive and two negative effects of these technologies on their daily life.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div><span class="ref-tag">[2081 GIE Q.No. 17]</span> <span class="np">लामो भिडियोलाई काटी छोटो भिडियो क्लिप कसरी बनाउन सकिन्छ ? चारओटा बुँदामा लेख्नुहोस् ।</span><span class="en">How can a short video clip be made by trimming a long video? Write in four points.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div><span class="ref-tag">[2081 Koshi Q.No. 17]</span> <span class="np">i. चित्रमा दिएको सञ्चारको प्रसारण च्यानल पहिचान गर्नुहोस् ।</span><span class="en">Identify the transmission channel communication shown in the given figure.</span>
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 340 110" width="100%" height="105" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="25" width="55" height="50" fill="none" stroke="#111" stroke-width="1.3"/>
+        <circle cx="42" cy="50" r="16" fill="none" stroke="#111" stroke-width="1.1"/>
+        <path d="M25 45 Q42 15 60 45" fill="none" stroke="#111" stroke-width="1"/>
+        <text x="70" y="42" font-size="9">Digital signal</text>
+        <line x1="75" y1="50" x2="265" y2="50" stroke="#111" stroke-width="1.3"/>
+        <polygon points="0,0 -7,-3.5 -7,3.5" fill="#111" transform="translate(255,50)"/>
+        <rect x="120" y="35" width="20" height="14" fill="none" stroke="#111" stroke-width="1.2"/>
+        <rect x="155" y="35" width="20" height="14" fill="none" stroke="#111" stroke-width="1.2"/>
+        <rect x="195" y="35" width="20" height="14" fill="none" stroke="#111" stroke-width="1.2"/>
+        <rect x="270" y="25" width="55" height="50" fill="none" stroke="#111" stroke-width="1.3"/>
+        <circle cx="297" cy="50" r="16" fill="none" stroke="#111" stroke-width="1.1"/>
+        <path d="M280 45 Q297 15 315 45" fill="none" stroke="#111" stroke-width="1"/>
+      </svg>
+    </div>
     <ul class="subqs">
-      <li><span>a.</span><span>कुन अवस्थामा सेता र काला खरायोको अनुपात बराबर हुन्छ ? चार्टबाट देखाउनुहोस् । (In which condition is the ratio of black and white rabbit equal? Show by chart.)</span></li>
-      <li><span>b.</span><span>यदि कालो र सेतो खरायोबिच क्रसिङ गराउँदा सबै खरायोहरू काला भएछन् भने क्रसिङ गराएका खरायोहरूको जिनोटाइप के रहेछ ? (If a cross between black and white rabbit produces all black offspring, what are the genotypes of parent rabbits?)</span></li>
-      <li><span>c.</span><span>यस अध्ययनको आधारमा मेन्डलको शुद्धताको नियम उल्लेख गर्नुहोस् । (State Mendel's law of purity based on this study.)</span></li>
-    </ul>
-  </div>
+      <li><span>ii.</span><span>चित्रमा दिएको प्रसारण च्यानलको कुनै दुई विशेषताहरू लेख्नुहोस् । (Write any two characteristics of the transmission channel shown in figure.)</span></li>
+      <li><span>iii.</span><span>यस प्रसारण च्यानलको उपयोग भएको एउटा उदाहरण दिनुहोस् । (Give one example of the use of this transmission channel.)</span></li>
+    </ul></div></div>
 
-  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div><span class="ref-tag">[2082 Bagmati Q.No. 17]</span> <span class="np">IVF प्रक्रियाको सचित्र व्याख्या गर्नुहोस् । इनबिडिङ र लाइन प्रजननबिच कुनै दुई फरक लेख्नुहोस् ।</span><span class="en">Explain IVF process with suitable figure. Write any two differences between inbreeding and line breeding.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">5.</span><div><span class="ref-tag">[2082 Lumbini Q.No. 20]</span> <span class="np">a. कोषमा आनुवंशिक गुण बोक्नेको ल्यान्डको नाइट्रोजन बेससहित नामाङ्कित चित्र खिच्नुहोस् ।</span><span class="en">a. Draw a labelled diagram of strands of cell having hereditary characters with nitrogen bases.</span></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="ref-tag">[2081 Madhesh Q.No. 17]</span> <span class="np">डिजिटल आरोग्यता हासिल गर्ने कुनै चार तरिका उल्लेख गर्नुहोस् ।</span><span class="en">Mention any four ways of gaining digital well-being.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">10.</span><div><span class="ref-tag">[2081 Lumbini Q.No. 17] [2081 Karnali Q.No. 17]</span> <span class="np">डिजिटल प्रविधिका कुनै दुईओटा सकारात्मक र दुईओटा नकारात्मक प्रभावहरू लेख्नुहोस् ।</span><span class="en">Write any two positive and negative impacts of digital technology.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div><span class="ref-tag">[2081 Gandaki Q.No. 17]</span> <span class="np">डिजिटल सञ्चारबाट दैनिक जीवनमा हुन सक्ने चारओटा फाइदाहरू लेख्नुहोस् ।</span><span class="en">Write any four advantages of using digital communication in daily life.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="ref-tag">[2081 Sudhurpashchim Q.No. 17]</span> <span class="np">अनलाइनमा बसेर सामाजिक सञ्जाल प्रयोग गर्दा हुने दुईओटा सकारात्मक र दुईओटा नकारात्मक प्रभावहरू लेख्नुहोस् ।</span><span class="en">Write any two positive and two negative effects of using online social media.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div><span class="ref-tag">[2080 Koshi Q.No. 20]</span> <span class="np">यदि तपाईंले एउटा 6 मिनेटको भिडियोलाई 4 मिनेटको भिडियोमा छोट्याउनुपर्छ । यो कार्य कसरी पूरा गर्नुहुन्छ ? कुनै चार चरणहरू लेख्नुहोस् ।</span><span class="en">If you are reducing a video of 6 minutes to 4 minutes, how do you complete the task? Write any four steps to be followed.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="ref-tag">[2080 Madhesh Q.No. 18]</span> <span class="np">Write two differences in each of the following.</span></div></div>
     <ul class="subqs">
-      <li><span>b.</span><span>इनभिट्रोफर्टिलाइजेसन प्रक्रियाको चित्रसहित व्याख्या गर्नुहोस् । (Explain about In-vitro fertilization with diagram.)</span></li>
-    </ul>
-  </div>
+      <li><span>i.</span><span>बेसब्यान्ड प्रसारण र ब्रोडब्यान्ड प्रसारण (Baseband transmission and broadband transmission)</span></li>
+      <li><span>ii.</span><span>डिजिटल सञ्चार र एनालग सञ्चार (Digital communication and analog communication)</span></li>
+    </ul></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">6.</span><div>
-      <span class="ref-tag">[2082 Karnali Q.No. 18]</span>
-      <span class="np">दिइएको तालिकाको अध्ययन गर्नुहोस् ।</span>
-      <span class="en">Study the given table.</span>
-    </div></div>
-    <table class="data-table">
-      <tr><td>♂ \ ♀</td><td align="center">R</td><td align="center">r</td></tr>
-      <tr><td align="center">R</td><td align="center">RR</td><td align="center">Rr</td></tr>
-      <tr><td align="center">r</td><td align="center">Rr</td><td align="center">rr</td></tr>
-    </table>
+  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="ref-tag">[2080 Madhesh Q.No. 18]</span> <span class="np">तल दिइएकाहरूमा दुई दुईओटा फरक लेख्नुहोस् ।</span><span class="en">Write two differences in each of the following.</span></div></div>
     <ul class="subqs">
-      <li><span>a.</span><span>तालिकामा कुन वंश पुस्ता देखाइएको छ ? (Which filial generation is shown in the table?)</span></li>
-      <li><span>b.</span><span>कुन बोनटले शुद्ध गुणहरू देखाउँछ ? (Which combination shows pure characters?)</span></li>
-      <li><span>c.</span><span>उक्त वंशको जिनोटाइप अनुपात लेख्नुहोस् । (Write the genotype ratio of this generation.)</span></li>
-      <li><span>d.</span><span>यस नतिजाले समर्थन गर्ने मेन्डलको नियमको कथन लेख्नुहोस् । (Write the statement of Mendel's law supported by this result.)</span></li>
-    </ul>
-  </div>
+      <li><span>i.</span><span>बेसब्यान्ड प्रसारण र ब्रोडब्यान्ड प्रसारणबिच फरक छुट्याउनुहोस् । (Difference between baseband transmission and broadband transmission.)</span></li>
+      <li><span>ii.</span><span>डिजिटल सञ्चार र एनालग सञ्चारबिच फरक छुट्याउनुहोस् । (Difference between digital communication and analog communication.)</span></li>
+    </ul></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">7.</span><div>
-      <span class="ref-tag">[2082 Sudurpaschim Q.No. 19]</span>
-      <span class="np">रातो फूल फुल्ने र सेतो फूल फुल्ने केराउबिच प्रजनन गराउँदा आउने नतिजालाई तालिकामा देखाइएको छ ।</span>
-      <span class="en">A pea plant with red flower and white flower are cross-fertilized and result is shown in the table.</span>
-    </div></div>
-    <table class="data-table">
-      <tr><td>♂ \ ♀</td><td align="center">R</td><td align="center">r</td></tr>
-      <tr><td align="center">R</td><td align="center">RR</td><td align="center">Rr</td></tr>
-      <tr><td align="center">r</td><td align="center">Rr</td><td align="center">rr</td></tr>
-    </table>
+  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div><span class="ref-tag">[2080 Bagmati Q.No. 18]</span> <span class="np">एनालग सिग्नलको प्रसारणको अवधारणा चित्र तथा यसको प्रयोगको व्याख्या गर्नुहोस् ।</span><span class="en">Explain the transmission of analogue signal with concept map and its application.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div><span class="ref-tag">[2080 Sudhurpashchim Q.No. 18]</span> <span class="np">डिजिटल सिग्नलको प्रसारण तथा यसको प्रयोगको व्याख्या गर्नुहोस् ।</span><span class="en">Explain the transmission of digital signal and its application.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div><span class="np">"२१ औँ शताब्दीको शिक्षाका लागि डिजिटल प्रविधि वरदान हो ।" यस भनाइलाई पुष्टि गर्नुहोस् ।</span><span class="en">"Digital technology is boon for 21st century education." Justify this statement.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">19.</span><div><span class="np">मल्टिमिडिया प्रस्तुतीकरणहरूमा अडियो-भिजुअल सामग्रीहरूको भूमिका लेख्नुहोस् र तिनीहरूले सञ्चारको प्रभावकारिता कसरी बढाउँछन् भनेर व्याख्या गर्नुहोस् ।</span><span class="en">Write the role of audio-visual materials in multimedia presentations, and explain how they enhance the effectiveness of communication.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">20.</span><div><span class="np">डाटा सञ्चार प्रणालीमा डिजिटल-टु-डिजिटल रूपान्तरणको अवधारणा व्याख्या गर्नुहोस् र यसको उपयोगिताको उदाहरण दिनुहोस् ।</span><span class="en">Explain the concept of digital-to-digital conversion in data communication systems, and provide an example of its application.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">21.</span><div><span class="np">दिइएको खण्ड 21 जनवरी 2023 मा प्रकाशित श्री धनञ्जय कुमार साहद्वारा लेखिएको अंश हो ।</span><span class="en">The given passage is a part of an article written by Mr. Dhananjaya Kumar Shah published on 21st January 2023:</span>
+    <span class="np">"सुशासन र पारदर्शिता सुनिश्चित गर्न इ-गभर्नेन्सले महत्त्वपूर्ण भूमिका खेल्छ । इ-गभर्नेन्स इस्तमा, सूचना साझेदारी सुधार गर्न र जनतालाई राम्रो सेवाहरू प्रदान गर्न विश्वव्यापी रूपमा प्रयोग गरिने एक अभिनव मार्ग हो । विशेष प्राविधिक समाधान वा सेवाहरूको प्रयोगभन्दा सरकारी प्रक्रियामा बदलाव र त्यसको नतिजाहरूको अध्ययन इ-गभर्नेन्समा पर्छ ।"</span>
+    <span class="en">"E-governance plays a significant role in ensuring good governance and transparency. E-governance is an innovative approach used globally to improve efficiency, information sharing, and delivering better services to the public. E-governance is more about the process of government reform and resulting benefits than the application of specific technological solutions or services."</span>
     <ul class="subqs">
-      <li><span>a.</span><span>यो परिणाम कुन वंशसँग सम्बन्धित छ ? (To which filial generation does this result belong?)</span></li>
-      <li><span>b.</span><span>उक्त वंशमा रातो र सेतो फूल फुल्ने केराउको फिनोटाइप र जिनोटाइप अनुपात लेख्नुहोस् । (Write the phenotypic and genotypic ratio of red flowered pea plants and white flowered pea plants.)</span></li>
-      <li><span>c.</span><span>शुद्ध रातो फूल फुल्ने केराउको बिरुवाको जिनोटाइप लेख्नुहोस् । (Write the genotype that represents pure red flowered pea plant.)</span></li>
-      <li><span>d.</span><span>उक्त क्रममा RR र rr पनि प्राप्त भएका छन् । यसले कुन नियम प्रमाणित गर्छ ? (RR and rr are also seen in the cross. Which law does it prove?)</span></li>
-    </ul>
-  </div>
+      <li><span>a.</span><span>यो लेखमा उल्लेख गरिएका प्रविधिमा डिजिटल आरोग्यताको भूमिका के हो ? (What is the role of digital well-being in the technology mentioned in the article?)</span></li>
+      <li><span>b.</span><span>यो प्रविधिको माध्यममा सिग्नलहरू कुन प्रणालीमा प्रसारित हुन्छन् ? (In which system the signals are transmitted in the medium of this technology?)</span></li>
+      <li><span>c.</span><span>लेखमा उल्लेख गरिएको सञ्चारको प्रकारमा मोडुलेटर, डिमोडुलेटर, एनकोडर र डिकोडरको प्रयोग देखाउने फ्लोचार्ट बनाउनुहोस् । (Make a flow chart showing the use of a modulator, demodulator, encoder and decoder in the type of communication mentioned in the article.)</span></li>
+    </ul></div></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">8.</span><div>
-      <span class="ref-tag">[2081 GIE Q.No. 18]</span>
-      <span class="np">दिइएको बुँदाका आधारमा माइटोसिस कोष विभाजन र मियोसिस कोष विभाजनमा फरक लेख्नुहोस् ।</span>
-      <span class="en">Write differences between mitosis cell division and meiosis cell division on the basis of given points.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>i.</span><span>सन्तति कोष बन्ने सङ्ख्या (Number of daughter cell produced.)</span></li>
-      <li><span>ii.</span><span>सन्तति कोषमा क्रोमोजोमको सङ्ख्या (Number of chromosomes in daughter cell)</span></li>
-      <li><span>iii.</span><span>कोष विभाजनको चरण (Stage of cell division)</span></li>
-      <li><span>iv.</span><span>शरीरमा यसको भूमिका (Role of division in the body)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div><span class="ref-tag">[2081 KP Q.No. 18] [2081 Koshi Q.No. 18]</span> <span class="np">स्थानीय भैंसीसँग उन्नत जातका राँगाहरूको क्रस ब्रिडिङ गराउँदा हुने दुईओटा फाइदा र दुईओटा बेफाइदाहरू लेख्नुहोस् ।</span><span class="en">Write two advantages and two disadvantages of cross-breeding between local buffaloes with high quality he-buffalo (ranga).</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">10.</span><div><span class="ref-tag">[2081 Madhesh Q.No. 18]</span> <span class="np">कृत्रिम गर्भाधानबाट सन्तान जन्माउँदा हुने दुई फाइदाहरू र दुई बेफाइदाहरू उल्लेख गर्नुहोस् ।</span><span class="en">Write any two advantages and two disadvantages of artificial fertilization.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">11.</span><div>
-      <span class="ref-tag">[2081 Bagmati Q.No. 22]</span>
-      <span class="np">आजभोलि कृत्रिम विधिबाट जनावरहरूको मालेबाट वीर्यलाई सङ्कलन गरी आवश्यकताअनुसार मेकानिकल विधिबाट पोथीको पाठेघरमा पुर्‍याएर गर्भाधान गराइन्छ । Nowadays, sperms are collected from a male animal by artificial methods and fertilization is done by inserting sperms mechanically into the uterus of a female.</span>
-      <span class="en">Nowadays, sperms are collected from a male animal by artificial methods and fertilization is done by inserting sperms mechanically into the uterus of a female.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>i.</span><span>यो प्रविधिबाट हुने दुईओटा फाइदाहरू लेख्नुहोस् । (Write any two advantages of this technology.)</span></li>
-      <li><span>ii.</span><span>यो प्रविधि अपनाउँदा ध्यान दिनुपर्ने कुराहरूलाई दुई बुँदामा लेख्नुहोस् । (Write two points to be considered while performing this technology.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">12.</span><div><span class="ref-tag">[2081 Lumbini Q.No. 20]</span> <span class="np">एउटा दम्पतीले चारओटा छोराहरू मात्र जन्माए । उक्त अवस्थामा पुरुषको शुक्रकीटमा 'X' क्रोमोजोम नभएको होला त ? मानिसमा हुने लिङ्ग निर्धारण प्रक्रियाको चार्ट बनाई लिङ्ग निर्धारणमा क्रोमोजोमको भूमिका व्याख्या गर्नुहोस् ।</span><span class="en">A couple beget only four sons. In such case, is there absence of 'X' chromosome in the semen? Describe with a chart, the role of chromosomes for the determination of sex.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">13.</span><div>
-      <span class="ref-tag">[2081 Gandaki Q.No. 19]</span>
-      <span class="np">मेन्डलको प्रयोगअनुसार एउटा रातो फूल फुल्ने केराउ (RR) र सेतो फूल फुल्ने केराउ (rr) बिच परपरागसेचन गराउँदा उत्पादन हुने F2 वंशसम्मको प्रक्रियालाई चार्टद्वारा देखाउनुहोस् र यसको फिनोटाइपिक र जिनोटाइपिक अनुपात पनि लेख्नुहोस् ।</span>
-      <span class="en">Make a chart to show the offspring formed upto F2 generation according to Mendel's experiment, when red flower (RR) pea plant is cross pollinated with white flower (rr) pea plant. Also state the phenotypic and genotypic ratio.</span>
-    </div></div>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div><span class="ref-tag">[2081 Sudhurpashchim Q.No. 18]</span> <span class="np">के बाबु आमा दुबै कालो हुँदा पनि गोरो सन्तान जन्मन सक्छ ? मेन्डलको सिद्धान्तको आधारमा कसरी सम्भव भयो ? चार्टमा देखाई कारणसहित व्याख्या गर्नुहोस् ।</span><span class="en">Can a white child be born even though both parents are black? Explain on the basis of Mendelism with suitable chart and reason.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div><span class="ref-tag">[2080 GIE Q.No. 22]</span> <span class="np">घरायसी कारणले गर्दा भौगोलिक रूपमा श्रीमान् श्रीमती सँगै बस्ने अवस्थामा छैनन् । श्रीमती नेपालमै छिन् र श्रीमान् अस्ट्रेलियामा बस्दै आएका छन् र दुबैको प्रजनन स्वास्थ्य सामान्य छ । ती जोडीले बच्चा जन्माउन चाहन्छन् । के उनीहरू टाढा भएर पनि आफ्नै बच्चा जन्माउन सक्छन् ? यदि सक्छन् भने कुन प्रविधिको प्रयोगले यो सम्भव छ ? व्याख्या गर्नुहोस् । यो प्रविधि र प्रजनन् स्वास्थ्य असमान्य भएको जोडीले प्रयोग गर्ने प्रविधिबिच प्रक्रियागत कुनै दुई फरकहरू लेख्नुहोस् ।</span><span class="en">A couple are in different places due to various household reasons. Wife is living in Nepal and her husband is living in Australia and they have normal reproductive health. They want their own baby. Can they give birth to a baby even when they are at distant? If so, by which technology is it possible? Explain. Write any two differences between this technology and a technology that should be used by the couple of unhealthy reproductive health.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">16.</span><div>
-      <span class="ref-tag">[2080 Koshi Q.No. 18]</span>
-      <span class="np">दिएको तालिका पूरा गर्नुहोस् ।</span>
-      <span class="en">Complete the following table:</span>
-    </div></div>
-    <table class="data-table">
-      <tr>
-        <th>फरकको आधार (Differences based on)</th>
-        <th>डिएनए (DNA)</th>
-        <th>आरएनए (RNA)</th>
-      </tr>
-      <tr><td>नाइट्रोजन बेस (Nitrogen base)</td><td></td><td></td></tr>
-      <tr><td>सुगर (Sugar)</td><td></td><td></td></tr>
-      <tr><td>कार्य (Function)</td><td></td><td></td></tr>
-      <tr><td>पाइने स्थान (Location)</td><td></td><td></td></tr>
-    </table>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">17.</span><div>
-      <span class="ref-tag">[2080 Madhesh Q.No. 20]</span>
-      <span class="np">लामो पखेटा भएको ड्रोसोफिला (LL) र छोटो पखेटा भएको ड्रोसोफिला (ll) बिच क्रस फर्टिलाइजेसन गराउँदा दोस्रो पुस्तासम्मको अध्ययन गरियो । अध्ययनको एउटा भाग सँगैको तालिकामा देखाइएको छ ।</span>
-      <span class="en">After the cross-fertilization between long-winged (LL) and short winged (ll) drosophila upto 2nd generation was studied. A part of the study is given in the table alongside.</span>
-    </div></div>
-    <table class="data-table">
-      <tr><td></td><td align="center">L</td><td align="center">l</td></tr>
-      <tr><td align="center">L</td><td align="center">LL</td><td align="center">Ll</td></tr>
-      <tr><td align="center">l</td><td align="center">Ll</td><td align="center">ll</td></tr>
-    </table>
-    <ul class="subqs">
-      <li><span>a.</span><span>तालिकामा देखाइएका माउहरू कस्ता कस्ता थिए ? (What type of characters were there in the parents of the offspring shown in the table?)</span></li>
-      <li><span>b.</span><span>यस वंशको जिनोटाइपिक अनुपात लेख्नुहोस् । (Write genotypic ratio of this generation.)</span></li>
-      <li><span>c.</span><span>L/ भएको ड्रोसोफिलामा दुबै किसिमका गुणहरू भए पनि केवल एउटा मात्र बाहिर व्यक्त भएको छ । कारण दिनुहोस् । (In the drosophila having Ll, there are the factors of both the characters but only one character is expressed. Clarify the cause.)</span></li>
-      <li><span>d.</span><span>टिमाहा (L) र लुत गुणहरू (ll) भएको ड्रोसोफिलाबिच क्रस प्रजनन गराउँदा प्राप्त हुने सन्ततिहरू चार्टद्वारा देखाउनुहोस् । (Draw a chart for offspring obtained by crossing between the drosophila of hybrid and the recessive character.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">18.</span><div>
-      <span class="ref-tag">[2080 Bagmati Q.No. 22]</span>
-      <span class="np">दिइएको तालिका अध्ययन गरी रित्तो ठाउँमा खाली ठाउँमा लेख्नुहोस् ।</span>
-      <span class="en">Study the given chart and fill in the blanks with suitable gametes.</span>
-    </div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div><span class="np">दिइएको चित्र अध्ययन गर्नुहोस् र तलका प्रश्नहरूको उत्तर दिनुहोस् ।</span><span class="en">Study the figure and answer the following questions.</span></div></div>
     <div class="flowchart">
-      <div class="fc-row">
-        <div class="fc-node">बुबा (Father)<br>44 + XY</div>
-        <div class="fc-arrow">×</div>
-        <div class="fc-node">आमा (Mother)<br>44 + XX</div>
-      </div>
-      <div class="fc-row">
-        <div class="fc-node">शुक्राणुजनन (Spermatogenesis) → Gametes: 22 + X, 22 + Y</div>
-        <div class="fc-node">ओजिनेसिस (Oogenesis) → Gametes: 22 + X, 22 + X</div>
-      </div>
-    </div>
-    <table class="data-table">
-      <tr>
-        <th>ग्यामेट (Gametes)</th>
-        <th align="center">22 + X</th>
-        <th align="center"></th>
-      </tr>
-      <tr>
-        <td align="center">22 + X</td>
-        <td></td>
-        <td align="center">छोरा (son)</td>
-      </tr>
-    </table>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">19.</span><div><span class="ref-tag">[2080 Gandaki Q.No. 17]</span> <span class="np">DNA र RNA को पूरा रूप लेख्नुहोस् र तिनीहरूको एक एकओटा मुख्य कार्यहरू लेख्नुहोस् ।</span><span class="en">Write the full form of DNA and RNA and write a major function of each of them.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">20.</span><div>
-      <span class="ref-tag">[2080 Lumbini Q.No. 22]</span>
-      <span class="np">दिइएको परिच्छेद अथवा Nepal fertility centre ले 11 अगस्ट 2023 मा डिजिटली प्रकाशित गरेको हो: यो प्रक्रिया डिम्बग्रन्थिको उत्तेजनाबाट सुरु हुन्छ जहाँ औषधिहरूले डिम्बाशयलाई धेरै अण्डाहरू उत्पादन गर्न उत्तेजित गर्छन् । ..... त्यसपछि, प्राप्त अण्डाहरूलाई नियन्त्रित प्रयोगशालाको वातावरणमा शुक्राणुद्वारा निषेचित गरिन्छ । ..... सबैभन्दा स्वस्थ निषेचित अण्डाहरू महिलाको पाठेघरमा स्थानान्तरणको लागि चयन गरिन्छ ।</span>
-      <span class="en">The given passage was published digitally by Nepal Fertility Centre on 11 August 2023: The process begins with ovarian stimulation, where fertility medications are administered to stimulate the ovaries to produce multiple eggs..... Next, the retrieved eggs are fertilized with sperm in a controlled laboratory environment..... the most viable ones are selected for transfer into the woman's uterus.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>माथि उल्लेखित प्रविधि कस्तो प्रकारको दम्पतीलाई फाइदाजनक हुन्छ ? (What type of couples the technology mentioned in the article is advantageous for?)</span></li>
-      <li><span>b.</span><span>यस प्रविधिका चरणहरू क्रमिक रूपमा लेख्नुहोस् । (Show the steps of the above process in a flow chart in sequential order.)</span></li>
-      <li><span>c.</span><span>के यो प्रविधि अधिकांश नेपालीहरूको पहुँचमा रहेको छ ? छोटकरीमा व्याख्या गर्नुहोस् । (Is the technology in access of most of the Nepalese? Explain.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">21.</span><div>
-      <span class="ref-tag">[2080 Sudhurpashchim Q.No. 22]</span>
-      <span class="np">चित्रमा फरक फरक दुई किसिमका कोष विभाजनका विवरण देखाइएका छन् :</span>
-      <span class="en">Different types of cell division are shown in the diagram:</span>
-    </div></div>
-    <div class="fig-grid">
-      <div class="fig-box">चित्र (Figure) 'A': 2n → 2n, 2n (Mitosis)</div>
-      <div class="fig-box">चित्र (Figure) 'B': 2n → n, n, n, n (Meiosis)</div>
+      <div class="fc-node">Analog signal</div><span class="fc-arrow">→</span>
+      <div class="fc-node">transmitter</div><span class="fc-arrow">→</span>
+      <div class="fc-node">media</div><span class="fc-arrow">→</span>
+      <div class="fc-node">receiver</div><span class="fc-arrow">→</span>
+      <div class="fc-node">digital signal</div>
     </div>
     <ul class="subqs">
-      <li><span>i.</span><span>तीमध्ये कुनले ग्यामेटको निर्माण गर्न सक्छ ? (Which of them can form gametes?)</span></li>
-      <li><span>ii.</span><span>तीमध्ये कुनले माउकोषको जस्तै गुण भएका कोषहरू बनाउँछ । (Which of them forms daughter cells having identical characteristics of mother cell?)</span></li>
-      <li><span>iii.</span><span>चित्र A को कुनै एक महत्त्व लेख्नुहोस् । (Write any one importance of figure A.)</span></li>
-      <li><span>iv.</span><span>तीमध्ये कुनले मैथुनिक प्रजननमा क्रोमोजोमको सङ्ख्या माउकोषमा जतिकै बनाउन मद्दत गर्छ ? (Which of them help to make number of chromosome similar to mother cell in sexual reproduction?)</span></li>
-    </ul>
-  </div>
+      <li><span>a.</span><span>माथिको प्रविधि प्रयोग गरिएका कुनै दुई उदाहरण लेख्नुहोस् । (Write any two examples in which above technology is used.)</span></li>
+      <li><span>b.</span><span>ट्रान्समिटर र रिसिभरका कार्य लेख्नुहोस् । (Write the function of transmitter and receiver.)</span></li>
+    </ul></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">22.</span><div>
-      <span class="np">दिइएको चार्ट अध्ययन गरी सोधिएका प्रश्नहरूको उत्तर दिनुहोस् । The following offspring are obtained when a hybrid black dog and pure brown dog were crossed for the first filial generation:</span>
-      <span class="en">The following offspring are obtained when a hybrid black dog and pure brown dog were crossed for the first filial generation:</span>
-    </div></div>
-    <div class="flowchart">
-      <div class="fc-row">
-        <div class="fc-node">माउ (Parent): टिमाहा कालो (Hybrid black)</div>
-        <div class="fc-arrow">×</div>
-        <div class="fc-node">माउ (Parent): शुद्ध खैरो (Pure brown)</div>
-      </div>
-      <div class="fc-row">
-        <div class="fc-node">टिमाहा कालो (Hybrid black)</div>
-        <div class="fc-node">टिमाहा कालो (Hybrid black)</div>
-        <div class="fc-node">शुद्ध खैरो (Pure brown)</div>
-        <div class="fc-node">शुद्ध खैरो (Pure brown)</div>
-      </div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div><span class="np">आजभोलि सामाजिक सञ्चालमार्फत साथीहरूसँग कुराकानी गर्न फेसबुक मेसेन्जर पनि प्रयोग गरिन्छ ।</span><span class="en">Nowadays, Facebook Messenger is also used to talk to friends through social media.</span>
+    <ul class="subqs">
+      <li><span>a.</span><span>मेसेन्जर जस्तै प्रयोग गरिने अन्य दुई एप्लिकेसनहरूको नाम लेख्नुहोस् । (Write the name of other two applications used like messenger.)</span></li>
+      <li><span>b.</span><span>अध्ययन सुधार गर्न यी एप्लिकेसनहरू कसरी प्रयोग गर्ने ? दुई बुँदा लेख्नुहोस् । (How do you apply these applications to improve your study? Write two points.)</span></li>
+    </ul></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div><span class="np">दैनिक जीवनमा प्रयोग हुने डिजिटल प्रविधिहरूमा कम्प्युटर, स्मार्टफोन, डिजिटल घडी, बिलिङ मेसिन आदि छन् जसले हाम्रो जीवनशैलीमा प्रत्यक्ष प्रभाव पार्छन् ।</span><span class="en">Digital technologies used in daily life are computer, smart phone, digital watch, billing machine etc, they have a direct impact on our life styles.</span>
+    <ul class="subqs">
+      <li><span>a.</span><span>हाम्रो दैनिक जीवनमा देखिने नकारात्मक प्रभावहरू के हुन् ? दुई बुँदामा उल्लेख गर्नुहोस् । (What negative impacts can be observed in our daily life? Mention in two points.)</span></li>
+      <li><span>b.</span><span>डिजिटल प्रयोगका दुई सकारात्मक पक्ष सुझाव दिनुहोस् । (Suggest the two positive aspects of digital use.)</span></li>
+      <li><span>c.</span><span>हाम्रो दैनिक जीवनमा AI को एउटा प्रयोग लेख्नुहोस् । (Mention any one use of AI in our daily life.)</span></li>
+    </ul></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">25.</span><div><span class="np">डिजिटल प्रविधिले कीर्ति वर्षहरूमा मानिसहरूसँगको सम्बन्ध प्रभावित बनाएको छ । यसले बालबालिकाको मानसिक स्वास्थ्य साथै शारीरिक स्वास्थ्यमा जोखिम निम्त्याएको छ । प्रविधिसँगको अन्तरक्रियापछि राम्रो सुधार, मानसिक स्वास्थ्य सुधार र तनाव घटाउन तपाईंले कुन उपाय अपनाउन सक्नुहुन्छ ? एउटा असल नेटिजन' शीर्षकमा तपाईंले आफ्नो कम्प्युटरमा भिडियो कसरी तयार गर्नुहुन्छ ?</span><span class="en">Digital technology has strengthen the relationship with humans over the past few years. This has risked mental health as well as physical health of children. What are some measures you can adopt for your improved sleep, mental health and stress after the interaction with technology? How will you prepare a video on the topic "a good netizen" in your computer?</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div><span class="np">आजभोलि हामी डिजिटल मिडियाको अत्यधिक प्रयोगसँग सम्बन्धित धेरै शारीरिक मानसिक, सामाजिक समस्या अनुभव गरिरहेका छौँ ।</span><span class="en">Nowadays we are experiencing many physical, mental, social problems related with excessive use of digital media.</span>
+    <ul class="subqs">
+      <li><span>a.</span><span>डिजिटल मिडियाको अत्यधिक प्रयोगले उत्पन्न हुने एउटा सामाजिक समस्या लेख्नुहोस् । (Write one social problem that might occur due to excessive use of digital media.)</span></li>
+      <li><span>b.</span><span>डिजिटल प्रतिष्ठा कायम राख्ने कुनै दुईओटा उपायहरू लेख्नुहोस् । (Write any two methods of maintaining digital well-being.)</span></li>
+    </ul></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">27.</span><div>
+    <ul class="subqs">
+      <li><span>a.</span><span>बिट र बाइटबिचको सम्बन्ध लेख्नुहोस् । (Write the relationship between bits and bytes.)</span></li>
+      <li><span>b.</span><span>तिनीहरू कसरी डाटा भण्डारण र प्रशोधन क्षमताको मापनका लागि प्रयोग गरिन्छन् ? (Write how they are used to measure data storage and processing capacities.)</span></li>
+    </ul></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">28.</span><div><span class="np">मोडुलेसन र एन्कोडिङ प्रविधिको भूमिकासहित उपग्रह टिभीहरू (डिशहोम टेलिभिजनहरू) मा डिजिटल सिग्नलहरू प्रसारण गर्ने प्रक्रियाको वर्णन गर्नुहोस् ।</span><span class="en">Describe the process of transmitting digital signals in satellite TVs (Dish Home Televisions), including the role of modulation and encoding techniques.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">29.</span><div><span class="np">विभिन्न क्षेत्रहरूमा यसको अनुप्रयोगहरूको उदाहरण प्रदान गर्दै दैनिक जीवनमा डिजिटल प्रविधि प्रयोग गर्ने विभिन्न तरिकाहरूको बारेमा छलफल गर्नुहोस् ।</span><span class="en">Discuss the various ways digital technology is used in everyday life, providing examples of its applications across different sectors.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">30.</span><div><span class="np">समाजमा डिजिटल प्रविधिको व्यक्ति र समुदायमा पारेका सकारात्मक र नकारात्मक प्रभावहरूलाई उल्लेख गर्नुहोस् ।</span><span class="en">Mention the impact of digital technology on society, highlighting both the positive and negative effects on individuals and communities.</span></div></div></div>
+
+  <div class="q-item"><div class="q-stem"><span class="q-num">31.</span><div><span class="np">दिइएको चित्र अवलोकन गर्नुहोस् र निम्न प्रश्नहरूको उत्तर दिनुहोस् ।</span><span class="en">Observe the given figure and answer the following questions.</span></div></div>
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 180 140" width="160" height="135" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="90" cy="70" rx="35" ry="45" fill="#ddd" stroke="#111" stroke-width="1.4"/>
+        <ellipse cx="82" cy="52" rx="8" ry="4" fill="#222"/>
+        <ellipse cx="102" cy="52" rx="8" ry="4" fill="#222"/>
+        <path d="M75 92 Q90 105 105 92" fill="none" stroke="#111" stroke-width="1.4"/>
+      </svg>
+      <div class="diagram-caption">[Portrait: Sanduk Ruit]</div>
     </div>
     <ul class="subqs">
-      <li><span>a.</span><span>शुद्ध कालो र कुकुर जन्माउन नसक्ने माउ कुकुरको जिनोटाइप लेख्नुहोस् । (Write the genotype of that parent dog which can not produce pure black dog.)</span></li>
-      <li><span>b.</span><span>टिमाहा कालो कुकुरको सट्टा शुद्ध कालो कुकुरको प्रयोग गरिएको भए पहिलो वंशमा कस्तो सन्तानको जन्म हुने थियो ? (What types of offspring would be found in the first filial generation when pure brown dog is crossed with pure black dog instead of hybrid black?)</span></li>
-      <li><span>c.</span><span>'b' मा उल्लेख भएअनुसारको अवस्थामा शुद्ध कालो र शुद्ध खैरो कुकुरहरूको बिचमा प्रजनन भएमा खैरो कुकुरहरूको जन्म नहुने कारण उल्लेख गर्नुहोस् । (What is the cause of not getting brown dogs in the crossing in case of question b?)</span></li>
-    </ul>
-  </div>
+      <li><span>a.</span><span>उहाँको बारेमा दुई वाक्यमा लेख्नुहोस् । (Write in two sentence about them.)</span></li>
+      <li><span>b.</span><span>के तपाईंलाई लाग्छ कि उहाँसँग अनलाइन रेपुटेसन छ ? व्याख्या गर्नुहोस् । (Do you think he has online reputation? Explain it.)</span></li>
+      <li><span>c.</span><span>उहाँ जस्तै अनलाइन रेपुटेसन भएको अन्य एक व्यक्तिको बारेमा एक वाक्यमा लेख्नुहोस् । (Write a sentence about person who has a same online reputation as them.)</span></li>
+      <li><span>d.</span><span>तपाईंले उक्त अनलाइन रेपुटेसन धारक व्यक्तिबाट कस्तो प्रेरणा पाउनुभयो ? (What inspiration did you receive from the online reputation holder personality?)</span></li>
+    </ul></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">23.</span><div>
-      <span class="np">केही जीवहरूको ग्यामेटमा रहेका क्रोमोजोमहरूको सङ्ख्या दिइएको छ: मानिस (Human) - 23, सल्लो (Pine) - 12, आलु (Potato) - 24, भ्यागुता (Frog) - 13</span>
-      <span class="en">The number of chromosomes found in gametes of some organisms are given below: Human - 23, Pine - 12, Potato - 24, Frog - 13</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>के जीवहरूको शारीरिक आकार र क्रोमोजोमको सङ्ख्याको बिचमा सम्बन्ध छ ? प्रष्ट पार्नुहोस् । (Is there any relation between size of organisms and number of chromosomes? Clarify it.)</span></li>
-      <li><span>b.</span><span>भ्यागुतामा क्रोमोजोमको डिप्लोइड सङ्ख्या कसरी निर्धारण हुन्छ ? (How is the diploid number of chromosome determined in the body of frog?)</span></li>
-    </ul>
-  </div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">32.</span><div><span class="np">नैतिक व्यवहार, डिजिटल साक्षरता र डिजिटल आरोग्यताको प्रवर्धन जस्ता पक्षहरूसमेत डिजिटल सिटिजनसिपको जिम्मेवारी लेख्नुहोस् ।</span><span class="en">Write about the responsibilities of a digital citizen, including aspects such as ethical behaviour, digital literacy, and the promotion of digital well-being.</span></div></div></div>
 
-  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div><span class="np">एक जना वैज्ञानिकले आफ्नो अनुसन्धानको क्रममा शुद्ध गोलो बिउ हुने केराउ र शुद्ध चाउरीएको बिउ हुने केराउबिच परपरागसेचन गराउँदा दोस्रो वंशमा 7524 ओटा केराउका बिउहरू प्राप्त गरे । मेन्डलको नियमानुसार यस वंशमा शुद्ध चाउरीएको र टिमाहा केराउका बिउहरूको सङ्ख्या निकाल्नुहोस् । उक्त क्रसिङलाई उपयुक्त चार्टबाट देखाउनुहोस् ।</span><span class="en">A scientist obtained 7524 pea seeds in F2 generation during his research work, when he crossed pure round seeded pea plant with pure wrinkled seeded pea plants. According to Mendel's law, write the number of pure wrinkled and hybrid round pea seeds. Show the cross by a suitable diagram.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">33.</span><div><span class="np">डिजिटल आरोग्यताको अवधारणा र डिजिटल प्रविधिसँग स्वस्थ र सन्तुलित सम्बन्ध कायम राख्नको लागि यसको महत्त्व वर्णन गर्नुहोस् ।</span><span class="en">Describe the concept of digital well-being and its significance in maintaining a healthy and balanced relationship with digital technology.</span></div></div></div>
 
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">25.</span><div><span class="np">मेन्डलको नियमको आधारमा निम्न प्रश्नहरूको उत्तर दिनुहोस् ।</span><span class="en">Answer the following questions on the basis of Mendel's law.</span></div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>कुन अवस्थामा कालो र सेतो खरायोबिच क्रस प्रजनन हुँदा 1:1 को अनुपातमा कालो र सेतो खरायोहरू जन्मिन्छन् ? (In which conditions the ratio of black and white rabbits will be 1:1 from the crossing between black and white rabbits? Justify your answer with the help of a chart.)</span></li>
-      <li><span>b.</span><span>टिमाहा माउले पनि शुद्ध ग्यामेटहरू कसरी उत्पादन गर्छन् ? (How is it that the gametes formed by hybrid parents can also be pure?)</span></li>
-    </ul>
-  </div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">34.</span><div><span class="np">नेटिजन भनेको के हो ? असल नेटिजनका चारओटा विशेषता लेख्नुहोस् ।</span><span class="en">What is netizen? Write four characteristics of good netizen.</span></div></div></div>
 
-  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div><span class="np">लामो पखेटा (LL) भएका र छोटो पखेटा (ll) भएका ड्रोसोफिलाबिच क्रस प्रजनन गराउँदा पहिलो र दोस्रो वंशमा प्राप्त हुने नतिजालाई चार्टमा देखाउनुहोस् । कुन वंशले लैङ्गिक शुद्धताको नियमलाई जनाउँछ ? पुष्टि गर्नुहोस् ।</span><span class="en">Draw a chart to show the first generation and second generation resulted due to the fusion of gametes of long-winged Drosophila (LL) and short-winged Drosophila (ll). Which generation shows the law of purity of gametes? Justify it.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">27.</span><div><span class="np">व्यक्ति र परिवारमा आनुवंशिक विकारहरूको प्रभावको बारेमा लेख्नुहोस् र आनुवंशिक परामर्श र परीक्षणले कसरी बहुमूल्य जानकारी र समर्थन प्रदान गर्न सक्छ ?</span><span class="en">Write the impact of genetic disorders on individuals and families, and how genetic counseling and testing can provide valuable information and support.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">28.</span><div><span class="np">मेन्डलले आफ्नो प्रयोग केराउको बोटमा नगरेर मानिसमा गरेको भए उनले के कस्तो समस्या भोग्नुपर्थ्यो होला ? कुनै चारओटा समस्याहरू लेख्नुहोस् ।</span><span class="en">Write any four difficulties Mendel would have faced if he carried his experiment on human instead of pea plants.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">29.</span><div><span class="np">कालो र सेतो मुसाबिच समागम हुँदा पहिलो वंशमा सबै सन्तानहरू काला जन्मन्छन् तर सेतो मुसा जन्मेदैन, किन ? चार्टबाट देखाउनुहोस् ।</span><span class="en">When mating of black and white mouse takes place and all the offspring produced in first generation are black. Why isn't there white offspring? Show by drawing chart.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">30.</span><div>
-      <span class="np">शुद्ध पहेंलो बिउ भएको केराउ र शुद्ध चाउरीएको केराउबिच क्रस प्रजनन हुँदा प्राप्त हुने नतिजालाई निम्न तालिकामा प्रस्तुत गरिएको छ । यसलाई अध्ययन गरी सोधिएका प्रश्नहरूको उत्तर दिनुहोस् ।</span>
-      <span class="en">Pea with round seed and wrinkled seed are fertilized and result is shown in the table. Answer the following questions on the basis of the table.</span>
-    </div></div>
-    <table class="data-table">
-      <tr><td></td><td align="center">R</td><td align="center">r</td></tr>
-      <tr><td align="center">R</td><td align="center">RR</td><td align="center">Rr</td></tr>
-      <tr><td align="center">r</td><td align="center">Rr</td><td align="center">rr</td></tr>
-    </table>
-    <ul class="subqs">
-      <li><span>a.</span><span>फलिलो बिउ भएको केराउ र चाउरीएको केराउबिचको फिनोटाइपिक र जिनोटाइपिक अनुपात लेख्नुहोस् । (Write phenotype and genotype ratio of round pea and wrinkled pea in that generation.)</span></li>
-      <li><span>b.</span><span>यस नतिजाले प्रवलताको नियम र लैङ्गिक शुद्धताको नियमलाई कसरी प्रतिनिधित्व गर्छ ? (Both law of dominance and law of segregation hold on that result, how?)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">31.</span><div><span class="np">ह्याप्लोइड क्रोमोजोमलाई केले सङ्केत गरिन्छ ? मियोसिस कोष विभाजनलाई परिभाषित गर्नुहोस् । यस किसिमको कोष विभाजनको दुईओटा महत्त्व लेख्नुहोस् ।</span><span class="en">What is the symbol of haploid number of chromosome? Define meiosis cell division. Mention any two significances of this type of cell division.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">32.</span><div><span class="np">शुद्ध कालो रङको बुबा र शुद्ध सेतो रङको आमाको बिचमा क्रस प्रजनन भई उत्पादन हुने पहिलो र दोस्रो वंशका सन्तानहरूको मेन्डलको प्रयोगको आधारमा चार्टद्वारा देखाउनुहोस् ।</span><span class="en">Draw a chart to show the result in the first and second filial generation of offspring by crossing black father and white mother according to Mendel's experiment.</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">33.</span><div><span class="np">"छोरा जन्माउनका लागि बाबुको मुख्य भूमिका हुन्छ" भन्ने तथ्यलाई पुष्टि गर्नुहोस् ।</span><span class="en">Draw the sex determination chart to justify the fact that "father has the main role to give birth the male child."</span></div></div></div>
-
-  <div class="q-item"><div class="q-stem"><span class="q-num">34.</span><div><span class="np">एउटा परिवारमा दुईजना छोरीहरू मात्र जन्मिन्छन् । के यसको अर्थ श्रीमानले 'Y' क्रोमोजोम भएको शुक्रकीट उत्पादन गर्दैनन् भन्ने हो ? लिङ्ग निर्धारण चार्ट देखाएर व्याख्या गर्नुहोस् ।</span><span class="en">A family has got only two daughters. Does it mean that the husband does not produce sperm bearing 'Y' chromosome? Explain it by showing sex determination chart.</span></div></div></div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">35.</span><div>
-      <span class="np">कृत्रिम गर्भाधान (AI) र इन-भिट्रो फर्टिलाइजेसन दुबै सहायक प्रजनन प्रविधिहरू हुन् । यस तथ्यको आधारमा निम्न प्रश्नहरूको उत्तर दिनुहोस् ।</span>
-      <span class="en">Artificial insemination (AI) and In-vitro fertilization are both assisted reproductive technologies (IVF). Based on this fact, answer the following questions.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>AI प्रविधिले किसानलाई खुसी बनाएको छ । यस उपल्लाई तपाईंका विचारले दुई बुँदामा प्रष्ट गर्नुहोस् । ("AI technology helped to bring happiness to the farmer." Justify this statement with your two opinions.)</span></li>
-      <li><span>b.</span><span>निःसन्तान दम्पतीहरूका लागि IVF वरदान साबित भएको छ । यो भनाइ प्रमाणित गर्न दुई कारणहरू प्रस्तुत गर्नुहोस् । ("IVF is proved to be a boon for childless couples." present two reasons to prove this statement.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">36.</span><div>
-      <span class="np">अखबारको लेख अध्ययन गरौं र तलका प्रश्नहरूको उत्तर दिनुहोस् । पछिल्लो प्रविधि भनेको भ्रूणको इन-भिट्रो उत्पादन हो । इन-भिट्रो फर्टिलाइजेसन (IVF) त्यस्तो निर्धन प्रक्रिया हो जहाँ अण्डा (डिम्ब) लाई इन-भिट्रो (ग्लास) मा शुक्रकीटसँग मिलाइन्छ । यस प्रक्रियामा महिलाको डिम्बाशय प्रक्रियाको निगरानी र उत्तेजित गर्ने, उनको अण्डाशयबाट डिम्ब निकालेर र शुक्रकीटसँग प्रयोगशालामा कल्चर माध्यममा निषेचन गरिन्छ । निषेचित अण्डा (जाइगोट) ले 2 देखि 6 दिनसम्म भ्रूण अवस्थामा रहेपछि त्यसलाई गर्भाशयमा प्रत्यारोपण गरिन्छ । IVF एक प्रकारको सहायक प्रजनन प्रविधि हो जुन बाँझोपन उपचार र गर्भावस्थाको सरोगेसीका लागि प्रयोग गरिन्छ । निषेचित अण्डा सरोगेटको पाठेघरमा प्रत्यारोपण गर्दा सिर्जित र परिणामस्वरूप बच्चा सरोगेटसँग आनुवंशिक रूपमा असम्बन्धित हुन्छ । केही देशहरूले उमेर सीमा, उच्च शुल्क र कडा नियमहरू लागू गरी IVF मा पहुँच सीमित गरेका छन् । जसले फर्टिलिटी टुरिज्मलाई जन्म दिएको छ । IVF को लाभ सफल गर्भधारण हासिल गरी गर्भलाई पूर्ण अवधिसम्म पुर्‍याउनु हो । यसको प्रयोगले मेनोपज पार गरेकी महिलाहरू पनि गर्भवती हुन सक्छन् । IVF बाट अन्य उपचारपछि केही जोडीहरूले परम्परागत र जीववैज्ञानिक परीक्षण गरी प्राकृतिक रूपमा पनि गर्भधारण गर्न सक्छन् । 2018 मा गरिएको एउटा अध्ययन अनुसार विश्वभरि करिब 80 लाख बालबालिका जन्मिएका थिए । जब डिम्ब नलीमा अवरोध हुन्छ वा शरीरभित्र नै निषेचन हुन गाह्रो हुन्छ, तब IVF उपचार उपयोगी हुन्छ । एउटै समस्याहरू जस्तै: शुक्राणु मात्रा कम हुनु वा गतिशील कम हुँदा पनि IVF वा अन्य सम्बन्धित प्रविधिले मद्दत गर्दछ । साथै शुक्राणुले अण्डालाई निषेचन गर्न नसकेको अवस्थामा विशेष विधिहरू प्रयोग गरिन्छ । आवश्यक परेमा दाताको शुक्राणु पनि प्रयोग गर्न सकिन्छ । सामान्यतया: IVF का चरणहरू: अण्डाशय उत्तेजना, अण्डा सङ्कलन, शुक्राणु सङ्कलन प्रयोगशालामा निषेचन र भ्रूण कल्चर र भ्रूण प्रत्यारोपण हुन् । एउटा IVF चक्र पूरा हुन सामान्यतया: दुईदेखि तीन हप्तासम्म लाग्छ तर परीक्षण र थप प्रक्रियाका कारण समय फरक पर्न सक्छ । सफल गर्भधारणका लागि एकभन्दा बढी IVF चक्र आवश्यक पर्न सक्छ, जुन दम्पतीको अवस्थामा भर पर्छ ।</span>
-      <span class="en">Study the newspaper article and answer the following questions. A more recent technique is the in-vitro production of embryos. In-vitro fertilization (IVF) is a process of fertilization where an egg is combined with the sperm in-vitro (in glass). The process involves monitoring and stimulating a woman's ovulatory process, removing an ovum or ova (egg or eggs) from her ovaries and letting sperm fertilize them in a culture medium in a laboratory. After the fertilized egg (zygote) undergoes embryo culture for 2-6 days, it is implanted in a uterus, with the intention of establishing a successful pregnancy. IVF is a type of assisted reproductive technology used for infertility treatment and gestational surrogacy. A fertilized egg may be implanted into a surrogate's uterus, and the resulting child is genetically unrelated to the surrogate. Some countries have banned restrictions on the availability of IVF include costs and age, in order for a woman to carry or otherwise regulate the availability of IVF treatment, giving rise to fertility tourism. A healthy pregnancy to term. With egg donation and IVF, the women who have past their reproductive years, have infertile partners, have idiopathic female-fertility issues, or have reached menopause can any still become pregnant. After the IVF treatment, some couples get pregnant without fertility treatments. In 2018, it was estimated that eight million children had been born worldwide using IVF and other assisted reproduction techniques. IVF may be used to overcome female infertility when it is due to problems with the fallopian tubes, making in-vivo fertilization difficult. It can also assist in male infertility, in those cases where there is a defect in sperm quality. This is used when the sperm has difficulty penetrating the egg. In these cases, the partner's or a donor's sperm may be used. IVF can be summed up in several steps – ovarian stimulation, egg retrieval, sperm retrieval, fertilization and embryo transfer. One cycle of IVF can take about two to three weeks. More than one cycle may be needed for pregnancy.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>IVF प्रविधि के हो ? (What is IVF technology?)</span></li>
-      <li><span>b.</span><span>IVF कसरी गरिन्छ ? (How is IVF done?)</span></li>
-      <li><span>c.</span><span>कुन प्रकारको मानिसहरूले IVF उपयोग गर्न सक्छन् ? (What kind of people can apply IVF?)</span></li>
-      <li><span>d.</span><span>IVF का दुईओटा फाइदाहरू लेख्नुहोस् । (Write any two advantages of IVF.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">37.</span><div>
-      <span class="np">अखबारमा दिएको लेख पढ्नुहोस् र दिइएका प्रश्नहरूको उत्तर लेख्नुहोस् । नेपाली महिलाहरूले छोरी मात्र जन्माएकोमा पुरुषहरूको सामना गर्ने लिङ्ग निर्धारणसम्बन्धी शिक्षा कठामौडी, नेपाल, छोरी भए छोरा जन्माउन नपराउने समाजमा धेरै नेपाली महिलाहरूलाई छोरा जन्माउन नसकेकोमा दुव्र्यवहार गरिन्छ । यसको पूर्वाग्रह लिङ्ग निर्धारणका जैविक प्रक्रियाको गलत बुझाइमा आधारित छ । जुन वास्तवमा आमाको अपराध नभई बुबाको शुक्रकीटबाट निर्धारण हुन्छ । 35 वर्षकी सुनिता यो अन्यायबाट पीडित धेरै महिलाहरूमध्ये एक हुन् । उनी धादिङ जिल्लाको एक गाउँमा बस्छिन् जहाँ उनका चार छोरीहरू छन् र छोराहरू छैनन् । उनी भन्छिन् कि उनलाई उनका श्रीमान् र ससुराले छोरा नजन्माएको दोष दिन्छन्, जसले परिवारको उपरिधिको रूपमा कार्य गर्ने छ ।</span>
-      <span class="en">Read the newspaper article and answer the questions that follow. Nepali Women Face Bias for Having Only Daughters: A Lesson on Sex Determination. KATHMANDU, Nepal - Many Nepali women are discriminated against and mistreated for not bearing sons in a society that favors male children over female ones. However, this bias is based on a misunderstanding of the biological process of sex determination, which is actually determined by the father's sperm, not the mother's egg. Sunita, 35, is one of the many women who suffer from this injustice. She lives in a remote village in the Dhading district, where she has four daughters and no sons. She says her husband and in-laws blame her for not giving them a male heir, who would carry on the family name and perform the ancestral rites.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>सुनिताको श्रीमान् र ससुरामा लिङ्ग निर्धारणसम्बन्धी कस्तो गलत धारणा रहेको छ ? (What is the misconception that Sunita's husband and in-laws have about sex determination?)</span></li>
-      <li><span>b.</span><span>बुबाको शुक्रकीटले कसरी सन्तानको लिङ्ग निर्धारण गर्छ ? (How does the father's sperm determine the sex of the offspring?)</span></li>
-      <li><span>c.</span><span>छोरा वा छोरीको जन्म हुने कुरालाई लिङ्ग निर्धारण चार्टद्वारा देखाउनुहोस् । (Show the probability of having a son or a daughter using sex determination chart.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">38.</span><div>
-      <span class="np">दिइएका चित्रहरू अध्ययन गरी सोधिएका प्रश्नहरूको उत्तर लेख्नुहोस् ।</span>
-      <span class="en">Study the given figures and answer the following questions.</span>
-    </div></div>
-    <div class="fig-grid">
-      <div class="fig-box">चित्र (Figure) A: Single-stranded RNA</div>
-      <div class="fig-box">चित्र (Figure) B: Double-stranded DNA</div>
-    </div>
-    <ul class="subqs">
-      <li><span>a.</span><span>चित्र A र B मा के देखाइएको छ ? (What is shown in figures A and B?)</span></li>
-      <li><span>b.</span><span>चित्र A र B बिच रहेका दुईओटा भिन्नता लेख्नुहोस् । (Write any two differences between the figures A and B.)</span></li>
-      <li><span>c.</span><span>चित्र B मा देखाइएको आनुवंशिक पदार्थको दुई विशेषताहरू लेख्नुहोस् । (Write any two characteristics of the genetic material shown in the figure B.)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">39.</span><div>
-      <span class="np">दिइएका चित्र अध्ययन गर्नुहोस् र सोधिएका प्रश्नहरूको उत्तर लेख्नुहोस् ।</span>
-      <span class="en">Study the given figures and answer the following questions.</span>
-    </div></div>
-    <div class="fig-box">[Figure: IVF process diagram — Uterus, Ovary, Fallopian tube, Embryos, A (Egg/Ovum), B (Sperm), Fertilization]</div>
-    <ul class="subqs">
-      <li><span>a.</span><span>माथि दिइएको चित्र पहिचान गर्नुहोस् । (Identify the above figure.)</span></li>
-      <li><span>b.</span><span>A र B ले केलाई जनाउँछ ? (What does A and B represent?)</span></li>
-      <li><span>c.</span><span>IVF बाट जन्मेको बच्चाको गुणहरू आमाबुबाको भिन्नैल्ली वा फरक हुन्छ ? किन ? (Why the characteristics of the child born from IVF similar or different from the parents?)</span></li>
-    </ul>
-  </div>
-
-  <div class="q-item">
-    <div class="q-stem"><span class="q-num">40.</span><div>
-      <span class="np">तल दिएका प्रश्नहरूको उत्तर लेख्नुहोस् ।</span>
-      <span class="en">Answer the following questions.</span>
-    </div></div>
-    <ul class="subqs">
-      <li><span>a.</span><span>आनुवंशिक इन्जिनियरिङ भनेको के हो ? (What is genetic engineering?)</span></li>
-      <li><span>b.</span><span>लाइगरको एउटा विशेषता लेख्नुहोस् । (Write a feature of liger.)</span></li>
-      <li><span>c.</span><span>आनुवंशिक रूपमा परिमार्जित प्रजातिका कुनै दुई बेफाइदाहरू लेख्नुहोस् । (Write any two disadvantages of genetically modified species.)</span></li>
-    </ul>
-  </div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">35.</span><div><span class="np">भिडियो सम्पादनको बारेमा छोटो नोट लेख्नुहोस् ।</span><span class="en">Write short notes on video editing.</span></div></div></div>
 
 </div>
 </body>
