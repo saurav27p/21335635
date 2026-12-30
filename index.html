@@ -64,35 +64,32 @@
 
   /* ============ QUESTION ITEMS ============ */
   .q-item {
-    margin: 0 0 7px 0;
+    display: block;
+    margin: 0 0 6px 0;
     page-break-inside: avoid;
     break-inside: avoid;
     orphans: 2;
     widows: 2;
   }
-  /* Multi-part questions break cleanly between sub-items while keeping stems intact */
-  .q-item.long {
-    page-break-inside: auto;
-    break-inside: auto;
-  }
 
   .q-stem {
-    display: flex;
-    align-items: baseline;
-    gap: 6px;
+    display: block;
+    padding-left: 26px;
+    text-indent: -26px;
     page-break-inside: avoid;
     break-inside: avoid;
-    page-break-after: avoid;
-    break-after: avoid;
   }
+
   .q-num {
-    flex: 0 0 26px;
+    display: inline-block;
+    width: 26px;
     font-weight: 700;
-    text-align: left;
+    text-indent: 0;
   }
+
   .q-body {
-    flex: 1;
-    min-width: 0;
+    display: inline;
+    text-indent: 0;
   }
 
   .ref-tag {
@@ -103,34 +100,47 @@
     padding: 0 5px;
     border-radius: 2px;
     margin-right: 4px;
+    text-indent: 0;
     white-space: nowrap;
   }
 
-  .np, .en { display: block; }
+  .np, .en { display: block; margin-left: 0; text-indent: 0; }
 
-  /* Options and sub-questions — block layout avoids print-to-PDF flex bugs */
+  /* Options and sub-questions */
   ol.options { list-style: none; padding-left: 32px; margin: 3px 0 1px 0; }
   ol.options li {
     display: block;
+    padding-left: 20px;
+    text-indent: -20px;
     margin-bottom: 2px;
     page-break-inside: avoid; break-inside: avoid;
   }
   ol.options li .opt-lbl {
     display: inline-block;
-    min-width: 20px;
+    width: 20px;
     font-weight: 600;
+    text-indent: 0;
+  }
+  ol.options li > span:last-child {
+    text-indent: 0;
   }
 
   ul.subqs { list-style: none; padding-left: 32px; margin: 3px 0 3px 0; }
   ul.subqs li {
     display: block;
+    padding-left: 22px;
+    text-indent: -22px;
     margin-bottom: 3px;
     page-break-inside: avoid; break-inside: avoid;
   }
   ul.subqs li .sub-lbl {
     display: inline-block;
-    min-width: 22px;
+    width: 22px;
     font-weight: 600;
+    text-indent: 0;
+  }
+  ul.subqs li > span:last-child {
+    text-indent: 0;
   }
 
   /* ============ BLOCKS THAT MUST NEVER SPLIT ============ */
@@ -201,7 +211,7 @@
 
   /* ============ PRINT TIGHTENING ============ */
   @media print {
-    .q-item { margin-bottom: 5px; }
+    .q-item { margin-bottom: 4.5px; }
     ol.options li, ul.subqs li { margin-bottom: 1.5px; }
     .group-header { margin: 9px 0 5px 0; padding: 4px 8px; }
     .section-subheader { margin: 8px 0 4px 0; }
@@ -216,7 +226,7 @@
   <!-- ================= GROUP A ================= -->
   <div class="group-header">Group A — बहुवैकल्पिक प्रश्नहरू (Multiple Choice Questions) [1 Mark]</div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">1.</span><div class="q-body"><span class="ref-tag">[2082 Madhesh Q.No. 1h]</span>
       <span class="np">दिइएको रासायनिक समीकरणमा X के होला ?</span>
       <span class="en">What is X in the given chemical equation.</span>
@@ -230,7 +240,7 @@
     </ol>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">2.</span><div class="q-body"><span class="ref-tag">[2082 Bagmati Q.No. 1i]</span>
       <span class="np">A, B र C नामाङ्कित तीनओटा बिकर प्रत्येकमा 25 मिलिलिटर पानी लिइएको थियो । A, B र C बिकरमा क्रमशः NaOH, सुक्खा CuSO₄ र NaCl हाल्दा बिकर A र B को तापक्रम बुढि भएको तर बिकर C मा तापक्रम घटेको पाइयो । तलका मध्ये कुन भनाइ सही छ ।</span>
       <span class="en">Three beakers labelled as A, B and C each containing 25 ml of water were taken. A small amount of NaOH, anhydrous CuSO₄ and NaCl were added to the beakers A, B and C respectively. It was observed that there was an increase in temperature of the solution in beakers A and B where as in beaker C, the temperature of the solution decreased. Which one of the statement in correct?</span>
@@ -284,7 +294,7 @@
     </ol>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">6.</span><div class="q-body"><span class="ref-tag">[2081 Madhesh Q.No. 1i]</span>
       <span class="np">रासायनिक प्रतिक्रियाको दरमा तापको प्रभाव तलका मध्ये कुन हो ?</span>
       <span class="en">Which of the following is the effect of heat to the rate of chemical reaction?</span>
@@ -556,15 +566,15 @@
   <!-- ================= GROUP C ================= -->
   <div class="group-header">Group C — छोटो प्रश्नहरू (Short Questions) [2 Marks]</div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">1.</span><div class="q-body"><span class="ref-tag">[2082 GIE Q.No. 16]</span> <span class="np">अक्सिजन ग्यास बनाउनका लागि दुईओटा टेस्टट्युबमा बराबर मात्रामा हाइड्रोजन पेरोक्साइड राखिएको छ । यदि पहिलो टेस्टट्युबमा केही मात्रामा MnO₂ र दोस्रोमा केही मात्रा H₃PO₄ राखियो भने कुन टेस्टट्युबमा रासायनिक प्रतिक्रियाको दर बढी हुन्छ ? कारणसहित लेख्नुहोस् ।</span><span class="en">Suppose equal volume of hydrogen peroxide is kept in two test tubes in order to produce oxygen gas. If some amount of MnO₂ is added to the first test tube and H₃PO₄ to the second test tube, in which test tube the rate of reaction is faster? Give reason.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">1.</span><div class="q-body"><span class="ref-tag">[2082 GIE Q.No. 16]</span> <span class="np">अक्सिजन ग्यास बनाउनका लागि दुईओटा टेस्टट्युबमा बराबर मात्रामा हाइड्रोजन पेरोक्साइड राखिएको छ । यदि पहिलो टेस्टट्युबमा केही मात्रामा MnO₂ र दोस्रोमा केही मात्रा H₃PO₄ राखियो भने कुन टेस्टट्युबमा रासायनिक प्रतिक्रियाको दर बढी हुन्छ ? कारणसहित लेख्नुहोस् ।</span><span class="en">Suppose equal volume of hydrogen peroxide is kept in two test tubes in order to produce oxygen gas. If some amount of MnO₂ is added to the first test tube and H₃PO₄ to the second test tube, in which test tube the rate of reaction is faster? Give reason.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">2.</span><div class="q-body"><span class="ref-tag">[2082 Koshi Q.No. 14]</span> <span class="np">एउटा विद्यार्थीले फिक्का हाइड्रोक्लोरिक अम्ल जस्ताको बोतलमा सञ्चय गर्दा बोतलको भित्ता पातलो भएको पाएछ । उक्त भित्ता पातलो भएको कुरालाई सन्तुलित रासायनिक समीकरणको मद्दतले पुष्टि गर्नुहोस् ।</span><span class="en">When a student stored dilute hydrochloric acid in a zinc bottle, he found that the wall of bottle got thinner. Justify, the cause of this observation with a balanced chemical equation.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">2.</span><div class="q-body"><span class="ref-tag">[2082 Koshi Q.No. 14]</span> <span class="np">एउटा विद्यार्थीले फिक्का हाइड्रोक्लोरिक अम्ल जस्ताको बोतलमा सञ्चय गर्दा बोतलको भित्ता पातलो भएको पाएछ । उक्त भित्ता पातलो भएको कुरालाई सन्तुलित रासायनिक समीकरणको मद्दतले पुष्टि गर्नुहोस् ।</span><span class="en">When a student stored dilute hydrochloric acid in a zinc bottle, he found that the wall of bottle got thinner. Justify, the cause of this observation with a balanced chemical equation.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">3.</span><div class="q-body"><span class="ref-tag">[2082 Madhesh Q.No. 14]</span> <span class="np">तल दिइएका शब्द समीकरणहरूको सन्तुलित रासायनिक समीकरण लेख्नुहोस् ।</span><span class="en">Write the balanced chemical equation of the following word reaction.</span><span class="en">म्याग्नेसियम अक्साइड + हाइड्रोक्लोरिक अम्ल → म्याग्नेसियम क्लोराइड + पानी<br>Magnesium oxide + hydrochloric acid → Magnesium chloride + water</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">3.</span><div class="q-body"><span class="ref-tag">[2082 Madhesh Q.No. 14]</span> <span class="np">तल दिइएका शब्द समीकरणहरूको सन्तुलित रासायनिक समीकरण लेख्नुहोस् ।</span><span class="en">Write the balanced chemical equation of the following word reaction.</span><span class="en">म्याग्नेसियम अक्साइड + हाइड्रोक्लोरिक अम्ल → म्याग्नेसियम क्लोराइड + पानी<br>Magnesium oxide + hydrochloric acid → Magnesium chloride + water</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">4.</span><div class="q-body"><span class="ref-tag">[2082 Bagmati Q.No. 15]</span> <span class="np">एल्युमिनियमलाई फिक्का सल्फ्युरिक अम्लसँग रासायनिक प्रतिक्रिया गराउँदा हुने सन्तुलित रासायनिक समीकरण लेख्नुहोस् ।</span><span class="en">Write the balanced chemical equation of the reaction between aluminium and dilute sulphuric acid.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">4.</span><div class="q-body"><span class="ref-tag">[2082 Bagmati Q.No. 15]</span> <span class="np">एल्युमिनियमलाई फिक्का सल्फ्युरिक अम्लसँग रासायनिक प्रतिक्रिया गराउँदा हुने सन्तुलित रासायनिक समीकरण लेख्नुहोस् ।</span><span class="en">Write the balanced chemical equation of the reaction between aluminium and dilute sulphuric acid.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">5.</span><div class="q-body"><span class="ref-tag">[2082 Gandaki Q.No. 14]</span> <span class="np">विद्यार्थीले प्रयोगशालामा एउटा बिकरमा 10 ml एमोनियम हाइड्रोक्साइडमा 10 ml हाइड्रोक्लोरिक अम्ल मिसाएछन् ।</span><span class="en">A student mixed 10 ml ammonium hydroxide with 10 ml hydrochloric acid in a beaker.</span></div></div>
     <ul class="subqs">
       <li><span class="sub-lbl">a.</span><span>बिकरमा कुन प्रकारको रासायनिक प्रतिक्रिया हुन्छ ? (What type of chemical reaction takes place in the beaker?)</span></li>
@@ -572,19 +582,19 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">6.</span><div class="q-body"><span class="ref-tag">[2082 Lumbini Q.No. 13]</span> <span class="np">उत्प्रेरकले गर्दा हुने कुनै एउटा रासायनिक प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् ।</span><span class="en">Write any one balanced chemical equation of a reaction that uses a catalyst.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">6.</span><div class="q-body"><span class="ref-tag">[2082 Lumbini Q.No. 13]</span> <span class="np">उत्प्रेरकले गर्दा हुने कुनै एउटा रासायनिक प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् ।</span><span class="en">Write any one balanced chemical equation of a reaction that uses a catalyst.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">7.</span><div class="q-body"><span class="ref-tag">[2082 Karnali Q.No. 13]</span> <span class="np">दिइएका दुई प्रतिक्रियाबिच दुईओटा भिन्नता लेख्नुहोस् ।</span><span class="en">Write any two differences between the given two chemical equations.</span><span class="en">a. 2KClO₃ →(Δ/MnO₂) 2KCl + 3O₂<br>b. Zn + dil. H₂SO₄ → ZnSO₄ + H₂</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">7.</span><div class="q-body"><span class="ref-tag">[2082 Karnali Q.No. 13]</span> <span class="np">दिइएका दुई प्रतिक्रियाबिच दुईओटा भिन्नता लेख्नुहोस् ।</span><span class="en">Write any two differences between the given two chemical equations.</span><span class="en">a. 2KClO₃ →(Δ/MnO₂) 2KCl + 3O₂<br>b. Zn + dil. H₂SO₄ → ZnSO₄ + H₂</span></div></div></div>
 
   <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div class="q-body"><span class="ref-tag">[2082 Sudurpashchim Q.No. 14]</span> <span class="np">रासायनिक प्रतिक्रियाको दरलाई प्रभाव पार्ने कुनै दुई तत्व लेख्नुहोस् ।</span><span class="en">Write any two factors that affect rate of chemical reaction.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">9.</span><div class="q-body"><span class="ref-tag">[2081 GIE Q.No. 14]</span> <span class="np">तलको शब्द समीकरणलाई सन्तुलित सूत्र समीकरणमा परिवर्तन गर्नुहोस् ।</span><span class="en">Convert the following word equation into balanced formula equation.</span><span class="en">सल्फ्युरिक अम्ल + क्याल्सियम हाइड्रोक्साइड → क्याल्सियम सल्फेट + पानी<br>(Sulphuric acid + calcium hydroxide → calcium sulphate + water)</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">9.</span><div class="q-body"><span class="ref-tag">[2081 GIE Q.No. 14]</span> <span class="np">तलको शब्द समीकरणलाई सन्तुलित सूत्र समीकरणमा परिवर्तन गर्नुहोस् ।</span><span class="en">Convert the following word equation into balanced formula equation.</span><span class="en">सल्फ्युरिक अम्ल + क्याल्सियम हाइड्रोक्साइड → क्याल्सियम सल्फेट + पानी<br>(Sulphuric acid + calcium hydroxide → calcium sulphate + water)</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">10.</span><div class="q-body"><span class="ref-tag">[2081 Koshi Q.No. 14]</span> <span class="np">दिएको रासायनिक समीकरणमा यौगिक X को पहिचान गरी समीकरणलाई सन्तुलन गर्नुहोस् ।</span><span class="en">Identify the compound X in the given chemical equation and balance the equation.</span><span class="en">X + HCl → ZnCl₂ + H₂O</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">10.</span><div class="q-body"><span class="ref-tag">[2081 Koshi Q.No. 14]</span> <span class="np">दिएको रासायनिक समीकरणमा यौगिक X को पहिचान गरी समीकरणलाई सन्तुलन गर्नुहोस् ।</span><span class="en">Identify the compound X in the given chemical equation and balance the equation.</span><span class="en">X + HCl → ZnCl₂ + H₂O</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">11.</span><div class="q-body"><span class="ref-tag">[2081 Madhesh Q.No. 13]</span> <span class="np">प्रकाशको उपस्थितिमा हुने एउटा रासायनिक प्रतिक्रियाको सूत्र समीकरण लेखी सन्तुलन गर्नुहोस् ।</span><span class="en">Write a formula equation of chemical reaction which takes place in the presence of light, and balance the equation.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">11.</span><div class="q-body"><span class="ref-tag">[2081 Madhesh Q.No. 13]</span> <span class="np">प्रकाशको उपस्थितिमा हुने एउटा रासायनिक प्रतिक्रियाको सूत्र समीकरण लेखी सन्तुलन गर्नुहोस् ।</span><span class="en">Write a formula equation of chemical reaction which takes place in the presence of light, and balance the equation.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">12.</span><div class="q-body"><span class="ref-tag">[2081 Bagmati Q.No. 10]</span> <span class="np">दिइएका रासायनिक समीकरणहरूको आधारमा सोधिएका प्रश्नहरूको उत्तर दिनुहोस् ।</span><span class="en">Answer the questions on the basis of given chemical equations.</span>
       <span class="en">प्रतिक्रिया A: MgO + H₂O → Mg(OH)₂<br>प्रतिक्रिया B: Zn + dil. H₂SO₄ → ZnSO₄ + H₂</span>
     </div></div>
@@ -594,19 +604,19 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">13.</span><div class="q-body"><span class="ref-tag">[2081 Lumbini Q.No. 14]</span> <span class="np">एमोनियम क्लोराइड र क्याल्सियम हाइड्रोक्साइड मिसाउँदा हुने रासायनिक प्रतिक्रियाको समीकरण लेखी यसलाई सन्तुलन गर्नुहोस् ।</span><span class="en">Write the chemical reaction that occur between ammonium chloride and calcium hydroxide and balance it.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">13.</span><div class="q-body"><span class="ref-tag">[2081 Lumbini Q.No. 14]</span> <span class="np">एमोनियम क्लोराइड र क्याल्सियम हाइड्रोक्साइड मिसाउँदा हुने रासायनिक प्रतिक्रियाको समीकरण लेखी यसलाई सन्तुलन गर्नुहोस् ।</span><span class="en">Write the chemical reaction that occur between ammonium chloride and calcium hydroxide and balance it.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">14.</span><div class="q-body"><span class="ref-tag">[2081 Sudhurpashchim Q.No. 14]</span> <span class="np">बिकर A मा 30°C तापक्रम भएको फिक्का HCl र बिकर B मा 20°C तापक्रम भएको फिक्का HCl राखिएको छ । दुबैमा समान साइजका चुनढुङ्गाका टुक्राहरू राखियो भने कुन बिकरमा चाँडो रासायनिक प्रतिक्रिया हुन्छ, किन ?</span><span class="en">Beaker A contains dil. HCl at 30°C and beaker B contains dil. HCl at 20°C. If lime stones of same size are placed in those beakers, in which beaker will the reaction take place faster? Why?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">14.</span><div class="q-body"><span class="ref-tag">[2081 Sudhurpashchim Q.No. 14]</span> <span class="np">बिकर A मा 30°C तापक्रम भएको फिक्का HCl र बिकर B मा 20°C तापक्रम भएको फिक्का HCl राखिएको छ । दुबैमा समान साइजका चुनढुङ्गाका टुक्राहरू राखियो भने कुन बिकरमा चाँडो रासायनिक प्रतिक्रिया हुन्छ, किन ?</span><span class="en">Beaker A contains dil. HCl at 30°C and beaker B contains dil. HCl at 20°C. If lime stones of same size are placed in those beakers, in which beaker will the reaction take place faster? Why?</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">15.</span><div class="q-body"><span class="ref-tag">[2080 Koshi Q.No. 10]</span> <span class="np">तल दिइएको अपूर्ण शब्द समीकरणलाई सन्तुलित सूत्र समीकरणमा परिवर्तन गर्नुहोस् ।</span><span class="en">Convert the following incomplete word equation into balanced formula equation.</span><span class="en">म्याग्नेसियम (Magnesium) + अक्सिजन (Oxygen) → .....</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">15.</span><div class="q-body"><span class="ref-tag">[2080 Koshi Q.No. 10]</span> <span class="np">तल दिइएको अपूर्ण शब्द समीकरणलाई सन्तुलित सूत्र समीकरणमा परिवर्तन गर्नुहोस् ।</span><span class="en">Convert the following incomplete word equation into balanced formula equation.</span><span class="en">म्याग्नेसियम (Magnesium) + अक्सिजन (Oxygen) → .....</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">16.</span><div class="q-body"><span class="ref-tag">[2080 Koshi Q.No. 11]</span> <span class="np">कार्बन डाइअक्साइडलाई पानीसँग रासायनिक प्रतिक्रिया गराउँदा के हुन्छ ? यसको सन्तुलित रासायनिक समीकरण पनि लेख्नुहोस् ।</span><span class="en">What happens when carbon dioxide reacts with water? Also, write balanced chemical equation.</span><span class="en">CO₂ + H₂O → H₂CO₃</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">16.</span><div class="q-body"><span class="ref-tag">[2080 Koshi Q.No. 11]</span> <span class="np">कार्बन डाइअक्साइडलाई पानीसँग रासायनिक प्रतिक्रिया गराउँदा के हुन्छ ? यसको सन्तुलित रासायनिक समीकरण पनि लेख्नुहोस् ।</span><span class="en">What happens when carbon dioxide reacts with water? Also, write balanced chemical equation.</span><span class="en">CO₂ + H₂O → H₂CO₃</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">17.</span><div class="q-body"><span class="ref-tag">[2080 Bagmati Q.No. 10]</span> <span class="np">परमाणविक सङ्ख्या 12 भएको तत्व र परमाणविक सङ्ख्या 8 भएको तत्वबिच रासायनिक प्रतिक्रिया भएर बनेको यौगिकलाई पानीसँग प्रतिक्रिया गराउँदा हुने रासायनिक प्रतिक्रियाको सन्तुलित रासायनिक समीकरण लेख्नुहोस् । यसरी बनेको रसायन कस्तो अवस्थामा हामीले औषधिको रूपमा खानुपर्ने हुन सक्छ ?</span><span class="en">Write a balanced chemical equation of the reaction between water and the compound formed by the reaction of the element of atomic number 12 and atomic number 8. In what condition the chemical so formed needs to take as medicine?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">17.</span><div class="q-body"><span class="ref-tag">[2080 Bagmati Q.No. 10]</span> <span class="np">परमाणविक सङ्ख्या 12 भएको तत्व र परमाणविक सङ्ख्या 8 भएको तत्वबिच रासायनिक प्रतिक्रिया भएर बनेको यौगिकलाई पानीसँग प्रतिक्रिया गराउँदा हुने रासायनिक प्रतिक्रियाको सन्तुलित रासायनिक समीकरण लेख्नुहोस् । यसरी बनेको रसायन कस्तो अवस्थामा हामीले औषधिको रूपमा खानुपर्ने हुन सक्छ ?</span><span class="en">Write a balanced chemical equation of the reaction between water and the compound formed by the reaction of the element of atomic number 12 and atomic number 8. In what condition the chemical so formed needs to take as medicine?</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">18.</span><div class="q-body"><span class="ref-tag">[2080 Gandaki Q.No. 3]</span> <span class="np">तापशोषक प्रतिक्रिया भनेको के हो ? एउटा उदाहरणसहित लेख्नुहोस् ।</span><span class="en">What is endothermic reaction? Write with an example.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">18.</span><div class="q-body"><span class="ref-tag">[2080 Gandaki Q.No. 3]</span> <span class="np">तापशोषक प्रतिक्रिया भनेको के हो ? एउटा उदाहरणसहित लेख्नुहोस् ।</span><span class="en">What is endothermic reaction? Write with an example.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">19.</span><div class="q-body"><span class="ref-tag">[2080 Lumbini Q.No. 10]</span> <span class="np">दिइएको रासायनिक समीकरणका आधारमा सोधिएका प्रश्नहरूको उत्तर दिनुहोस् ।</span><span class="en">Answer the asked questions on the basis of the given chemical equations.</span>
     <span class="en">a. CaCO₃ →(Δ) CaO + CO₂<br>b. Zn + H₂SO₄ → ZnSO₄ + H₂</span>
     </div></div>
@@ -616,9 +626,9 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">20.</span><div class="q-body"><span class="ref-tag">[2080 Karnali Q.No. 10]</span> <span class="np">एल्युमिनियम र फिक्का हाइड्रोक्लोरिक अम्लबिच हुने रासायनिक प्रतिक्रियाको सन्तुलित रासायनिक समीकरण लेख्नुहोस् ।</span><span class="en">Write the balanced chemical equation for the reaction between aluminium and dilute hydrochloric acid.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">20.</span><div class="q-body"><span class="ref-tag">[2080 Karnali Q.No. 10]</span> <span class="np">एल्युमिनियम र फिक्का हाइड्रोक्लोरिक अम्लबिच हुने रासायनिक प्रतिक्रियाको सन्तुलित रासायनिक समीकरण लेख्नुहोस् ।</span><span class="en">Write the balanced chemical equation for the reaction between aluminium and dilute hydrochloric acid.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">21.</span><div class="q-body"><span class="ref-tag">[2080 Karnali Q.No. 15]</span> <span class="np">कुनै ग्यास रहेको ग्यास जारमा धातुको बलिरहेको रिबनलाई लादा कालो र सेतो धुलो पदार्थ देखियो । सेतो पदार्थलाई पेटमा अम्लीयपन बढी भएको बिरामीलाई औषधिको रूपमा प्रयोग गर्न सकिन्छ ।</span><span class="en">When a burning ribbon of a metal was taken in a jar containing gas, it formed white and black powder. The white powder can be used as medicine to cure hyperacidity.</span>
     </div></div>
     <ul class="subqs">
@@ -627,13 +637,13 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">22.</span><div class="q-body"><span class="np">लामो समयदेखि उपवास बसेको एक व्यक्तिलाई पेट दुखेको छ र उनी उपचारको लागि सुझाव लिन तपाईं कहाँ आएका छन् । यस अवस्थामा उक्त व्यक्तिको उपचारको लागि तपाईं कुन रसायनयुक्त औषधि सुझाव दिनुहुन्छ ? रासायनिक समीकरणसहित लेख्नुहोस् ।</span><span class="en">A person fasting for a long time felt stomachache and has come to you to get suggestions for the treatment. In this condition, for the treatment of the person, which chemical containing medicine do you suggest? Express it in chemical equation.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">22.</span><div class="q-body"><span class="np">लामो समयदेखि उपवास बसेको एक व्यक्तिलाई पेट दुखेको छ र उनी उपचारको लागि सुझाव लिन तपाईं कहाँ आएका छन् । यस अवस्थामा उक्त व्यक्तिको उपचारको लागि तपाईं कुन रसायनयुक्त औषधि सुझाव दिनुहुन्छ ? रासायनिक समीकरणसहित लेख्नुहोस् ।</span><span class="en">A person fasting for a long time felt stomachache and has come to you to get suggestions for the treatment. In this condition, for the treatment of the person, which chemical containing medicine do you suggest? Express it in chemical equation.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">23.</span><div class="q-body"><span class="np">रासायनिक प्रतिक्रियामा प्रतिक्रियारत पदार्थबाट उत्पादित पदार्थमा परिणत हुँदा हुने कुनै दुई परिवर्तनहरू लेख्नुहोस् ।</span><span class="en">Write any two changes that happens when reactants turn into product during chemical reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">23.</span><div class="q-body"><span class="np">रासायनिक प्रतिक्रियामा प्रतिक्रियारत पदार्थबाट उत्पादित पदार्थमा परिणत हुँदा हुने कुनै दुई परिवर्तनहरू लेख्नुहोस् ।</span><span class="en">Write any two changes that happens when reactants turn into product during chemical reaction.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">24.</span><div class="q-body"><span class="np">चुनढुङ्गाभन्दा धुलो पारिएको चुनढुङ्गा हाइड्रोक्लोरिक अम्लसँग छिटो प्रतिक्रिया गर्नुको कुनै एक कारण उल्लेख गर्नुहोस् ।</span><span class="en">Mention any one reason for fast reaction of powdered limestone than pieces of lime stone with hydrochloric acid. Also express the reaction in the form of balanced chemical equation.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">24.</span><div class="q-body"><span class="np">चुनढुङ्गाभन्दा धुलो पारिएको चुनढुङ्गा हाइड्रोक्लोरिक अम्लसँग छिटो प्रतिक्रिया गर्नुको कुनै एक कारण उल्लेख गर्नुहोस् ।</span><span class="en">Mention any one reason for fast reaction of powdered limestone than pieces of lime stone with hydrochloric acid. Also express the reaction in the form of balanced chemical equation.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">25.</span><div class="q-body"><span class="np">एउटा अम्लले पानीमा हाइड्रोजन आयोन र क्लोरिन आयोन दिन्छ । उक्त अम्ल र मार्बल चिप्सको प्रतिक्रियामा 'X' ग्यास बन्छ ।</span><span class="en">A gas 'X' is formed by the reaction of marble chips and an acid which gives hydrogen and chloride ions in water.</span>
     </div></div>
     <ul class="subqs">
@@ -642,9 +652,9 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">26.</span><div class="q-body"><span class="np">दैनिक जीवनमा निराकरण प्रतिक्रियाको कुनै दुई उपयोगिता लेख्नुहोस् ।</span><span class="en">Write any two applications of neutralization reaction in our daily life.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">26.</span><div class="q-body"><span class="np">दैनिक जीवनमा निराकरण प्रतिक्रियाको कुनै दुई उपयोगिता लेख्नुहोस् ।</span><span class="en">Write any two applications of neutralization reaction in our daily life.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">27.</span><div class="q-body"><span class="np">हरियो बिरुवाले खाना बनाउन कच्चा पदार्थको रूपमा कार्बनडाइअक्साइडको प्रयोग गर्छ ।</span><span class="en">Carbon dioxide gas is used as a raw material for photosynthesis by green plants.</span>
     </div></div>
     <ul class="subqs">
@@ -653,27 +663,27 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">28.</span><div class="q-body"><span class="np">तल दिइएको रासायनिक प्रतिक्रियाबाट पाइने कुनै दुई जानकारी लेख्नुहोस् ।</span><span class="en">Write any two pieces of information which can be obtained from the given chemical reaction.</span><span class="en">4P + 5O₂ → 2P₂O₅</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">28.</span><div class="q-body"><span class="np">तल दिइएको रासायनिक प्रतिक्रियाबाट पाइने कुनै दुई जानकारी लेख्नुहोस् ।</span><span class="en">Write any two pieces of information which can be obtained from the given chemical reaction.</span><span class="en">4P + 5O₂ → 2P₂O₅</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">29.</span><div class="q-body"><span class="np">म्याग्नेसियम र नाइट्रोजन तत्वहरूबिच हुने रासायनिक प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् । यो कुन प्रकारको रासायनिक प्रतिक्रिया हो ?</span><span class="en">Write the balanced chemical equation for the reaction between magnesium and nitrogen. What type of chemical reaction is this?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">29.</span><div class="q-body"><span class="np">म्याग्नेसियम र नाइट्रोजन तत्वहरूबिच हुने रासायनिक प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् । यो कुन प्रकारको रासायनिक प्रतिक्रिया हो ?</span><span class="en">Write the balanced chemical equation for the reaction between magnesium and nitrogen. What type of chemical reaction is this?</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">30.</span><div class="q-body"><span class="np">सकारात्मक उत्प्रेरक र नकारात्मक उत्प्रेरक प्रयोग भएका एक एक रासायनिक प्रतिक्रियाका उदाहरण दिनुहोस् ।</span><span class="en">Give an example each of chemical reaction that use a positive catalyst and a negative catalyst.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">30.</span><div class="q-body"><span class="np">सकारात्मक उत्प्रेरक र नकारात्मक उत्प्रेरक प्रयोग भएका एक एक रासायनिक प्रतिक्रियाका उदाहरण दिनुहोस् ।</span><span class="en">Give an example each of chemical reaction that use a positive catalyst and a negative catalyst.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">31.</span><div class="q-body"><span class="np">धुलो पारिएको प्रतिक्रियारत पदार्थले रासायनिक प्रतिक्रियामा कस्तो असर पार्छ ? कारणसहित प्रस्तुत पार्नुहोस् ।</span><span class="en">How is the rate of chemical reaction affected by powdering the reactants? Answer with reason.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">31.</span><div class="q-body"><span class="np">धुलो पारिएको प्रतिक्रियारत पदार्थले रासायनिक प्रतिक्रियामा कस्तो असर पार्छ ? कारणसहित प्रस्तुत पार्नुहोस् ।</span><span class="en">How is the rate of chemical reaction affected by powdering the reactants? Answer with reason.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">32.</span><div class="q-body"><span class="np">प्रकाश र तापले गर्दा हुने विच्छेदन रासायनिक प्रतिक्रियाका एक एक उदाहरण लेख्नुहोस् ।</span><span class="en">Write an example each of decomposition chemical reactions caused by light and heat.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">32.</span><div class="q-body"><span class="np">प्रकाश र तापले गर्दा हुने विच्छेदन रासायनिक प्रतिक्रियाका एक एक उदाहरण लेख्नुहोस् ।</span><span class="en">Write an example each of decomposition chemical reactions caused by light and heat.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">33.</span><div class="q-body"><span class="np">तापदायक प्रतिक्रिया र तापशोषक प्रतिक्रियाका एक एक उदाहरण दिनुहोस् ।</span><span class="en">Give one example of exothermic and endothermic reaction each.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">33.</span><div class="q-body"><span class="np">तापदायक प्रतिक्रिया र तापशोषक प्रतिक्रियाका एक एक उदाहरण दिनुहोस् ।</span><span class="en">Give one example of exothermic and endothermic reaction each.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">34.</span><div class="q-body"><span class="np">एल्युमिनियम धातु र फिक्का हाइड्रोक्लोरिक अम्लबिच हुने सन्तुलित रासायनिक समीकरण लेख्नुहोस् । उक्त प्रतिक्रियाको प्रकार कारणसहित लेख्नुहोस् ।</span><span class="en">Write the balanced chemical reaction between Aluminium metal and dilute hydrochloric acid. Mention the type of reaction with reason.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">34.</span><div class="q-body"><span class="np">एल्युमिनियम धातु र फिक्का हाइड्रोक्लोरिक अम्लबिच हुने सन्तुलित रासायनिक समीकरण लेख्नुहोस् । उक्त प्रतिक्रियाको प्रकार कारणसहित लेख्नुहोस् ।</span><span class="en">Write the balanced chemical reaction between Aluminium metal and dilute hydrochloric acid. Mention the type of reaction with reason.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">35.</span><div class="q-body"><span class="np">दिइएको शब्द समीकरणलाई सन्तुलित सूत्र समीकरणमा लेख्नुहोस् ।</span><span class="en">Write the following word equation into balanced chemical equation.</span><span class="en">Nitric acid + Calcium hydroxide → Calcium nitrate + Water</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">35.</span><div class="q-body"><span class="np">दिइएको शब्द समीकरणलाई सन्तुलित सूत्र समीकरणमा लेख्नुहोस् ।</span><span class="en">Write the following word equation into balanced chemical equation.</span><span class="en">Nitric acid + Calcium hydroxide → Calcium nitrate + Water</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">36.</span><div class="q-body"><span class="np">उत्प्रेरकको कुनै दुई विशेषताहरू लेख्नुहोस् ।</span><span class="en">Write any two characteristics of catalyst.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">36.</span><div class="q-body"><span class="np">उत्प्रेरकको कुनै दुई विशेषताहरू लेख्नुहोस् ।</span><span class="en">Write any two characteristics of catalyst.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">37.</span><div class="q-body"><span class="np">निराकरण प्रतिक्रियाको कुनै दुई व्यावहारिक उपयोग लेख्नुहोस् ।</span><span class="en">Write any two practical uses of neutralization reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">37.</span><div class="q-body"><span class="np">निराकरण प्रतिक्रियाको कुनै दुई व्यावहारिक उपयोग लेख्नुहोस् ।</span><span class="en">Write any two practical uses of neutralization reaction.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">38.</span><div class="q-body"><span class="np">दिइएको शब्द समीकरणलाई सन्तुलित सूत्र समीकरणमा बदल्नुहोस् ।</span><span class="en">Write the given word equation into chemical equation.</span>
     </div></div>
     <ul class="subqs">
@@ -682,50 +692,50 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">39.</span><div class="q-body"><span class="np">दुईओटा तत्व A र B वस्तुहरूलाई साधारण तापक्रममा मिसाउँदा तिनीहरूमा प्रतिक्रिया असाध्यै बिस्तारै भएको पाइयो । अब प्रतिक्रिया दर बढाउनका लागि के गर्नुपर्ला ? दुईओटा तरिका बताउनुहोस् ।</span><span class="en">Two chemical substances A and B when mixed at room temperature react very slowly. Suggest two different ways of increasing the rate of this reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">39.</span><div class="q-body"><span class="np">दुईओटा तत्व A र B वस्तुहरूलाई साधारण तापक्रममा मिसाउँदा तिनीहरूमा प्रतिक्रिया असाध्यै बिस्तारै भएको पाइयो । अब प्रतिक्रिया दर बढाउनका लागि के गर्नुपर्ला ? दुईओटा तरिका बताउनुहोस् ।</span><span class="en">Two chemical substances A and B when mixed at room temperature react very slowly. Suggest two different ways of increasing the rate of this reaction.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">40.</span><div class="q-body"><span class="np">क्याल्सियमलाई सल्फ्युरिक अम्लसँग प्रतिक्रिया गराउँदा हुने रासायनिक समीकरण लेखी उक्त प्रतिक्रिया कुन प्रकारको हो ? लेख्नुहोस् ।</span><span class="en">Write a chemical reaction between calcium and sulphuric acid. Mention the type of chemical reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">40.</span><div class="q-body"><span class="np">क्याल्सियमलाई सल्फ्युरिक अम्लसँग प्रतिक्रिया गराउँदा हुने रासायनिक समीकरण लेखी उक्त प्रतिक्रिया कुन प्रकारको हो ? लेख्नुहोस् ।</span><span class="en">Write a chemical reaction between calcium and sulphuric acid. Mention the type of chemical reaction.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">41.</span><div class="q-body"><span class="np">सोडियम र अक्सिजनबिच हुने प्रतिक्रियाको सन्तुलित रासायनिक समीकरण लेख्नुहोस् । साथै उक्त प्रतिक्रिया कुन किसिमको हो ?</span><span class="en">Write the balanced equation of chemical reaction between sodium and oxygen gas. Which type of chemical reaction is this?</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">41.</span><div class="q-body"><span class="np">सोडियम र अक्सिजनबिच हुने प्रतिक्रियाको सन्तुलित रासायनिक समीकरण लेख्नुहोस् । साथै उक्त प्रतिक्रिया कुन किसिमको हो ?</span><span class="en">Write the balanced equation of chemical reaction between sodium and oxygen gas. Which type of chemical reaction is this?</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">42.</span><div class="q-body"><span class="np">रासायनिक प्रतिक्रिया दर बढाउने कुनै दुई विधि लेख्नुहोस् ।</span><span class="en">Write any two methods for increasing the rate of chemical reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">42.</span><div class="q-body"><span class="np">रासायनिक प्रतिक्रिया दर बढाउने कुनै दुई विधि लेख्नुहोस् ।</span><span class="en">Write any two methods for increasing the rate of chemical reaction.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">43.</span><div class="q-body"><span class="np">रासायनिक प्रतिक्रियाको मुख्य चार प्रकार कुन कुन हुन् ?</span><span class="en">What are the four main types of chemical reactions? Write an example of each of them.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">43.</span><div class="q-body"><span class="np">रासायनिक प्रतिक्रियाको मुख्य चार प्रकार कुन कुन हुन् ?</span><span class="en">What are the four main types of chemical reactions? Write an example of each of them.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">44.</span><div class="q-body"><span class="np">विच्छेदन प्रतिक्रियाको परिभाषा दिई कुनै एक उदाहरण दिनुहोस् ।</span><span class="en">What is the main concept of a decomposition reaction and write an example.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">44.</span><div class="q-body"><span class="np">विच्छेदन प्रतिक्रियाको परिभाषा दिई कुनै एक उदाहरण दिनुहोस् ।</span><span class="en">What is the main concept of a decomposition reaction and write an example.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">45.</span><div class="q-body"><span class="np">प्रतिक्रियारत पदार्थहरूको सतहको क्षेत्रफल बढाउँदा प्रतिक्रियाको दरमा कस्तो प्रभाव पार्छ ? यसको कुनै एउटा उदाहरण प्रस्तुत गर्नुहोस् ।</span><span class="en">What effect can be seen on the rate of chemical reaction when the surface area of reactants is increased? Give one example it.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">45.</span><div class="q-body"><span class="np">प्रतिक्रियारत पदार्थहरूको सतहको क्षेत्रफल बढाउँदा प्रतिक्रियाको दरमा कस्तो प्रभाव पार्छ ? यसको कुनै एउटा उदाहरण प्रस्तुत गर्नुहोस् ।</span><span class="en">What effect can be seen on the rate of chemical reaction when the surface area of reactants is increased? Give one example it.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">46.</span><div class="q-body"><span class="np">म्याग्नेसियम रिबनबाट कसरी अल्काली बनाउन सकिन्छ ? उक्त प्रतिक्रियाको समीकरण लेख्नुहोस् ।</span><span class="en">How a magnesium ribbon be made into an alkali? Write with chemical reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">46.</span><div class="q-body"><span class="np">म्याग्नेसियम रिबनबाट कसरी अल्काली बनाउन सकिन्छ ? उक्त प्रतिक्रियाको समीकरण लेख्नुहोस् ।</span><span class="en">How a magnesium ribbon be made into an alkali? Write with chemical reaction.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">47.</span><div class="q-body"><span class="np">निराकरण प्रतिक्रियालाई उदाहरणसहित प्रस्तुत गर्नुहोस् ।</span><span class="en">Clarify the neutralization reaction with an example.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">47.</span><div class="q-body"><span class="np">निराकरण प्रतिक्रियालाई उदाहरणसहित प्रस्तुत गर्नुहोस् ।</span><span class="en">Clarify the neutralization reaction with an example.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">48.</span><div class="q-body"><span class="np">ग्रुप IIA को एउटा धातु र ग्रुप VIIA को अधातुबिच हुने रासायनिक प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् ।</span><span class="en">Write a balanced chemical equation between the reactions of a metal of group IIA with a non-metal of group VIIA.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">48.</span><div class="q-body"><span class="np">ग्रुप IIA को एउटा धातु र ग्रुप VIIA को अधातुबिच हुने रासायनिक प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् ।</span><span class="en">Write a balanced chemical equation between the reactions of a metal of group IIA with a non-metal of group VIIA.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">49.</span><div class="q-body"><span class="np">मानौं, कोनिकल फ्लास्क P र Q मा बराबर मात्रामा हाइड्रोजन पेरोक्साइड राखिएको छ । यदि केही मात्रामा MnO₂ र H₃PO₄ क्रमशः P र Q फ्लास्कहरूमा राखिएका छन् भने कुन फ्लास्कमा रासायनिक प्रतिक्रिया छिटो हुन्छ ? कारणसहित लेख्नुहोस् ।</span><span class="en">Suppose equal volume of hydrogen peroxide is kept in conical flask P and Q. If some amount of MnO₂ and H₃PO₄ are kept in P and Q respectively, in which conical flask rate of chemical reaction is faster? Write with reason.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">49.</span><div class="q-body"><span class="np">मानौं, कोनिकल फ्लास्क P र Q मा बराबर मात्रामा हाइड्रोजन पेरोक्साइड राखिएको छ । यदि केही मात्रामा MnO₂ र H₃PO₄ क्रमशः P र Q फ्लास्कहरूमा राखिएका छन् भने कुन फ्लास्कमा रासायनिक प्रतिक्रिया छिटो हुन्छ ? कारणसहित लेख्नुहोस् ।</span><span class="en">Suppose equal volume of hydrogen peroxide is kept in conical flask P and Q. If some amount of MnO₂ and H₃PO₄ are kept in P and Q respectively, in which conical flask rate of chemical reaction is faster? Write with reason.</span></div></div></div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">50.</span><div class="q-body"><span class="np">एउटा पातलो जिंक प्लेट कपर सल्फेटको घोल भएको घोल भएको सिसाको भाँडोमा राखिएको छ । फिक्का गर्दा घोलको निलो रङ फिक्का हुँदै गएको पाइयो । केही दिनपछि जब जिंक प्लेट घोलबाट निकालियो, त्यसमा स-साना खालहरू देखिए । जिंक प्लेटमा खालहरू पर्नका कारण उल्लेख गर्नुहोस् र त्यसमा समावेश भएको रासायनिक प्रतिक्रियाको सन्तुलित समीकरण पनि उल्लेख गर्नुहोस् ।</span><span class="en">A thin zinc plate was kept in a glass container having copper sulphate solution. On examining, it was found that the blue colour of the solution is getting lighter and lighter. After few days when zinc plate was taken out of the solution a number of small holes were noticed in it. State the reason and write the chemical equation of the reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">50.</span><div class="q-body"><span class="np">एउटा पातलो जिंक प्लेट कपर सल्फेटको घोल भएको घोल भएको सिसाको भाँडोमा राखिएको छ । फिक्का गर्दा घोलको निलो रङ फिक्का हुँदै गएको पाइयो । केही दिनपछि जब जिंक प्लेट घोलबाट निकालियो, त्यसमा स-साना खालहरू देखिए । जिंक प्लेटमा खालहरू पर्नका कारण उल्लेख गर्नुहोस् र त्यसमा समावेश भएको रासायनिक प्रतिक्रियाको सन्तुलित समीकरण पनि उल्लेख गर्नुहोस् ।</span><span class="en">A thin zinc plate was kept in a glass container having copper sulphate solution. On examining, it was found that the blue colour of the solution is getting lighter and lighter. After few days when zinc plate was taken out of the solution a number of small holes were noticed in it. State the reason and write the chemical equation of the reaction.</span></div></div></div>
 
   <div class="section-subheader">फरक छुट्याउनुहोस् । (Differentiate between)</div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">52.</span><div class="q-body"><span class="ref-tag">[2080 Madhesh Q.No. 7]</span> <span class="np">विभाजन प्रतिक्रिया र विस्थापन प्रतिक्रियामा कुनै दुईओटा फरक लेख्नुहोस् ।</span><span class="en">Write any two differences between decomposition reaction and displacement reaction.</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">53.</span><div class="q-body"><span class="np">संयोजन प्रतिक्रिया र विच्छेदन प्रतिक्रिया</span><span class="en">Combination and decomposition reactions</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">54.</span><div class="q-body"><span class="np">भौतिक परिवर्तन र रासायनिक परिवर्तन</span><span class="en">Physical change and chemical change</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">55.</span><div class="q-body"><span class="np">एकल विस्थापन प्रतिक्रिया र दोहोरो विस्थापन प्रतिक्रिया</span><span class="en">Single displacement and double displacement reactions</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">56.</span><div class="q-body"><span class="np">प्रतिक्रियारत पदार्थ र उत्पादित पदार्थ</span><span class="en">Reactant and Product</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">57.</span><div class="q-body"><span class="np">प्रमोटर र उत्प्रेरक</span><span class="en">Promoter and catalyst</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">52.</span><div class="q-body"><span class="ref-tag">[2080 Madhesh Q.No. 7]</span> <span class="np">विभाजन प्रतिक्रिया र विस्थापन प्रतिक्रियामा कुनै दुईओटा फरक लेख्नुहोस् ।</span><span class="en">Write any two differences between decomposition reaction and displacement reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">53.</span><div class="q-body"><span class="np">संयोजन प्रतिक्रिया र विच्छेदन प्रतिक्रिया</span><span class="en">Combination and decomposition reactions</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">54.</span><div class="q-body"><span class="np">भौतिक परिवर्तन र रासायनिक परिवर्तन</span><span class="en">Physical change and chemical change</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">55.</span><div class="q-body"><span class="np">एकल विस्थापन प्रतिक्रिया र दोहोरो विस्थापन प्रतिक्रिया</span><span class="en">Single displacement and double displacement reactions</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">56.</span><div class="q-body"><span class="np">प्रतिक्रियारत पदार्थ र उत्पादित पदार्थ</span><span class="en">Reactant and Product</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">57.</span><div class="q-body"><span class="np">प्रमोटर र उत्प्रेरक</span><span class="en">Promoter and catalyst</span></div></div></div>
 
   <div class="section-subheader">कारण दिनुहोस् । (Give reasons)</div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">58.</span><div class="q-body"><span class="np">संयोजन प्रतिक्रिया तब हुन्छ जब दुई वा बढी पदार्थहरूले नयाँ यौगिक बनाउन प्रतिक्रिया गर्दछ ।</span><span class="en">A combination reaction occurs when two or more substances react to form a new compound.</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">59.</span><div class="q-body"><span class="np">विस्थापन प्रतिक्रियामा बढी सक्रिय तत्वले यौगिकको कम सक्रिय तत्वलाई विस्थापित गर्दछ ।</span><span class="en">More reactive element displaces less reactive element in a displacement reaction.</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">60.</span><div class="q-body"><span class="np">दोहोरो विस्थापन प्रतिक्रियाले दुई यौगिकहरूबिच सकारात्मक र नकारात्मक आयनहरूको आदानप्रदान समावेश गर्दछ ।</span><span class="en">A double displacement reaction involves the exchange of positive and negative ions between two compounds.</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">61.</span><div class="q-body"><span class="np">ग्यासीय प्रणालीमा चाप बढ्दा प्रतिक्रियाको दर पनि बढ्छ ।</span><span class="en">An increase in pressure favors the forward reaction in a gaseous system.</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">62.</span><div class="q-body"><span class="np">क्षार र अम्लको प्रतिक्रियालाई निराकरण प्रतिक्रिया भनिन्छ ।</span><span class="en">Acid base reaction is called neutralization reaction.</span></div></div></div>
-  <div class="q-item long"><div class="q-stem"><span class="q-num">63.</span><div class="q-body"><span class="np">प्रतिक्रियारत पदार्थको तापक्रम बढाउँदा रासायनिक प्रतिक्रियाको दर बढ्छ ।</span><span class="en">The rate of chemical reaction increases with the increase in temperature of the reactants.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">58.</span><div class="q-body"><span class="np">संयोजन प्रतिक्रिया तब हुन्छ जब दुई वा बढी पदार्थहरूले नयाँ यौगिक बनाउन प्रतिक्रिया गर्दछ ।</span><span class="en">A combination reaction occurs when two or more substances react to form a new compound.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">59.</span><div class="q-body"><span class="np">विस्थापन प्रतिक्रियामा बढी सक्रिय तत्वले यौगिकको कम सक्रिय तत्वलाई विस्थापित गर्दछ ।</span><span class="en">More reactive element displaces less reactive element in a displacement reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">60.</span><div class="q-body"><span class="np">दोहोरो विस्थापन प्रतिक्रियाले दुई यौगिकहरूबिच सकारात्मक र नकारात्मक आयनहरूको आदानप्रदान समावेश गर्दछ ।</span><span class="en">A double displacement reaction involves the exchange of positive and negative ions between two compounds.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">61.</span><div class="q-body"><span class="np">ग्यासीय प्रणालीमा चाप बढ्दा प्रतिक्रियाको दर पनि बढ्छ ।</span><span class="en">An increase in pressure favors the forward reaction in a gaseous system.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">62.</span><div class="q-body"><span class="np">क्षार र अम्लको प्रतिक्रियालाई निराकरण प्रतिक्रिया भनिन्छ ।</span><span class="en">Acid base reaction is called neutralization reaction.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">63.</span><div class="q-body"><span class="np">प्रतिक्रियारत पदार्थको तापक्रम बढाउँदा रासायनिक प्रतिक्रियाको दर बढ्छ ।</span><span class="en">The rate of chemical reaction increases with the increase in temperature of the reactants.</span></div></div></div>
 
   <!-- ================= GROUP D ================= -->
   <div class="group-header">Group D — लामो प्रश्नहरू (Long Questions) [4 Marks]</div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">1.</span><div class="q-body"><span class="ref-tag">[2082 Bagmati Q.No. 22]</span>
       <span class="np">a. प्रयोगशालामा क्याल्सियम कार्बोनेट र फिक्का हाइड्रोक्लोरिक अम्लबिच रासायनिक प्रतिक्रिया गराउँदा बन्ने ग्यासको उत्पादन विधिको नामाङ्कित चित्र कोर्नुहोस् ।</span>
       <span class="en">Draw a well labelled diagram of the laboratory preparation of the gas formed by the reaction between calcium carbonate and dilute hydrochloric acid.</span>
@@ -736,7 +746,7 @@
     </div></div>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">2.</span><div class="q-body"><span class="ref-tag">[2081 Gandaki Q.No. 21]</span>
       <span class="np">यहाँ दुईओटा रासायनिक समीकरणहरू दिइएका छन् :</span>
       <span class="en">Two chemical equations are given.</span>
@@ -748,7 +758,7 @@
     </ul>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">3.</span><div class="q-body">
       <span class="np">सोडियम हाइड्रोक्साइड र हाइड्रोक्लोरिक अम्लका घोलको प्रतिक्रियाबाट बन्ने पदार्थमा सिल्भर नाइट्रेटको घोला हाल्दा कर्डी सेतो प्रिसिपिटेट बन्छ ।</span>
       <span class="en">Sodium hydroxide solution is allowed to react with hydrochloric acid and then on adding silver nitrate solution it gives curdy white precipitate.</span>
@@ -760,7 +770,7 @@
     </ul>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">4.</span><div class="q-body">
       <span class="np">एउटा यौगिकले घोलमा हाइड्रोजन आयोन र नाइट्रेट आयोन दिन्छ ।</span>
       <span class="en">A compound gives hydrogen and nitrate ions in the solution state.</span>
@@ -772,7 +782,7 @@
     </ul>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">5.</span><div class="q-body">
       <span class="np">तल केही सन्तुलित रासायनिक समीकरण दिइएका छन् :</span>
       <span class="en">Some balanced chemical reaction are given below:</span>
@@ -785,7 +795,7 @@
     </ul>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">6.</span><div class="q-body">
       <span class="np">तल दिइएको साङ्केतिक रासायनिक प्रतिक्रियामा प्रयोग भएका alphabets ले तत्वहरूको वास्तविक सङ्केत प्रतिनिधित्व गर्दैनन् ।</span>
       <span class="en">The alphabets in the following chemical reaction do not represent the actual symbols of the elements.</span>
@@ -799,7 +809,7 @@
     </ul>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">7.</span><div class="q-body">
       <span class="np">एक किसानलाई क्याल्सियम कार्बोनेट तताउँदा प्राप्त हुने ठोस यौगिकलाई उसको खेतमा प्रयोग गर्न सुझाब दिइयो । यो छोटो जानकारीको आधारमा तलका प्रश्नहरूको जवाफ दिनुहोस् ।</span>
       <span class="en">A farmer is suggested to use the solid compound obtained after heating calcium carbonate in her/his field. Answer the following questions based on this short piece of information.</span>
@@ -810,9 +820,9 @@
     </ul>
   </div>
 
-  <div class="q-item long"><div class="q-stem"><span class="q-num">8.</span><div class="q-body"><span class="np">एसिटिक अम्ल र सोडियम हाइड्रोक्साइडको प्रतिक्रियाबाट कस्तो लवण बन्छ ? उक्त प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् । दिइएको अम्लको सट्टा HCl प्रयोग गर्दा हुने रासायनिक प्रतिक्रियाको समीकरण लेख्नुहोस् ।</span><span class="en">What type of salt is formed when acetic acid is reacted with sodium hydroxide? Why? Also write the chemical reaction. Write the chemical reaction that takes place when HCl is used instead of the acid above.</span></div></div></div>
+  <div class="q-item"><div class="q-stem"><span class="q-num">8.</span><div class="q-body"><span class="np">एसिटिक अम्ल र सोडियम हाइड्रोक्साइडको प्रतिक्रियाबाट कस्तो लवण बन्छ ? उक्त प्रतिक्रियाको सन्तुलित समीकरण लेख्नुहोस् । दिइएको अम्लको सट्टा HCl प्रयोग गर्दा हुने रासायनिक प्रतिक्रियाको समीकरण लेख्नुहोस् ।</span><span class="en">What type of salt is formed when acetic acid is reacted with sodium hydroxide? Why? Also write the chemical reaction. Write the chemical reaction that takes place when HCl is used instead of the acid above.</span></div></div></div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">9.</span><div class="q-body">
       <span class="np">तलको अवस्थामा के हुन्छ ? सन्तुलित रासायनिक समीकरणसहित लेख्नुहोस् ।</span>
       <span class="en">What happens in the following state? Answer with a balanced chemical equation.</span>
@@ -824,7 +834,7 @@
     </ul>
   </div>
 
-  <div class="q-item long">
+  <div class="q-item">
     <div class="q-stem"><span class="q-num">10.</span><div class="q-body">
       <span class="np">चारजना विद्यार्थीहरूले रासायनिक विज्ञान प्रयोगशालामा एउटा एउटा प्रयोग गरे र हरेक विद्यार्थीहरूले फरक-फरक रासायनिक प्रतिक्रिया गरेछन् ।</span>
       <span class="en">Four students of class Ten did experiment in the chemistry laboratory. Each student did different types of chemical reaction.</span>
